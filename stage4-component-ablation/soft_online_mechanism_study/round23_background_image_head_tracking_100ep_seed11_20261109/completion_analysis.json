@@ -1,0 +1,25 @@
+{
+  "complete": true,
+  "epochs": 100,
+  "selected_epoch": 28,
+  "selected_refreshes": [
+    25
+  ],
+  "images": 9433,
+  "direct_control": "C08",
+  "ap_delta_percentage_points": {
+    "all7": -0.12734277368013913,
+    "source3": -0.25111667429222884,
+    "target4": -0.034512348221071854
+  },
+  "source_paired_probe_bootstrap": 200,
+  "unseen_ap_used_for_training_decision": false,
+  "success": false,
+  "next_source_diagnostics": [
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round24_image_head_BN_decomposition_20261110",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round25_augmentation_target_consistency_20261110",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round26_augmented_target_gradient_diagnosis_20261110"
+  ],
+  "next_detection_mechanism": "Not preset; D26 shared-forward train-BN source evidence required; no head step/lr/BN-stat grid",
+  "D24_D25_complete": true
+}

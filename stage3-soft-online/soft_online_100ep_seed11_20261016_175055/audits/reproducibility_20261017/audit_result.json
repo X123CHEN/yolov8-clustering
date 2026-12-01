@@ -1,0 +1,16 @@
+{
+  "status": "audit_complete_with_unresolved_full_run_attribution",
+  "shared_training_recipe_equal": true,
+  "standard_evaluation_equal": true,
+  "implementation_equivalence_scope": "GPU0 deterministic first 200 source-training steps",
+  "deterministic_states_exact": true,
+  "production_original_repeat_exact": false,
+  "historical_final_metric_reproduced": false,
+  "component_effect_statistically_validated": false,
+  "algorithmic_speedup_validated": false,
+  "controlled_full_100_epoch_repeat_completed": false,
+  "metric_gap_pp": -0.5796082337171455,
+  "full_metric_gap_cause": "not isolated; production numeric non-repeatability observed",
+  "historical_timing_cause": "not isolated; difference localized to training-batch time",
+  "report": "复现审查报告.md"
+}

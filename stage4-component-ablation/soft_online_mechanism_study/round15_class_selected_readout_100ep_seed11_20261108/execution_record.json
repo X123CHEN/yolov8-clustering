@@ -1,0 +1,38 @@
+{
+  "controller": {
+    "pid": 2465668,
+    "started": "2026-11-08T04:34:26.481071",
+    "idle": [
+      0,
+      1,
+      5
+    ],
+    "command": [
+      "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+      "-u",
+      "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/worker.py"
+    ]
+  },
+  "training": {
+    "pid": 2466455,
+    "gpu": 5,
+    "command": [
+      "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+      "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/source_snapshot/train_components.py",
+      "--experiment",
+      "C06_online_class_selected_readout",
+      "--results_path",
+      "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108"
+    ]
+  },
+  "training_started": "2026-11-08T04:35:14.049348",
+  "startup_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/implementation_verification.json",
+  "gpu_checks": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/launch_checks.jsonl",
+  "formal_source": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/source_snapshot",
+  "formal_configuration": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/configs/C06_online_class_selected_readout.json",
+  "post_training": "automatic standard7 -> source EMA probes -> paired Student/head audit -> event",
+  "notifications": [
+    50,
+    100
+  ]
+}

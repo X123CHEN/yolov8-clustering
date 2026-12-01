@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "epochs": 100,
+  "selected_epoch": 26,
+  "selected_refreshes": [
+    25
+  ],
+  "images": 9433,
+  "ap_delta_percentage_points": {
+    "all7": -0.020344979610914526,
+    "source3": -0.016966839034548986,
+    "target4": -0.022878585043178967
+  },
+  "source_paired_probe_bootstrap": 200,
+  "new_gpu_jobs_for_analysis": 0,
+  "unseen_ap_used_for_training_decision": false,
+  "hypothesis_supported": false,
+  "hypothesis_scope": "fixed initial ROI q alone improves current implementation",
+  "next_independent_mechanism": "C05 delayed ROI-to-Student feedback with head training throughout"
+}

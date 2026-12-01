@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "verified_from_completed_per_job_audits": true,
+  "jobs": 6,
+  "complete_epoch_states": 600,
+  "source_only_selection": true,
+  "all_online_A_before_first_refresh": true,
+  "new_GPU_jobs": 0
+}

@@ -1,0 +1,600 @@
+{
+  "experiment": "C06",
+  "prefix_epochs": 50,
+  "source_only": true,
+  "verification_passed": true,
+  "unseen_ap_read": false,
+  "head_snapshot_verification": {
+    "epoch": 45,
+    "shared_trunk_parameters": 66176,
+    "total_parameters": 67208,
+    "input_padding_zero": true,
+    "gt_class_selects_output": true,
+    "trained_readouts_differ": true,
+    "synthetic_logit_class_spread": 0.900048017501831,
+    "roi_head_adam_steps": 47790,
+    "student_steps": 47790
+  },
+  "config_path": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/run_config.json",
+  "prefix_source_validation_min_epoch": 26,
+  "prefix_source_validation_min_loss": 4.602692356660738,
+  "prefix_selected_refreshes": [
+    25
+  ],
+  "refreshes": [
+    {
+      "experiment": "C06",
+      "epoch": 25,
+      "temperature": 111.03002952565828,
+      "mean_entropy": 0.22233110666275024,
+      "mean_js_from_previous": 0.020563529474091555,
+      "hard_change": 0.07541987129179092,
+      "center_shift": 2.6303264504066246,
+      "cluster0": 5868,
+      "cluster1": 6874
+    },
+    {
+      "experiment": "C06",
+      "epoch": 35,
+      "temperature": 111.03002952565828,
+      "mean_entropy": 0.24032515287399292,
+      "mean_js_from_previous": 0.008280978514767052,
+      "hard_change": 0.05171872547480772,
+      "center_shift": 0.44148040747733724,
+      "cluster0": 5851,
+      "cluster1": 6891
+    },
+    {
+      "experiment": "C06",
+      "epoch": 45,
+      "temperature": 111.03002952565828,
+      "mean_entropy": 0.2500499188899994,
+      "mean_js_from_previous": 0.0038857988246158532,
+      "hard_change": 0.04292889656254905,
+      "center_shift": 0.4179127794121746,
+      "cluster0": 5930,
+      "cluster1": 6812
+    }
+  ],
+  "snapshots": [
+    {
+      "epoch": 25,
+      "before": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/refresh_snapshots/epoch_025_before.pt",
+      "after": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/refresh_snapshots/epoch_025_after.pt",
+      "saved_features_reproduce_distances": true,
+      "full_centers_match_fit": true,
+      "batch_targets_verified": true
+    },
+    {
+      "epoch": 35,
+      "before": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/refresh_snapshots/epoch_035_before.pt",
+      "after": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/refresh_snapshots/epoch_035_after.pt",
+      "saved_features_reproduce_distances": true,
+      "full_centers_match_fit": true,
+      "batch_targets_verified": true
+    },
+    {
+      "epoch": 45,
+      "before": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/refresh_snapshots/epoch_045_before.pt",
+      "after": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/refresh_snapshots/epoch_045_after.pt",
+      "saved_features_reproduce_distances": true,
+      "full_centers_match_fit": true,
+      "batch_targets_verified": true
+    }
+  ],
+  "gradients": [
+    {
+      "experiment": "C06",
+      "window": "before_first_refresh",
+      "epoch_start": 1,
+      "epoch_end": 25,
+      "loss": "domain",
+      "probes": 99,
+      "weighted_domain_detection_norm_median": 0.0012762299080211154,
+      "cosine_median": -9.417220280738547e-05,
+      "negative_cosine_fraction": 0.5454545454545454
+    },
+    {
+      "experiment": "C06",
+      "window": "before_first_refresh",
+      "epoch_start": 1,
+      "epoch_end": 25,
+      "loss": "conditional",
+      "probes": 99,
+      "weighted_domain_detection_norm_median": 0.004473632348923087,
+      "cosine_median": 1.1771878234867472e-05,
+      "negative_cosine_fraction": 0.494949494949495
+    },
+    {
+      "experiment": "C06",
+      "window": "after_refresh025",
+      "epoch_start": 26,
+      "epoch_end": 35,
+      "loss": "domain",
+      "probes": 40,
+      "weighted_domain_detection_norm_median": 0.0019741425469754145,
+      "cosine_median": -4.584909220284317e-05,
+      "negative_cosine_fraction": 0.525
+    },
+    {
+      "experiment": "C06",
+      "window": "after_refresh025",
+      "epoch_start": 26,
+      "epoch_end": 35,
+      "loss": "conditional",
+      "probes": 40,
+      "weighted_domain_detection_norm_median": 0.005086324810940181,
+      "cosine_median": 0.0004239616137056146,
+      "negative_cosine_fraction": 0.5
+    },
+    {
+      "experiment": "C06",
+      "window": "after_refresh035",
+      "epoch_start": 36,
+      "epoch_end": 45,
+      "loss": "domain",
+      "probes": 40,
+      "weighted_domain_detection_norm_median": 0.001972223621152197,
+      "cosine_median": -0.00013469241821439937,
+      "negative_cosine_fraction": 0.575
+    },
+    {
+      "experiment": "C06",
+      "window": "after_refresh035",
+      "epoch_start": 36,
+      "epoch_end": 45,
+      "loss": "conditional",
+      "probes": 40,
+      "weighted_domain_detection_norm_median": 0.004279477950789002,
+      "cosine_median": -0.0015492770471610129,
+      "negative_cosine_fraction": 0.525
+    },
+    {
+      "experiment": "C06",
+      "window": "after_refresh045",
+      "epoch_start": 46,
+      "epoch_end": 50,
+      "loss": "domain",
+      "probes": 20,
+      "weighted_domain_detection_norm_median": 0.0011428014727522416,
+      "cosine_median": 3.4035667340504006e-05,
+      "negative_cosine_fraction": 0.45
+    },
+    {
+      "experiment": "C06",
+      "window": "after_refresh045",
+      "epoch_start": 46,
+      "epoch_end": 50,
+      "loss": "conditional",
+      "probes": 20,
+      "weighted_domain_detection_norm_median": 0.004513195390102771,
+      "cosine_median": -0.0005584310420090333,
+      "negative_cosine_fraction": 0.55
+    },
+    {
+      "experiment": "C06",
+      "window": "prefix_selected_trajectory",
+      "epoch_start": 1,
+      "epoch_end": 26,
+      "loss": "domain",
+      "probes": 103,
+      "weighted_domain_detection_norm_median": 0.0013053007199808617,
+      "cosine_median": -7.102827657945454e-05,
+      "negative_cosine_fraction": 0.5242718446601942
+    },
+    {
+      "experiment": "C06",
+      "window": "prefix_selected_trajectory",
+      "epoch_start": 1,
+      "epoch_end": 26,
+      "loss": "conditional",
+      "probes": 103,
+      "weighted_domain_detection_norm_median": 0.004519355583792752,
+      "cosine_median": 0.00011380456271581352,
+      "negative_cosine_fraction": 0.4854368932038835
+    }
+  ],
+  "source_trajectory": [
+    {
+      "experiment": "C06",
+      "epoch": 1,
+      "val_detection_loss": 6.931918648619148,
+      "conditional_loss": 0.6599773779017943,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 2,
+      "val_detection_loss": 5.724286044662322,
+      "conditional_loss": 0.6162390544732237,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 3,
+      "val_detection_loss": 5.283763753109841,
+      "conditional_loss": 0.6271889578265123,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 4,
+      "val_detection_loss": 5.234743474116876,
+      "conditional_loss": 0.6474362808706398,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 5,
+      "val_detection_loss": 5.1026491483851295,
+      "conditional_loss": 0.6585495965276104,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 6,
+      "val_detection_loss": 4.988135706240208,
+      "conditional_loss": 0.664411921681536,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 7,
+      "val_detection_loss": 4.8968983397411945,
+      "conditional_loss": 0.6692172301898963,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 8,
+      "val_detection_loss": 4.82835466777859,
+      "conditional_loss": 0.6737661736386853,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 9,
+      "val_detection_loss": 4.815600789372047,
+      "conditional_loss": 0.6759708468926381,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 10,
+      "val_detection_loss": 4.746300975281988,
+      "conditional_loss": 0.6774281064918775,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 11,
+      "val_detection_loss": 4.706097350647701,
+      "conditional_loss": 0.6797556822780088,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 12,
+      "val_detection_loss": 4.682555483813262,
+      "conditional_loss": 0.6823381165229925,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 13,
+      "val_detection_loss": 4.677973632836462,
+      "conditional_loss": 0.6841653697046487,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 14,
+      "val_detection_loss": 4.653210965832274,
+      "conditional_loss": 0.6872988014482401,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 15,
+      "val_detection_loss": 4.638220014284603,
+      "conditional_loss": 0.6870278735827696,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 16,
+      "val_detection_loss": 4.633210423603729,
+      "conditional_loss": 0.6898095292005447,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 17,
+      "val_detection_loss": 4.629248553185008,
+      "conditional_loss": 0.6909232942393017,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 18,
+      "val_detection_loss": 4.6255047063731665,
+      "conditional_loss": 0.6909223876611682,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 19,
+      "val_detection_loss": 4.621414756056052,
+      "conditional_loss": 0.6923346185287526,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 20,
+      "val_detection_loss": 4.616246847651112,
+      "conditional_loss": 0.6916184398877604,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 21,
+      "val_detection_loss": 4.610979285072442,
+      "conditional_loss": 0.6921804957927967,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 22,
+      "val_detection_loss": 4.609296710047889,
+      "conditional_loss": 0.6905791156334249,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 23,
+      "val_detection_loss": 4.607864603924392,
+      "conditional_loss": 0.6889933681042709,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 24,
+      "val_detection_loss": 4.605644040970347,
+      "conditional_loss": 0.6882010087864381,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 25,
+      "val_detection_loss": 4.604710944932909,
+      "conditional_loss": 0.6852326066335691,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 26,
+      "val_detection_loss": 4.602692356660738,
+      "conditional_loss": 0.6720961867275427,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 27,
+      "val_detection_loss": 4.60286469794997,
+      "conditional_loss": 0.6699992823761686,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 28,
+      "val_detection_loss": 4.605402869794836,
+      "conditional_loss": 0.6703235318215034,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 29,
+      "val_detection_loss": 4.608732455938905,
+      "conditional_loss": 0.6680225801606359,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 30,
+      "val_detection_loss": 4.611737280634779,
+      "conditional_loss": 0.6663179013909097,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 31,
+      "val_detection_loss": 4.614660865697429,
+      "conditional_loss": 0.6651933838089563,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 32,
+      "val_detection_loss": 4.61738776980932,
+      "conditional_loss": 0.6644633888749234,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 33,
+      "val_detection_loss": 4.621473565173509,
+      "conditional_loss": 0.6637399335555689,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 34,
+      "val_detection_loss": 4.624279945939031,
+      "conditional_loss": 0.6640116716830814,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 35,
+      "val_detection_loss": 4.631516427850005,
+      "conditional_loss": 0.6629266320601903,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 36,
+      "val_detection_loss": 4.636540805874159,
+      "conditional_loss": 0.6618992817437437,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 37,
+      "val_detection_loss": 4.640670228843114,
+      "conditional_loss": 0.6612370611921133,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 38,
+      "val_detection_loss": 4.6444899041449,
+      "conditional_loss": 0.6613438789183258,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 39,
+      "val_detection_loss": 4.649298172500266,
+      "conditional_loss": 0.6601241453347709,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 40,
+      "val_detection_loss": 4.654708644852566,
+      "conditional_loss": 0.6602873868422837,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 41,
+      "val_detection_loss": 4.657914778095993,
+      "conditional_loss": 0.6604841486604224,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 42,
+      "val_detection_loss": 4.6630351022260275,
+      "conditional_loss": 0.6596021415711647,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 43,
+      "val_detection_loss": 4.66980808823552,
+      "conditional_loss": 0.6592471549900524,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 44,
+      "val_detection_loss": 4.6753222175578975,
+      "conditional_loss": 0.658853141025815,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 45,
+      "val_detection_loss": 4.683331100185912,
+      "conditional_loss": 0.6589291522349842,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 46,
+      "val_detection_loss": 4.691213776118791,
+      "conditional_loss": 0.6597620823135969,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 47,
+      "val_detection_loss": 4.699978348597809,
+      "conditional_loss": 0.6589145215260067,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 48,
+      "val_detection_loss": 4.707393092126702,
+      "conditional_loss": 0.6605773138824054,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 49,
+      "val_detection_loss": 4.717757893567109,
+      "conditional_loss": 0.6591384066945623,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    },
+    {
+      "experiment": "C06",
+      "epoch": 50,
+      "val_detection_loss": 4.728310042889274,
+      "conditional_loss": 0.6589481728994908,
+      "conditional_pre_updates": 0,
+      "conditional_pre_loss": null
+    }
+  ],
+  "snapshot_weight_tensor_comparison": "scheduled for full final verification; this node checks caches, origin, fit, trace and C04 optimizer counts"
+}

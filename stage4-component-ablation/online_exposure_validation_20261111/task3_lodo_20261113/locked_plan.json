@@ -1,0 +1,36 @@
+{
+  "phase": "registered",
+  "seed": 11,
+  "epochs": 100,
+  "batch_size": 12,
+  "K": 2,
+  "allowed_gpus": [
+    0,
+    1,
+    4,
+    5
+  ],
+  "methods": {
+    "Fixed": "T02_soft_fixed_adv2",
+    "Online": "M04_student25_r100_fixedT"
+  },
+  "folds": [
+    "India",
+    "Japan",
+    "United_States"
+  ],
+  "primary_protocol": "A",
+  "diagnostic_protocols": [
+    "B",
+    "epoch100"
+  ],
+  "temperature_mode": "fixed",
+  "online_feature_model": "student",
+  "online_target_update_rate": 1.0,
+  "online_warmup_epochs": 25,
+  "online_refresh_interval": 10,
+  "adversarial_weight": 0.029158658325890714,
+  "fab_weight": 0.3,
+  "multi_seed_started": false,
+  "new_mechanisms_started": false
+}

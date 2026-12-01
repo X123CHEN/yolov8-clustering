@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "source_only": true,
+  "student_updates": 0,
+  "anchors": 2,
+  "supports_image_head_adaptation_headroom": true,
+  "unseen_used": false,
+  "next": "C09 one detached image-head pre-step after first background refresh; direct C08"
+}

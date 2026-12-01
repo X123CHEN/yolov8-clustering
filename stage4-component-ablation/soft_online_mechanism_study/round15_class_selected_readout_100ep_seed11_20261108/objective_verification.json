@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "initial_logits_loss_and_feature_gradient_equal_to_C02": true,
+  "initialization_rng_equal": true,
+  "class_selected_outputs_used": true,
+  "target_detached": true,
+  "grl_sign": true,
+  "per_image_reduction": true,
+  "empty_roi_zero": true,
+  "head_parameters": 67208,
+  "control_parameters": 66434
+}

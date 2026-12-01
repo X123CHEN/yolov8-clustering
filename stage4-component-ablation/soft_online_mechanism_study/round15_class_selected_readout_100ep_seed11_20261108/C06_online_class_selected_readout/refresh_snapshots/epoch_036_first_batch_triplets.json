@@ -1,0 +1,1732 @@
+{
+  "epoch": 36,
+  "refresh_epoch": 35,
+  "image_indices": [
+    5864,
+    4765,
+    7012,
+    1456,
+    1834,
+    7392,
+    1059,
+    7573,
+    8135,
+    12022,
+    997,
+    6302
+  ],
+  "targets": [
+    [
+      0.0,
+      1.0,
+      0.835156261920929,
+      0.846875011920929,
+      0.3046875,
+      0.07187497615814209
+    ],
+    [
+      0.0,
+      2.0,
+      0.19843751192092896,
+      0.29609376192092896,
+      0.38750001788139343,
+      0.22343750298023224
+    ],
+    [
+      0.0,
+      2.0,
+      0.38593748211860657,
+      0.7835937738418579,
+      0.762499988079071,
+      0.37343746423721313
+    ],
+    [
+      1.0,
+      2.0,
+      0.34296876192092896,
+      0.746874988079071,
+      0.07968750596046448,
+      0.05312502384185791
+    ],
+    [
+      1.0,
+      2.0,
+      0.69921875,
+      0.778124988079071,
+      0.4671875238418579,
+      0.4437500238418579
+    ],
+    [
+      1.0,
+      3.0,
+      0.11328125,
+      0.953125,
+      0.10468750447034836,
+      0.04999995231628418
+    ],
+    [
+      1.0,
+      2.0,
+      0.2632812261581421,
+      0.9437500238418579,
+      0.13906249403953552,
+      0.11250001192092896
+    ],
+    [
+      2.0,
+      1.0,
+      0.2421875,
+      0.5835937261581421,
+      0.19375000894069672,
+      0.032812535762786865
+    ],
+    [
+      2.0,
+      0.0,
+      0.7914062738418579,
+      0.7679687738418579,
+      0.060937464237213135,
+      0.10781246423721313
+    ],
+    [
+      3.0,
+      2.0,
+      0.3343750238418579,
+      0.882031261920929,
+      0.5562500357627869,
+      0.2359374761581421
+    ],
+    [
+      4.0,
+      0.0,
+      0.4859375059604645,
+      0.65625,
+      0.043749988079071045,
+      0.1343749761581421
+    ],
+    [
+      4.0,
+      0.0,
+      0.590624988079071,
+      0.6531250476837158,
+      0.140625,
+      0.20625001192092896
+    ],
+    [
+      5.0,
+      2.0,
+      0.24296873807907104,
+      0.80859375,
+      0.1328124850988388,
+      0.11406254768371582
+    ],
+    [
+      5.0,
+      1.0,
+      0.43437498807907104,
+      0.7578125,
+      0.16875001788139343,
+      0.02812504768371582
+    ],
+    [
+      5.0,
+      1.0,
+      0.6242187023162842,
+      0.7554687261581421,
+      0.18281251192092896,
+      0.029687464237213135
+    ],
+    [
+      6.0,
+      2.0,
+      0.29609376192092896,
+      0.739062488079071,
+      0.3578124940395355,
+      0.4312499761581421
+    ],
+    [
+      6.0,
+      2.0,
+      0.6023437976837158,
+      0.6351562738418579,
+      0.11406248807907104,
+      0.10468751192092896
+    ],
+    [
+      6.0,
+      0.0,
+      0.5843750238418579,
+      0.7515624761581421,
+      0.15000003576278687,
+      0.43437498807907104
+    ],
+    [
+      7.0,
+      1.0,
+      0.5093749761581421,
+      0.6242187023162842,
+      0.543749988079071,
+      0.051562488079071045
+    ],
+    [
+      7.0,
+      0.0,
+      0.8468749523162842,
+      0.7171875238418579,
+      0.11250001192092896,
+      0.15312498807907104
+    ],
+    [
+      7.0,
+      0.0,
+      0.741406261920929,
+      0.5296875238418579,
+      0.1328125,
+      0.14687496423721313
+    ],
+    [
+      8.0,
+      0.0,
+      0.671093761920929,
+      0.9312499761581421,
+      0.03281247615814209,
+      0.09375
+    ],
+    [
+      8.0,
+      1.0,
+      0.539843738079071,
+      0.8273437023162842,
+      0.1484375,
+      0.042187511920928955
+    ],
+    [
+      8.0,
+      0.0,
+      0.5953124761581421,
+      0.76953125,
+      0.040625035762786865,
+      0.1265624761581421
+    ],
+    [
+      9.0,
+      1.0,
+      0.32656246423721313,
+      0.6929687261581421,
+      0.39687496423721313,
+      0.057812511920928955
+    ],
+    [
+      9.0,
+      0.0,
+      0.3734374940395355,
+      0.7171875238418579,
+      0.09375,
+      0.35312503576278687
+    ],
+    [
+      10.0,
+      2.0,
+      0.5062500238418579,
+      0.846875011920929,
+      0.768750011920929,
+      0.2124999761581421
+    ],
+    [
+      11.0,
+      2.0,
+      0.41093748807907104,
+      0.7890625,
+      0.2874999940395355,
+      0.421875
+    ],
+    [
+      11.0,
+      1.0,
+      0.07109375298023224,
+      0.8429687023162842,
+      0.12968750298023224,
+      0.035937488079071045
+    ],
+    [
+      11.0,
+      1.0,
+      0.10781250149011612,
+      0.73046875,
+      0.19062499701976776,
+      0.0390625
+    ]
+  ],
+  "initial_domains": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+  ],
+  "online_hard": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+  ],
+  "online_soft": [
+    [
+      0.9736117124557495,
+      0.02638830617070198
+    ],
+    [
+      0.9972432851791382,
+      0.00275672459974885
+    ],
+    [
+      0.9122995734214783,
+      0.08770043402910233
+    ],
+    [
+      0.0007383134216070175,
+      0.9992616772651672
+    ],
+    [
+      0.04495140165090561,
+      0.9550486207008362
+    ],
+    [
+      0.941290020942688,
+      0.058709993958473206
+    ],
+    [
+      0.02745814435184002,
+      0.972541868686676
+    ],
+    [
+      0.8248236775398254,
+      0.17517630755901337
+    ],
+    [
+      0.3642021417617798,
+      0.6357978582382202
+    ],
+    [
+      0.024621736258268356,
+      0.9753782749176025
+    ],
+    [
+      0.11378876864910126,
+      0.8862112164497375
+    ],
+    [
+      0.9736356139183044,
+      0.02636437863111496
+    ]
+  ],
+  "scales": {
+    "feat3": {
+      "actual_initial_pools": [
+        {
+          "pool": "inter_all",
+          "anchor": 0,
+          "positive": 22,
+          "negative": 2
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 1,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 2,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 3,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 4,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 6,
+          "positive": 12,
+          "negative": 5
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 7,
+          "positive": 0,
+          "negative": 4
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 8,
+          "positive": 19,
+          "negative": 15
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 9,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 10,
+          "positive": 19,
+          "negative": 26
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 11,
+          "positive": 21,
+          "negative": 26
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 12,
+          "positive": 16,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 13,
+          "positive": 28,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 14,
+          "positive": 0,
+          "negative": 19
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 15,
+          "positive": 12,
+          "negative": 17
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 16,
+          "positive": 12,
+          "negative": 17
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 17,
+          "positive": 19,
+          "negative": 15
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 18,
+          "positive": 0,
+          "negative": 20
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 19,
+          "positive": 10,
+          "negative": 18
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 20,
+          "positive": 10,
+          "negative": 18
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 21,
+          "positive": 10,
+          "negative": 22
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 22,
+          "positive": 0,
+          "negative": 23
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 23,
+          "positive": 10,
+          "negative": 22
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 24,
+          "positive": 0,
+          "negative": 19
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 25,
+          "positive": 19,
+          "negative": 15
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 26,
+          "positive": 12,
+          "negative": 11
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 27,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 28,
+          "positive": 22,
+          "negative": 19
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 29,
+          "positive": 22,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 0,
+          "positive": 22,
+          "negative": 2
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 1,
+          "positive": 12,
+          "negative": 5
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 2,
+          "positive": 12,
+          "negative": 23
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 3,
+          "positive": 12,
+          "negative": 23
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 4,
+          "positive": 12,
+          "negative": 22
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 6,
+          "positive": 12,
+          "negative": 5
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 7,
+          "positive": 0,
+          "negative": 4
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 8,
+          "positive": 19,
+          "negative": 22
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 12,
+          "positive": 6,
+          "negative": 13
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 13,
+          "positive": 28,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 14,
+          "positive": 0,
+          "negative": 19
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 18,
+          "positive": 0,
+          "negative": 20
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 19,
+          "positive": 8,
+          "negative": 18
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 20,
+          "positive": 8,
+          "negative": 18
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 21,
+          "positive": 19,
+          "negative": 22
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 22,
+          "positive": 0,
+          "negative": 23
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 23,
+          "positive": 19,
+          "negative": 22
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 27,
+          "positive": 12,
+          "negative": 22
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 28,
+          "positive": 22,
+          "negative": 19
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 29,
+          "positive": 22,
+          "negative": 27
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 9,
+          "positive": 16,
+          "negative": 25
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 10,
+          "positive": 17,
+          "negative": 26
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 11,
+          "positive": 17,
+          "negative": 26
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 15,
+          "positive": 16,
+          "negative": 17
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 16,
+          "positive": 26,
+          "negative": 17
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 17,
+          "positive": 10,
+          "negative": 15
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 25,
+          "positive": 10,
+          "negative": 15
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 26,
+          "positive": 16,
+          "negative": 11
+        }
+      ],
+      "hypothetical_online_pools": [
+        {
+          "pool": "inter_all",
+          "anchor": 0,
+          "positive": 22,
+          "negative": 2
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 1,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 2,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 3,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 4,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 6,
+          "positive": 12,
+          "negative": 5
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 7,
+          "positive": 0,
+          "negative": 4
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 8,
+          "positive": 19,
+          "negative": 15
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 9,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 10,
+          "positive": 19,
+          "negative": 26
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 11,
+          "positive": 21,
+          "negative": 26
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 12,
+          "positive": 16,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 13,
+          "positive": 28,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 14,
+          "positive": 0,
+          "negative": 19
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 15,
+          "positive": 12,
+          "negative": 17
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 16,
+          "positive": 12,
+          "negative": 17
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 17,
+          "positive": 19,
+          "negative": 15
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 18,
+          "positive": 0,
+          "negative": 20
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 19,
+          "positive": 10,
+          "negative": 18
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 20,
+          "positive": 10,
+          "negative": 18
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 21,
+          "positive": 10,
+          "negative": 22
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 22,
+          "positive": 0,
+          "negative": 23
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 23,
+          "positive": 10,
+          "negative": 22
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 24,
+          "positive": 0,
+          "negative": 19
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 25,
+          "positive": 19,
+          "negative": 15
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 26,
+          "positive": 12,
+          "negative": 11
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 27,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 28,
+          "positive": 22,
+          "negative": 19
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 29,
+          "positive": 22,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 0,
+          "positive": 7,
+          "negative": 2
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 1,
+          "positive": 12,
+          "negative": 5
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 2,
+          "positive": 12,
+          "negative": 5
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 3,
+          "positive": 12,
+          "negative": 5
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 4,
+          "positive": 12,
+          "negative": 20
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 6,
+          "positive": 12,
+          "negative": 5
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 7,
+          "positive": 0,
+          "negative": 4
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 8,
+          "positive": 19,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 12,
+          "positive": 6,
+          "negative": 13
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 13,
+          "positive": 28,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 14,
+          "positive": 0,
+          "negative": 19
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 18,
+          "positive": 0,
+          "negative": 20
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 19,
+          "positive": 8,
+          "negative": 18
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 20,
+          "positive": 8,
+          "negative": 18
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 27,
+          "positive": 12,
+          "negative": 20
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 28,
+          "positive": 14,
+          "negative": 19
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 29,
+          "positive": 14,
+          "negative": 27
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 9,
+          "positive": 16,
+          "negative": 25
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 10,
+          "positive": 21,
+          "negative": 26
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 11,
+          "positive": 21,
+          "negative": 26
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 15,
+          "positive": 16,
+          "negative": 17
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 16,
+          "positive": 26,
+          "negative": 17
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 17,
+          "positive": 21,
+          "negative": 15
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 21,
+          "positive": 10,
+          "negative": 22
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 22,
+          "positive": 24,
+          "negative": 23
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 23,
+          "positive": 10,
+          "negative": 22
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 24,
+          "positive": 22,
+          "negative": 25
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 25,
+          "positive": 10,
+          "negative": 15
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 26,
+          "positive": 16,
+          "negative": 11
+        }
+      ]
+    },
+    "feat2": {
+      "actual_initial_pools": [
+        {
+          "pool": "inter_all",
+          "anchor": 0,
+          "positive": 13,
+          "negative": 1
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 1,
+          "positive": 12,
+          "negative": 19
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 2,
+          "positive": 16,
+          "negative": 0
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 3,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 4,
+          "positive": 3,
+          "negative": 17
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 6,
+          "positive": 16,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 7,
+          "positive": 14,
+          "negative": 11
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 8,
+          "positive": 19,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 9,
+          "positive": 12,
+          "negative": 17
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 10,
+          "positive": 19,
+          "negative": 9
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 11,
+          "positive": 19,
+          "negative": 9
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 12,
+          "positive": 16,
+          "negative": 28
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 13,
+          "positive": 0,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 14,
+          "positive": 22,
+          "negative": 1
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 15,
+          "positive": 3,
+          "negative": 17
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 16,
+          "positive": 12,
+          "negative": 17
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 17,
+          "positive": 21,
+          "negative": 16
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 18,
+          "positive": 7,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 19,
+          "positive": 21,
+          "negative": 15
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 20,
+          "positive": 19,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 21,
+          "positive": 19,
+          "negative": 22
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 22,
+          "positive": 14,
+          "negative": 23
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 23,
+          "positive": 19,
+          "negative": 22
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 24,
+          "positive": 14,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 25,
+          "positive": 20,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 26,
+          "positive": 12,
+          "negative": 11
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 27,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 28,
+          "positive": 7,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 29,
+          "positive": 14,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 0,
+          "positive": 13,
+          "negative": 1
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 1,
+          "positive": 12,
+          "negative": 19
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 2,
+          "positive": 3,
+          "negative": 0
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 3,
+          "positive": 12,
+          "negative": 22
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 4,
+          "positive": 3,
+          "negative": 19
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 6,
+          "positive": 2,
+          "negative": 23
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 7,
+          "positive": 14,
+          "negative": 23
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 8,
+          "positive": 19,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 12,
+          "positive": 3,
+          "negative": 28
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 13,
+          "positive": 0,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 14,
+          "positive": 22,
+          "negative": 1
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 18,
+          "positive": 7,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 19,
+          "positive": 21,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 20,
+          "positive": 19,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 21,
+          "positive": 19,
+          "negative": 22
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 22,
+          "positive": 14,
+          "negative": 23
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 23,
+          "positive": 19,
+          "negative": 22
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 27,
+          "positive": 12,
+          "negative": 19
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 28,
+          "positive": 7,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 29,
+          "positive": 14,
+          "negative": 27
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 9,
+          "positive": 16,
+          "negative": 17
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 10,
+          "positive": 25,
+          "negative": 9
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 11,
+          "positive": 25,
+          "negative": 9
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 15,
+          "positive": 16,
+          "negative": 17
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 16,
+          "positive": 26,
+          "negative": 17
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 17,
+          "positive": 10,
+          "negative": 16
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 25,
+          "positive": 10,
+          "negative": 9
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 26,
+          "positive": 16,
+          "negative": 11
+        }
+      ],
+      "hypothetical_online_pools": [
+        {
+          "pool": "inter_all",
+          "anchor": 0,
+          "positive": 13,
+          "negative": 1
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 1,
+          "positive": 12,
+          "negative": 19
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 2,
+          "positive": 16,
+          "negative": 0
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 3,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 4,
+          "positive": 3,
+          "negative": 17
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 6,
+          "positive": 16,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 7,
+          "positive": 14,
+          "negative": 11
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 8,
+          "positive": 19,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 9,
+          "positive": 12,
+          "negative": 17
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 10,
+          "positive": 19,
+          "negative": 9
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 11,
+          "positive": 19,
+          "negative": 9
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 12,
+          "positive": 16,
+          "negative": 28
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 13,
+          "positive": 0,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 14,
+          "positive": 22,
+          "negative": 1
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 15,
+          "positive": 3,
+          "negative": 17
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 16,
+          "positive": 12,
+          "negative": 17
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 17,
+          "positive": 21,
+          "negative": 16
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 18,
+          "positive": 7,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 19,
+          "positive": 21,
+          "negative": 15
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 20,
+          "positive": 19,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 21,
+          "positive": 19,
+          "negative": 22
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 22,
+          "positive": 14,
+          "negative": 23
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 23,
+          "positive": 19,
+          "negative": 22
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 24,
+          "positive": 14,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 25,
+          "positive": 20,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 26,
+          "positive": 12,
+          "negative": 11
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 27,
+          "positive": 12,
+          "negative": 25
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 28,
+          "positive": 7,
+          "negative": 27
+        },
+        {
+          "pool": "inter_all",
+          "anchor": 29,
+          "positive": 14,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 0,
+          "positive": 13,
+          "negative": 1
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 1,
+          "positive": 12,
+          "negative": 19
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 2,
+          "positive": 3,
+          "negative": 0
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 3,
+          "positive": 12,
+          "negative": 5
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 4,
+          "positive": 3,
+          "negative": 19
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 6,
+          "positive": 2,
+          "negative": 19
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 7,
+          "positive": 14,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 8,
+          "positive": 19,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 12,
+          "positive": 3,
+          "negative": 28
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 13,
+          "positive": 0,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 14,
+          "positive": 7,
+          "negative": 1
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 18,
+          "positive": 7,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 19,
+          "positive": 8,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 20,
+          "positive": 19,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 27,
+          "positive": 12,
+          "negative": 19
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 28,
+          "positive": 7,
+          "negative": 27
+        },
+        {
+          "pool": "intra_0",
+          "anchor": 29,
+          "positive": 14,
+          "negative": 27
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 9,
+          "positive": 16,
+          "negative": 17
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 10,
+          "positive": 21,
+          "negative": 9
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 11,
+          "positive": 21,
+          "negative": 9
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 15,
+          "positive": 16,
+          "negative": 17
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 16,
+          "positive": 26,
+          "negative": 17
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 17,
+          "positive": 21,
+          "negative": 16
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 21,
+          "positive": 17,
+          "negative": 22
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 22,
+          "positive": 24,
+          "negative": 23
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 23,
+          "positive": 17,
+          "negative": 22
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 24,
+          "positive": 22,
+          "negative": 9
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 25,
+          "positive": 21,
+          "negative": 9
+        },
+        {
+          "pool": "intra_1",
+          "anchor": 26,
+          "positive": 16,
+          "negative": 11
+        }
+      ]
+    }
+  }
+}

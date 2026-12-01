@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "epochs": 100,
+  "seed": 11,
+  "images": 9433,
+  "domains": 7,
+  "selected_epoch": 27,
+  "initial_targets_match_M04": true,
+  "refresh_snapshots": [
+    {
+      "epoch": 25,
+      "before": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_025_before.pt",
+      "after": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_025_after.pt"
+    },
+    {
+      "epoch": 35,
+      "before": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_035_before.pt",
+      "after": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_035_after.pt"
+    },
+    {
+      "epoch": 45,
+      "before": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_045_before.pt",
+      "after": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_045_after.pt"
+    },
+    {
+      "epoch": 55,
+      "before": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_055_before.pt",
+      "after": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_055_after.pt"
+    },
+    {
+      "epoch": 65,
+      "before": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_065_before.pt",
+      "after": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_065_after.pt"
+    },
+    {
+      "epoch": 75,
+      "before": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_075_before.pt",
+      "after": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_075_after.pt"
+    },
+    {
+      "epoch": 85,
+      "before": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_085_before.pt",
+      "after": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_085_after.pt"
+    },
+    {
+      "epoch": 95,
+      "before": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_095_before.pt",
+      "after": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_095_after.pt"
+    }
+  ],
+  "standard_protocol": true,
+  "source_probes_complete": true,
+  "condition_usage_audit_complete": true,
+  "fab_batch_audit_complete": true,
+  "condition_usage_checkpoint_epoch": 27,
+  "comparison": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/final_comparison.csv"
+}

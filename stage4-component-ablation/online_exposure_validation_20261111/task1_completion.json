@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "experiments": 54,
+  "refresh_events": 472,
+  "all_events_confirmed": true,
+  "source_only": true,
+  "training_jobs_started": 0,
+  "unseen_metrics_read": false
+}

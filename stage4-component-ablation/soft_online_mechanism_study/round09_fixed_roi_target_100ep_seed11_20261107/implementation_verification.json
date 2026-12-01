@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "pre_refresh_nonzero_three_steps_bitwise_equal_C01": true,
+  "matched_groups": [
+    "model",
+    "ema",
+    "optimizer",
+    "discriminators",
+    "critic_optimizers",
+    "conditional_head",
+    "conditional_optimizer",
+    "torch_rng",
+    "cuda_rng",
+    "numpy_rng",
+    "python_rng",
+    "latent_domain",
+    "global_step"
+  ],
+  "initial_targets_match_C01": true,
+  "forced_refresh_roi_targets_remain_initial": true,
+  "forced_refresh_image_targets_equal_updated_cache": true,
+  "target_routing_distinct_source_feature_fixture": true,
+  "full_source_refresh_completed": true,
+  "target_routing_fixture": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_025_source_features.npy",
+  "target_detached": true,
+  "target_changes_roi_gradient": true,
+  "finite_nonzero_roi_gradient": true,
+  "max_batch_target_difference": 0.8953545689582825,
+  "changed_source_files": [
+    "component_config.py",
+    "new_experiments/component_ablation/training.py"
+  ],
+  "torch": "2.1.1+cu121",
+  "numpy": "1.26.4",
+  "python": "3.10.20"
+}

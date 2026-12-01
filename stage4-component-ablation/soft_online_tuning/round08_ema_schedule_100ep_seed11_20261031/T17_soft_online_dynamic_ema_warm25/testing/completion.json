@@ -1,0 +1,6 @@
+{
+  "experiment": "T17_soft_online_dynamic_ema_warm25",
+  "domains_completed": 7,
+  "images": 9433,
+  "smoke_test": false
+}

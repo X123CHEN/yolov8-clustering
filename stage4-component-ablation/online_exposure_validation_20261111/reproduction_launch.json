@@ -1,0 +1,15 @@
+{
+  "pid": 3312058,
+  "command": [
+    "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+    "-u",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproduction_controller.py"
+  ],
+  "dependency": "epoch100_completion.json",
+  "preflight_same_GPU_pairs": [
+    "T02",
+    "T05",
+    "M04",
+    "C08"
+  ]
+}

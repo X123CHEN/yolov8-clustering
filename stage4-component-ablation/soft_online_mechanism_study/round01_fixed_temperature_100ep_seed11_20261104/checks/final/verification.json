@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "experiments": {
+    "M01_student25_r050_fixedT": {
+      "passed": true,
+      "epochs": 100,
+      "images": 9433,
+      "selected_epoch": 27,
+      "selected_refreshes": [
+        25
+      ],
+      "initial_and_first_refresh_geometry_equal": true,
+      "only_temperature_change": true
+    },
+    "M02_ema25_r050_fixedT": {
+      "passed": true,
+      "epochs": 100,
+      "images": 9433,
+      "selected_epoch": 32,
+      "selected_refreshes": [
+        25
+      ],
+      "initial_and_first_refresh_geometry_equal": true,
+      "only_temperature_change": true
+    },
+    "M03_ema20_r050_fixedT": {
+      "passed": true,
+      "epochs": 100,
+      "images": 9433,
+      "selected_epoch": 26,
+      "selected_refreshes": [
+        20
+      ],
+      "initial_and_first_refresh_geometry_equal": true,
+      "only_temperature_change": true
+    },
+    "M04_student25_r100_fixedT": {
+      "passed": true,
+      "epochs": 100,
+      "images": 9433,
+      "selected_epoch": 31,
+      "selected_refreshes": [
+        25
+      ],
+      "initial_and_first_refresh_geometry_equal": true,
+      "only_temperature_change": true
+    }
+  },
+  "goal_reached": false
+}

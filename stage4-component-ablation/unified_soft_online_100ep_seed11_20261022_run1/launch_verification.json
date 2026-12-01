@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-10-22T20:32:28.970220+08:00",
+  "jobs": {
+    "B_soft_fixed": {
+      "gpu": 4,
+      "first_batch_matches_preflight": true,
+      "first_batch": {
+        "epoch": 1,
+        "step": 1,
+        "detection": 1880.397705078125,
+        "adversarial": 0.6787640452384949,
+        "triplet": 2.2701950073242188,
+        "critic": 0.6787640452384949,
+        "valid_triplet_anchors": 140,
+        "gradient_norm": 10481.0166015625,
+        "grl_coeff": 0.0,
+        "alpha_domain": 0.014579329162945357,
+        "domain_valid_samples": 12,
+        "domain_supervision_ratio": 1.0,
+        "total": 1881.088623046875
+      }
+    },
+    "C_hard_online": {
+      "gpu": 5,
+      "first_batch_matches_preflight": true,
+      "first_batch": {
+        "epoch": 1,
+        "step": 1,
+        "detection": 1880.397705078125,
+        "adversarial": 0.7253684401512146,
+        "triplet": 2.2701950073242188,
+        "critic": 0.7253684401512146,
+        "valid_triplet_anchors": 140,
+        "gradient_norm": 10481.0166015625,
+        "grl_coeff": 0.0,
+        "alpha_domain": 0.014579329162945357,
+        "domain_valid_samples": 12,
+        "domain_supervision_ratio": 1.0,
+        "total": 1881.08935546875
+      }
+    }
+  }
+}

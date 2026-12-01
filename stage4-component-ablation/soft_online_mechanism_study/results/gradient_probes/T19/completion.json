@@ -1,0 +1,15 @@
+{
+  "experiment": "T19",
+  "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/T19_soft_online_dynamic_target050/training_state.pt",
+  "epoch": 100,
+  "batches": 64,
+  "samples": 768,
+  "seed": 11,
+  "gpu": "1",
+  "grl_coefficient": 0.9999092042625952,
+  "domain_weight": 0.029158658325890714,
+  "source_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/source_snapshot",
+  "mode": "train-mode forward/backward probes; no optimizer updates; in-memory BatchNorm only",
+  "limitation": "Final student and matching discriminator only; cannot explain selected early EMA checkpoint gradients.",
+  "fab": "not evaluated or modified"
+}

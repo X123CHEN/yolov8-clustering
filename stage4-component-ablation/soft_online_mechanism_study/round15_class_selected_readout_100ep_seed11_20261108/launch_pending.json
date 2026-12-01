@@ -1,0 +1,21 @@
+{
+  "command": "/data4/czh/anaconda3/envs/yolo_dg/bin/python /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/launch.py",
+  "source_frozen": true,
+  "requires_host_execution": true,
+  "allowed_gpus": [
+    0,
+    1,
+    4,
+    5
+  ],
+  "fresh_idle_check_required": true,
+  "duplicate_run_guard": true,
+  "retry_at": "next actual experiment event, or explicit host execution",
+  "unseen_ap_used": false,
+  "status": "launched",
+  "pending": false,
+  "controller_pid": 2465668,
+  "training_pid": 2466455,
+  "gpu": 5,
+  "started": "2026-11-08T04:35:14.049348"
+}

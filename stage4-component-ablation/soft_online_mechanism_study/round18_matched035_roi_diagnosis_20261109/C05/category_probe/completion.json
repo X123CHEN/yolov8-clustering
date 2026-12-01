@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "source_only": true,
+  "epoch": 35,
+  "probe": "fixed C1 balanced multinomial logistic regression",
+  "student_updates": 0,
+  "head_updates": 0
+}

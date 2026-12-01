@@ -1,0 +1,130 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-04T16:51:58.960033+08:00",
+  "scope": "first_50_epochs_and_refreshes_through_completed_epoch_50",
+  "jobs": {
+    "T35_soft_fixed_adv2_tau0375": {
+      "checked_epochs": 50,
+      "actual_config_matches_plan": true,
+      "source_images_per_epoch": 12742,
+      "steps_per_epoch": 1062,
+      "alpha_domain": 0.029158658325890714,
+      "initial_temperature": 83.27252214424371,
+      "temperature_multiplier": 0.375,
+      "online": false,
+      "fixed_targets_unchanged": true,
+      "feature_model": "S0 fixed",
+      "feature_evidence": "actual run_config and frozen training call path; no per-refresh model identity field",
+      "refreshes": [],
+      "all_losses_finite": true,
+      "schedule_and_target_caches_verified": true
+    },
+    "T36_soft_online_target050_tau0375": {
+      "checked_epochs": 50,
+      "actual_config_matches_plan": true,
+      "source_images_per_epoch": 12742,
+      "steps_per_epoch": 1062,
+      "alpha_domain": 0.029158658325890714,
+      "initial_temperature": 83.27252214424371,
+      "temperature_multiplier": 0.375,
+      "online": true,
+      "fixed_targets_unchanged": false,
+      "feature_model": "student",
+      "feature_evidence": "actual run_config and frozen training call path; no per-refresh model identity field",
+      "refreshes": [
+        {
+          "epoch": 25,
+          "temperature": 155.08163253725354,
+          "raw_l1": 0.2667423188686371,
+          "actual_l1": 0.13337115943431854,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            6304,
+            6438
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 35,
+          "temperature": 153.37331448279497,
+          "raw_l1": 0.12087297439575195,
+          "actual_l1": 0.06043648719787598,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5722,
+            7020
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 45,
+          "temperature": 129.2600545184069,
+          "raw_l1": 0.08655770123004913,
+          "actual_l1": 0.04327885061502457,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            6091,
+            6651
+          ],
+          "cache_formula_exact": true
+        }
+      ],
+      "all_losses_finite": true,
+      "schedule_and_target_caches_verified": true
+    },
+    "T37_soft_online_target050_tau0625": {
+      "checked_epochs": 50,
+      "actual_config_matches_plan": true,
+      "source_images_per_epoch": 12742,
+      "steps_per_epoch": 1062,
+      "alpha_domain": 0.029158658325890714,
+      "initial_temperature": 138.78753690707285,
+      "temperature_multiplier": 0.625,
+      "online": true,
+      "fixed_targets_unchanged": false,
+      "feature_model": "student",
+      "feature_evidence": "actual run_config and frozen training call path; no per-refresh model identity field",
+      "refreshes": [
+        {
+          "epoch": 25,
+          "temperature": 263.44498001426655,
+          "raw_l1": 0.12308654934167862,
+          "actual_l1": 0.06154327467083931,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5900,
+            6842
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 35,
+          "temperature": 263.49969132887185,
+          "raw_l1": 0.05937247723340988,
+          "actual_l1": 0.02968623861670494,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5900,
+            6842
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 45,
+          "temperature": 234.14256582488088,
+          "raw_l1": 0.045851435512304306,
+          "actual_l1": 0.022925717756152153,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5718,
+            7024
+          ],
+          "cache_formula_exact": true
+        }
+      ],
+      "all_losses_finite": true,
+      "schedule_and_target_caches_verified": true
+    }
+  },
+  "decision": "Continue unchanged full 100 epochs and automatic seven-domain evaluation; await completion notice."
+}

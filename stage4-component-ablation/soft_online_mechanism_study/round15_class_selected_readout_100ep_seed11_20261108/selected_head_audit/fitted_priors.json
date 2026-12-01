@@ -1,0 +1,27 @@
+{
+  "fitted_image_split": "train",
+  "priors": {
+    "selected_actual_q": {
+      "class_prior": [
+        [
+          0.3532223820259867,
+          0.6467776179740133
+        ],
+        [
+          0.47247627732609965,
+          0.5275237226739004
+        ],
+        [
+          0.6424069841712121,
+          0.35759301582878783
+        ],
+        [
+          0.3738919216913194,
+          0.6261080783086806
+        ]
+      ]
+    }
+  },
+  "weighting": "1 / valid ROI count in image",
+  "selected_checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/best_training_state.pt"
+}

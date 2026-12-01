@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "source_only": true,
+  "epoch": 35,
+  "target_epoch": 25,
+  "targets_exactly_equal": true,
+  "baseline25_cache_reused": true,
+  "student_updates": 0,
+  "effects": [
+    {
+      "comparison": "own_head_C07_minus_C05",
+      "delta_ce": 0.10844896725393537,
+      "ci_low": 0.1043281603637056,
+      "ci_high": 0.11272566922641716
+    },
+    {
+      "comparison": "C05_feature_change_fixed_H25",
+      "delta_ce": 0.3017460808900354,
+      "ci_low": 0.29183191435131584,
+      "ci_high": 0.31239718416460155
+    },
+    {
+      "comparison": "C05_head_update_fixed_F35",
+      "delta_ce": -0.20139279253525533,
+      "ci_low": -0.21144972398863868,
+      "ci_high": -0.19230629574908734
+    },
+    {
+      "comparison": "C07_feature_change_fixed_H25",
+      "delta_ce": 0.40778810144091965,
+      "ci_low": 0.394799439136598,
+      "ci_high": 0.418858761138063
+    },
+    {
+      "comparison": "C07_head_update_fixed_F35",
+      "delta_ce": -0.19898584583220427,
+      "ci_low": -0.20586709066636194,
+      "ci_high": -0.19097268517475416
+    }
+  ]
+}

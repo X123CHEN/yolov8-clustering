@@ -1,0 +1,14 @@
+{
+  "pid": 3587358,
+  "gpu": 5,
+  "command": [
+    "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/sources/T29/train_components.py",
+    "--experiment",
+    "T29_soft_online_ema_target050_warm25",
+    "--results_path",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29"
+  ],
+  "cwd": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111",
+  "started": "2026-11-12T07:30:48.559114"
+}

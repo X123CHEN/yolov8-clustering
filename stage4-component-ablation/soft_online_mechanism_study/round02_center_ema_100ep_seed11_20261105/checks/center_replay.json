@@ -1,0 +1,21 @@
+{
+  "disabled": {
+    "passed": true,
+    "center_rate": 1.0,
+    "target_rate": 1.0,
+    "images": 12742,
+    "temperature": 111.03002952565828,
+    "max_center_formula_error": 0.0,
+    "state_restore": true
+  },
+  "center050": {
+    "passed": true,
+    "center_rate": 0.5,
+    "target_rate": 1.0,
+    "images": 12742,
+    "temperature": 111.03002952565828,
+    "max_center_formula_error": 0.0,
+    "state_restore": true,
+    "kmeans_label_permutation_invariant": true
+  }
+}

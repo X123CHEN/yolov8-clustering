@@ -1,0 +1,138 @@
+{
+  "complete": true,
+  "domains_completed": 7,
+  "comparison": [
+    {
+      "split": "all7",
+      "selected_epoch": 30,
+      "baseline_voc_map50": 0.4101899856009536,
+      "tta_voc_map50": 0.4200234149478521,
+      "voc_map50_delta_pp": 0.9833429346898515,
+      "baseline_coco_map50": 0.40782562583755644,
+      "tta_coco_map50": 0.41671337499210637,
+      "coco_map50_delta_pp": 0.8887749154549929,
+      "baseline_coco_map50_95": 0.18738924184400593,
+      "tta_coco_map50_95": 0.19177511184001395,
+      "coco_map50_95_delta_pp": 0.4385869996008013
+    },
+    {
+      "split": "source3",
+      "selected_epoch": 30,
+      "baseline_voc_map50": 0.5917151161198313,
+      "tta_voc_map50": 0.5952038595207827,
+      "voc_map50_delta_pp": 0.34887434009513996,
+      "baseline_coco_map50": 0.5883524098221021,
+      "tta_coco_map50": 0.5930806311791,
+      "coco_map50_delta_pp": 0.4728221356997908,
+      "baseline_coco_map50_95": 0.29323036105847095,
+      "tta_coco_map50_95": 0.2921315762906524,
+      "coco_map50_95_delta_pp": -0.10987847678185503
+    },
+    {
+      "split": "target4",
+      "selected_epoch": 30,
+      "baseline_voc_map50": 0.27404613771179526,
+      "tta_voc_map50": 0.2886380815181542,
+      "voc_map50_delta_pp": 1.459194380635892,
+      "baseline_coco_map50": 0.27243053784914717,
+      "tta_coco_map50": 0.28443793285186114,
+      "coco_map50_delta_pp": 1.2007395002713972,
+      "baseline_coco_map50_95": 0.10800840243315724,
+      "tta_coco_map50_95": 0.1165077635020351,
+      "coco_map50_95_delta_pp": 0.8499361068877859
+    }
+  ],
+  "per_domain": [
+    {
+      "domain": "Japan",
+      "images": 790,
+      "baseline_voc_map50": 0.5982896483780609,
+      "tta_voc_map50": 0.6074718754701945,
+      "voc_map50_delta_pp": 0.9182227092133677,
+      "baseline_coco_map50": 0.5924076293355937,
+      "tta_coco_map50": 0.6033832726571139,
+      "coco_map50_delta_pp": 1.0975643321520234,
+      "baseline_coco_map50_95": 0.2714082994799038,
+      "tta_coco_map50_95": 0.2798077952740796,
+      "coco_map50_95_delta_pp": 0.8399495794175815
+    },
+    {
+      "domain": "India",
+      "images": 323,
+      "baseline_voc_map50": 0.48837211100519945,
+      "tta_voc_map50": 0.4675561974433736,
+      "voc_map50_delta_pp": -2.0815913561825825,
+      "baseline_coco_map50": 0.48660223943341085,
+      "tta_coco_map50": 0.4675439890128507,
+      "coco_map50_delta_pp": -1.905825042056014,
+      "baseline_coco_map50_95": 0.20948474923633864,
+      "tta_coco_map50_95": 0.19331467153298681,
+      "coco_map50_95_delta_pp": -1.6170077703351826
+    },
+    {
+      "domain": "United_States",
+      "images": 481,
+      "baseline_voc_map50": 0.6884835889762334,
+      "tta_voc_map50": 0.7105835056487799,
+      "voc_map50_delta_pp": 2.2099916672546516,
+      "baseline_coco_map50": 0.6860473606973022,
+      "tta_coco_map50": 0.7083146318673356,
+      "coco_map50_delta_pp": 2.2267271170033354,
+      "baseline_coco_map50_95": 0.3987980344591703,
+      "tta_coco_map50_95": 0.4032722620648907,
+      "coco_map50_95_delta_pp": 0.44742276057204156
+    },
+    {
+      "domain": "Norway",
+      "images": 2914,
+      "baseline_voc_map50": 0.12282524090197826,
+      "tta_voc_map50": 0.144383308087982,
+      "voc_map50_delta_pp": 2.155806718600374,
+      "baseline_coco_map50": 0.12543469771642987,
+      "tta_coco_map50": 0.14555014904567914,
+      "coco_map50_delta_pp": 2.0115451329249274,
+      "baseline_coco_map50_95": 0.04504117122636158,
+      "tta_coco_map50_95": 0.05306031871189037,
+      "coco_map50_95_delta_pp": 0.8019147485528788
+    },
+    {
+      "domain": "new_Czech",
+      "images": 1072,
+      "baseline_voc_map50": 0.2549833037338196,
+      "tta_voc_map50": 0.25417194236516955,
+      "voc_map50_delta_pp": -0.08113613686500654,
+      "baseline_coco_map50": 0.25123617638551393,
+      "tta_coco_map50": 0.2505761032709633,
+      "coco_map50_delta_pp": -0.066007311455063,
+      "baseline_coco_map50_95": 0.0818372263300689,
+      "tta_coco_map50_95": 0.08607122995618179,
+      "coco_map50_95_delta_pp": 0.4234003626112884
+    },
+    {
+      "domain": "new_China_Drone",
+      "images": 1919,
+      "baseline_voc_map50": 0.3333727262820937,
+      "tta_voc_map50": 0.3480470424550501,
+      "voc_map50_delta_pp": 1.4674316172956392,
+      "baseline_coco_map50": 0.3341706355327574,
+      "tta_coco_map50": 0.34793296661168266,
+      "coco_map50_delta_pp": 1.3762331078925272,
+      "baseline_coco_map50_95": 0.14547894114064375,
+      "tta_coco_map50_95": 0.15502846463674716,
+      "coco_map50_95_delta_pp": 0.9549523496103413
+    },
+    {
+      "domain": "new_China_MotorBike",
+      "images": 1934,
+      "baseline_voc_map50": 0.38500327992928945,
+      "tta_voc_map50": 0.40795003316441514,
+      "voc_map50_delta_pp": 2.2946753235125685,
+      "baseline_coco_map50": 0.37888064176188757,
+      "tta_coco_map50": 0.39369251247911946,
+      "coco_map50_delta_pp": 1.481187071723189,
+      "baseline_coco_map50_95": 0.1596762710355547,
+      "tta_coco_map50_95": 0.17187104070332104,
+      "coco_map50_95_delta_pp": 1.2194769667766336
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "complete": true,
+  "anchor": "selected_best",
+  "source_only": true,
+  "student_updates": 0,
+  "head_only": true,
+  "head_epochs": 20,
+  "head_updates": 12740,
+  "source_train_images": 7644,
+  "source_test_images": 2549,
+  "original_test_ce": 0.6741941200916256,
+  "adapted_test_ce": 0.6204115410372315,
+  "class_prior_test_ce": 0.6649985565723153,
+  "adapted_minus_original": -0.05378257905439413,
+  "adapted_minus_original_ci": [
+    -0.055600395456785835,
+    -0.05160331172761627
+  ],
+  "adapted_minus_class_prior": -0.044587015535083915,
+  "adapted_minus_class_prior_ci": [
+    -0.04662645107194149,
+    -0.042151244746275296
+  ],
+  "adapted_within_class_shuffle_ce_delta": 0.04873663089050611,
+  "adapted_within_class_shuffle_ce_delta_ci": [
+    0.04640328577592364,
+    0.05083866384649206
+  ],
+  "supports_adaptation_headroom": true,
+  "unseen_used": false,
+  "detection_ap_read": false,
+  "original_paired_checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/C04_online_roi_head_prestep/best_training_state.pt",
+  "optimizer_state_resumed": true,
+  "limitation": "fixed eval/no-augmentation features; source head adaptation, not a detection-training outcome"
+}

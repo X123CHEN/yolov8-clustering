@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "seed": 11,
+  "epochs": 100,
+  "A_regression": {
+    "passed": true,
+    "steps": 3,
+    "training_images": 36,
+    "validation_images": 13,
+    "exact_model_ema_discriminator_optimizer_rng": true,
+    "exact_gradient_norms": true,
+    "same_historical_training_config": true
+  },
+  "modes": {
+    "A_hard_fixed": {
+      "passed": true,
+      "steps": 3,
+      "full_source_refresh": false,
+      "fab_and_domain_gradients": true,
+      "cache_checkpoint": true,
+      "temperature": 111.03002952565828
+    },
+    "B_soft_fixed": {
+      "passed": true,
+      "steps": 3,
+      "full_source_refresh": false,
+      "fab_and_domain_gradients": true,
+      "cache_checkpoint": true,
+      "temperature": 111.03002952565828
+    },
+    "C_hard_online": {
+      "passed": true,
+      "steps": 3,
+      "full_source_refresh": true,
+      "fab_and_domain_gradients": true,
+      "cache_checkpoint": true,
+      "temperature": 111.03002952565828
+    },
+    "D_soft_online": {
+      "passed": true,
+      "steps": 3,
+      "full_source_refresh": true,
+      "fab_and_domain_gradients": true,
+      "cache_checkpoint": true,
+      "temperature": 111.03002952565828
+    }
+  },
+  "soft_target_detached": true,
+  "stage1_stage2_standard_evaluation_matches": true,
+  "cache_restore_passed": true,
+  "refresh_preserves_first_batch_and_task_gradients": true
+}

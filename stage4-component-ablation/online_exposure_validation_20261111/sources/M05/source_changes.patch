@@ -1,0 +1,43 @@
+--- historical/training.py
++++ preserved/training.py
+@@ -32,6 +32,9 @@
+     soft_domain_loss, refresh_due)
+ 
+ from component_config import DEFAULT_EXPERIMENT, EVALUATION, EXPERIMENTS, resolve
++
++
++from exposure_trace import ExposureTrace
+ 
+ 
+ def main():
+@@ -257,13 +260,17 @@
+         torch.cuda.set_rng_state_all([value.cpu() for value in state['cuda_rng']])
+         np.random.set_state(state['numpy_rng']); random.setstate(state['python_rng'])
+     epochs = args.smoke_epochs if args.smoke_steps else args.epochs
++    _exposure = ExposureTrace(save, components, config)
+     for epoch in range(starting_epoch, epochs):
+         refresh_time = 0.
+         if online and (refresh_due(epoch, components['online_warmup_epochs'],
+                 components['online_refresh_interval'], cache.last_refresh_epoch)
+                 or (args.smoke_refresh and epoch == 0 and not args.resume)):
+             feature_model = ema.ema if components['online_feature_model'] == 'ema' else model
++            _exposure.save_boundary(epoch, 'before', locals())
+             refresh_time = cache.refresh(feature_model, epoch, args.batch_size, args.num_workers)['refresh_time_s']
++            _exposure.save_boundary(epoch, 'after', locals())
++        _exposure.start_epoch(epoch + 1, locals())
+         started = time.time()
+         generator.manual_seed(args.seed + epoch)
+         dataset.base.epoch_now = epoch
+@@ -443,10 +450,11 @@
+         atomic_save(dict(epoch=epoch + 1, model=model.state_dict(), ema=ema.ema.state_dict(), ema_updates=ema.updates,
+                          optimizer=optimizer.state_dict(), discriminators=[d.state_dict() for d in discriminators],
+                          critic_optimizers=[o.state_dict() for o in critic_opts], best_val_loss=best, config=config,
+-                         torch_rng=torch.get_rng_state(), cuda_rng=torch.cuda.get_rng_state_all(),
++                         fixed_scaler=dict(mean=cache.mean, scale=cache.scale) if cache else None, loader_generator_rng=generator.get_state(), exposure_record=dict(_exposure.current_record), source_validation_loss=val_loss, torch_rng=torch.get_rng_state(), cuda_rng=torch.cuda.get_rng_state_all(),
+                          numpy_rng=np.random.get_state(), python_rng=random.getstate(), global_step=global_step,
+                          latent_domain=cache.state_dict() if cache else None,
+                          scheduler=dict(kind='cos', epochs=args.epochs, lr=lr, min_lr=min_lr)), save / 'training_state.pt')
++        _exposure.archive_epoch(epoch + 1, locals())
+     history.writer.close()
+     atomic_json(save / 'completion.json', dict(epochs_completed=epochs, smoke_test=bool(args.smoke_steps), best_val_loss=best))
+ 

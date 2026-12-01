@@ -1,0 +1,45 @@
+{
+  "complete": true,
+  "jobs": {
+    "00_detector_only": {
+      "gpu": 0,
+      "screen": "unified_00_gpu0_20261021_121703",
+      "phase": "complete",
+      "worker_pid": 4122695,
+      "updated_at": "2026-10-22T01:11:03.771599+08:00",
+      "epochs_completed": 100,
+      "child_pid": 116636,
+      "selected_epoch": 22
+    },
+    "01_country_multi_unique": {
+      "gpu": 1,
+      "screen": "unified_01_gpu1_20261021_121703",
+      "phase": "complete",
+      "worker_pid": 4122698,
+      "updated_at": "2026-10-22T09:00:03.785912+08:00",
+      "epochs_completed": 100,
+      "child_pid": 161556,
+      "selected_epoch": 32
+    },
+    "02_latent_multi_unique": {
+      "gpu": 2,
+      "screen": "unified_02_gpu2_20261021_121703",
+      "phase": "complete",
+      "worker_pid": 4122701,
+      "updated_at": "2026-10-22T03:25:17.057384+08:00",
+      "epochs_completed": 100,
+      "child_pid": 131677,
+      "selected_epoch": 30
+    },
+    "03_latent_kway_hard": {
+      "gpu": 3,
+      "screen": "unified_03_gpu3_20261021_121703",
+      "phase": "complete",
+      "worker_pid": 4122703,
+      "updated_at": "2026-10-22T10:04:03.205558+08:00",
+      "epochs_completed": 100,
+      "child_pid": 165388,
+      "selected_epoch": 28
+    }
+  }
+}

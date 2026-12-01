@@ -1,0 +1,157 @@
+--- M04/component_config.py
++++ M05/component_config.py
+@@ -487,3 +487,38 @@
+                                'experiment': 'M01_student25_r050_fixedT'}})
+ EXPERIMENT_GROUPS['soft_online_mechanism_fixed_temperature'] = ['M02_ema25_r050_fixedT', 'M04_student25_r100_fixedT', 'M03_ema20_r050_fixedT', 'M01_student25_r050_fixedT']
+ RUN_QUEUES['soft_online_mechanism_fixed_temperature'] = [['M02_ema25_r050_fixedT'], ['M04_student25_r100_fixedT'], ['M03_ema20_r050_fixedT'], ['M01_student25_r050_fixedT']]
++
++EXPERIMENTS['M05_student25_r100_fixedT_center050'] = {'epochs': 100,
++ 'seed': 11,
++ 'batch_size': 12,
++ 'num_workers': 8,
++ 'nominal_lr': 0.01,
++ 'min_lr_ratio': 0.01,
++ 'momentum': 0.937,
++ 'weight_decay': 0.0005,
++ 'critic_lr': 1e-05,
++ 'critic_betas': [0.9, 0.999],
++ 'gradient_clip': 2.0,
++ 'detection_weight': 1.0,
++ 'fab_weight': 0.3,
++ 'soft_assignment': True,
++ 'online_clustering': True,
++ 'temperature_multiplier': 0.5,
++ 'temperature_mode': 'fixed',
++ 'gradient_probe_steps': [0, 265, 531, 796],
++ 'online_warmup_epochs': 25,
++ 'online_refresh_interval': 10,
++ 'online_target_update_rate': 1.0,
++ 'online_feature_model': 'student',
++ 'title': 'M04配方中心更新率0.5',
++ 'gpu': 7,
++ 'domain_partition': 'latent',
++ 'adversary': 'kway',
++ 'fab': True,
++ 'adversarial_weight': 0.029158658325890714,
++ 'reference_experiment': 'M04_student25_r100_fixedT',
++ 'change_summary': '仅中心更新改为对齐后0.5旧中心+0.5新K-means中心；目标更新率仍为1',
++ 'hypothesis': '中心平滑能否缓解固定温度、完整目标替换下的刷新结构跳变，同时保持检测效果',
++ 'primary_metric': 'all7_voc_map50',
++ 'experiment': 'M05_student25_r100_fixedT_center050',
++ 'center_update_rate': 0.5}
+--- M04/new_experiments/component_ablation/latent_domain.py
++++ M05/new_experiments/component_ablation/latent_domain.py
+@@ -127,14 +127,18 @@
+ 
+ class DomainTargetCache:
+     def __init__(self, project, paths, owners, folder, mode, update, temperature_multiplier=0.5, initialize=True,
+-                 temperature_mode='fixed', target_update_rate=1.0):
++                 temperature_mode='fixed', target_update_rate=1.0, center_update_rate=1.0):
+         self.project, self.paths = Path(project), list(paths)
+         self.folder = Path(folder)
+         self.folder.mkdir(parents=True, exist_ok=True)
+         self.mode, self.update = mode, update
+         self.temperature_multiplier, self.temperature_mode = temperature_multiplier, temperature_mode
+         self.target_update_rate = target_update_rate
++        if not 0 < center_update_rate <= 1:
++            raise ValueError("Center update rate must lie in (0, 1]")
++        self.center_update_rate = center_update_rate
+         features, self.mean, self.scale, self.centers, self.temperature = load_initial(project, paths, owners, temperature_multiplier)
++        self.proposed_centers = self.centers.copy()
+         self.hard = np.array([owners[path] for path in paths], dtype=np.int64)
+         self.soft = membership(distances(features, self.centers), self.temperature).astype(np.float32)
+         self.last_refresh_epoch = 0
+@@ -152,6 +156,7 @@
+     def state_dict(self):
+         return dict(centers=self.centers, temperature=self.temperature, hard=self.hard, soft=self.soft,
+                     target_update_rate=self.target_update_rate,
++                    center_update_rate=self.center_update_rate, proposed_centers=self.proposed_centers,
+                     last_refresh_epoch=self.last_refresh_epoch,
+                     total_refresh_time_s=self.total_refresh_time_s)
+ 
+@@ -162,7 +167,8 @@
+     def save_cache(self, epoch, distance):
+         np.savez_compressed(self.folder / f'epoch_{epoch:03d}.npz', centers=self.centers,
+                             hard=self.hard, soft=self.soft, distances=distance, temperature=self.temperature,
+-                            target_update_rate=self.target_update_rate)
++                            target_update_rate=self.target_update_rate,
++                            center_update_rate=self.center_update_rate, proposed_centers=self.proposed_centers)
+ 
+     def refresh(self, student, completed_epochs, batch_size, workers):
+         started = time.perf_counter()
+@@ -180,6 +186,10 @@
+             swap = np.count_nonzero(labels != self.hard) > np.count_nonzero(1 - labels != self.hard)
+             if swap:
+                 centers = centers[::-1].copy()
++            self.proposed_centers = centers.copy()
++            proposed_movement = np.linalg.norm(centers-self.centers, axis=1)
++            if self.center_update_rate != 1.0:
++                centers = ((1-self.center_update_rate)*self.centers + self.center_update_rate*centers)
+             distance = distances(features, centers)
+             hard = distance.argmin(1)
+             previous_temperature = self.temperature
+@@ -197,6 +207,8 @@
+                            center_distance=float(np.linalg.norm(centers[0] - centers[1])),
+                            mean_max_probability=float(soft.max(1).mean()),
+                            centers=centers.tolist(), cluster_sizes=np.bincount(hard, minlength=2).tolist(),
++                           center_update_rate=self.center_update_rate, proposed_centers=self.proposed_centers.tolist(),
++                           proposed_center_movement=proposed_movement.tolist(),
+                            hard_assignment_change_rate=float(np.mean(hard != self.hard)),
+                            soft_assignment_drift=float(np.abs(soft-self.soft).sum(1).mean()),
+                            target_update_rate=self.target_update_rate,
+--- M04/new_experiments/component_ablation/training.py
++++ M05/new_experiments/component_ablation/training.py
+@@ -181,7 +181,8 @@
+     cache = DomainTargetCache(ROOT, sorted(records), owners, save / 'domain_cache',
+         mode, 'online' if online else 'fixed', components['temperature_multiplier'],
+         initialize=not args.resume, temperature_mode=components['temperature_mode'],
+-        target_update_rate=components['online_target_update_rate']) if indexed else None
++        target_update_rate=components['online_target_update_rate'],
++        center_update_rate=components.get('center_update_rate', 1.0)) if indexed else None
+     config.update(mode=mode, assignment_mode=mode if kway else ('hard' if adv else None),
+                   center_update=('online' if online else 'fixed') if adv else None, triplet_enabled=use_fab,
+                   triplet_grouping=components['domain_partition'] if use_fab else None,
+@@ -195,6 +196,7 @@
+                   temperature_multiplier=components['temperature_multiplier'],
+                   temperature_mode=components['temperature_mode'],
+                   online_target_update_rate=components['online_target_update_rate'],
++                  center_update_rate=components.get('center_update_rate', 1.0),
+                   online_feature_model=components['online_feature_model'],
+                   warmup_epochs=components['online_warmup_epochs'],
+                   refresh_interval=components['online_refresh_interval'],
+@@ -224,7 +226,7 @@
+                     'domain_partition', 'adversary', 'triplet_enabled', 'triplet_weight',
+                     'detection_weight', 'total_batch_size', 'num_workers', 'soft_assignment',
+                     'online_clustering', 'temperature', 'temperature_mode', 'temperature_multiplier',
+-                    'warmup_epochs', 'refresh_interval', 'online_target_update_rate', 'online_feature_model', 'smoke_steps'):
++                    'warmup_epochs', 'refresh_interval', 'online_target_update_rate', 'center_update_rate', 'online_feature_model', 'smoke_steps'):
+             if previous[key] != config[key]:
+                 raise ValueError(f'Resume config mismatch: {key}')
+         model.load_state_dict(state['model'])
+--- M04/new_experiments/component_ablation/workflow.py
++++ M05/new_experiments/component_ablation/workflow.py
+@@ -54,7 +54,7 @@
+ 
+ 
+ def summarize(suite):
+-    if read_json(suite / 'run_manifest.json').get('experiment_group') == 'soft_online_mechanism_fixed_temperature':
++    if read_json(suite / 'run_manifest.json').get('experiment_group') == 'soft_online_mechanism_center_ema':
+         from mechanism_report import report
+         return report(suite)
+     if read_json(suite / 'run_manifest.json').get('experiment_group', '').startswith('soft_online_tuning'):
+--- M04/mechanism_report.py
++++ M05/mechanism_report.py
+@@ -32,7 +32,7 @@
+         results.append(row)
+     with (suite/'comparison.csv').open('w') as f:
+         w=csv.DictWriter(f,fieldnames=list(results[0]));w.writeheader();w.writerows(results)
+-    text=['# 固定实际温度匹配实验','','每组仅关闭动态温度；FAB保持原配置。100轮seed11，最低源验证检测loss选检测EMA，七域9433张。',
++    text=['# 聚类中心平滑匹配实验','','相对M04仅将中心更新率设为0.5；软目标完整替换、温度和FAB保持原配置。100轮seed11，最低源验证检测loss选检测EMA，七域9433张。',
+           '', '| 实验 | GPU | 对照 | 状态 | 轮数 | 七域AP50/% | 配对差/pp |', '|---|---:|---|---|---:|---:|---:|']
+     for r in results:
+         ap='待完成' if r['all7_voc_map50'] is None else f"{100*r['all7_voc_map50']:.6f}"
+@@ -40,4 +40,3 @@
+         text.append(f"| {r['experiment']} | {r['gpu']} | {r['reference']} | {r['phase']} | {r['epochs_completed']} | {ap} | {delta} |")
+     text+=['','诊断依据与否定条件见[实验计划](实验计划.md)，诊断报告见[diagnosis_report](diagnosis_report.md)。']
+     (suite/'实验对比.md').write_text('\n'.join(text)+'\n')
+-    (suite.parent/'实验总览.md').write_text('\n'.join(text)+'\n')

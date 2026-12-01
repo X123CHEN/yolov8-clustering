@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "prefix_epochs": 50,
+  "source_only": true,
+  "unseen_AP_read": false,
+  "current_best_read": false,
+  "new_GPU_jobs": 0,
+  "decision": "continue unchanged to100"
+}

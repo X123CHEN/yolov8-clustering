@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "images": 9433,
+  "domains": 7,
+  "domains_improved": 5,
+  "all7_baseline": 0.4101899856009536,
+  "all7_tta": 0.4200234149478521,
+  "all7_delta_pp": 0.9833429346898515
+}

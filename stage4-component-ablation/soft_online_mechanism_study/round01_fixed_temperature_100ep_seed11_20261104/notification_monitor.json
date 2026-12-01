@@ -1,0 +1,11 @@
+{
+  "pid": 1158851,
+  "thread": "01a1a5e5-e65f-7770-97c1-ea9bfc15230b",
+  "poll_seconds": 60,
+  "events": [
+    "epoch050",
+    "per_job_complete",
+    "completion",
+    "failed"
+  ]
+}

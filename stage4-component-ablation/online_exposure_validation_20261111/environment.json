@@ -1,0 +1,17 @@
+{
+  "python": "3.10.20",
+  "packages": {
+    "torch": "2.1.1+cu121",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-learn": "not installed",
+    "Pillow": "12.2.0",
+    "pycocotools": "2.0.11",
+    "matplotlib": "3.10.9"
+  },
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+  "training_seed": 11,
+  "evaluation_seed": 42
+}

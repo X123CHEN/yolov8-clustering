@@ -1,0 +1,21 @@
+{
+  "epoch": 50,
+  "center_version": 40,
+  "target_version": 40,
+  "center_refits_exposed": 3,
+  "target_updates_exposed": 3,
+  "assignment_only_updates_exposed": 0,
+  "mature_start": 50,
+  "mature_eligible": true,
+  "first_global_step": 52038,
+  "supervision": "hard_label",
+  "domain_weight": 0.029158658325890714,
+  "FAB_initial_group_preserved": true,
+  "source_val_loss": 4.743636397860158,
+  "source_val_map50": 0.5049907447086044,
+  "optimizer_steps": 1062,
+  "last_global_step": 53100,
+  "complete_epoch": true,
+  "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T25/T25_hard_online_ema_warm20/epochs/epoch_050.pt",
+  "bytes": 176330170
+}

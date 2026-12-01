@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "time": "2026-11-06T21:21:20.808423+08:00",
+  "kind": "implementation check only; not formal C01 evidence",
+  "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/checks/final_weight/C01_online_class_conditional/training_state.pt",
+  "images": 96,
+  "rois": 193,
+  "batches": 8,
+  "gradient_rows": 200,
+  "probability_rows": 965,
+  "original_loss_and_gradient_match": true,
+  "true_input_identity": true,
+  "per_class_ce_sum_matches_total": true,
+  "nonzero_gradient_norms": true,
+  "source_cache_image_order_matches": true,
+  "optimizer_updates": 0,
+  "launch_record": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/launches/condition_usage_smoke.json"
+}

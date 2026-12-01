@@ -1,0 +1,43 @@
+{
+  "epochs": 100,
+  "seed": 11,
+  "batch_size": 12,
+  "num_workers": 8,
+  "nominal_lr": 0.01,
+  "min_lr_ratio": 0.01,
+  "momentum": 0.937,
+  "weight_decay": 0.0005,
+  "critic_lr": 1e-05,
+  "critic_betas": [
+    0.9,
+    0.999
+  ],
+  "gradient_clip": 2.0,
+  "detection_weight": 1.0,
+  "fab_weight": 0.3,
+  "soft_assignment": true,
+  "online_clustering": true,
+  "temperature_multiplier": 0.5,
+  "temperature_mode": "source_margin",
+  "gradient_probe_steps": [
+    0,
+    265,
+    531,
+    796
+  ],
+  "online_warmup_epochs": 25,
+  "online_refresh_interval": 10,
+  "online_target_update_rate": 1.0,
+  "online_feature_model": "student",
+  "title": "Soft Online 动态温度对抗权重1.5倍",
+  "gpu": 2,
+  "domain_partition": "latent",
+  "adversary": "kway",
+  "fab": true,
+  "adversarial_weight": 0.021868993744418037,
+  "reference_experiment": "D_soft_online",
+  "change_summary": "相对T15仅adversarial_weight: 基准2倍 -> 1.5倍；同权重Fixed对照T07",
+  "hypothesis": "Online改变了对抗目标；检验较弱的目标驱动能否保留检测性能，并用T07隔离Online净收益。",
+  "primary_metric": "all7_voc_map50",
+  "experiment": "T21_soft_online_dynamic_adv15"
+}

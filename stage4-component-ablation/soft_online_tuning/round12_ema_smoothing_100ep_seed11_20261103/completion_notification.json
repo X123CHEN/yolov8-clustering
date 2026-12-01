@@ -1,0 +1,10 @@
+{
+  "worker_pids": {
+    "T29_soft_online_ema_target050_warm25": 704683,
+    "T30_soft_online_ema_target050_warm20": 704685
+  },
+  "thread": "01a16422-7b17-7f12-adcd-bac772234c72",
+  "returncode": 0,
+  "stdout": "Queued message 01a1a00d-ca3e-7783-91c7-d4c2f6caf13c for thread 01a16422-7b17-7f12-adcd-bac772234c72.\n",
+  "stderr": ""
+}

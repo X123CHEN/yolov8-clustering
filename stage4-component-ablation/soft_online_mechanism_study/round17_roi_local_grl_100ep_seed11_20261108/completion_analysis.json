@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "epochs": 100,
+  "selected_epoch": 28,
+  "selected_refreshes": [
+    25
+  ],
+  "selected_roi_feedback_epochs": [
+    26,
+    28
+  ],
+  "images": 9433,
+  "direct_control": "C05",
+  "ap_delta_percentage_points": {
+    "all7": 0.07682271180614597,
+    "source3": -0.26913246668619495,
+    "target4": 0.3362890956753961
+  },
+  "source_paired_probe_bootstrap": 200,
+  "new_gpu_jobs_for_completion_analysis": 0,
+  "unseen_ap_used_for_training_decision": false,
+  "success": false,
+  "next_mechanism": "Preregistered D18 matched035 and D19 foreground/background source diagnoses; no GRL grid or premature C08"
+}

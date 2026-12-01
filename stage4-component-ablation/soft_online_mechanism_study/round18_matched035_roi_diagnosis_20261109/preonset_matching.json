@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "epoch": 25,
+  "source_only": true,
+  "checks": {
+    "model": true,
+    "ema": true,
+    "conditional_head": true,
+    "conditional_optimizer": true,
+    "torch_rng": true,
+    "cuda_rng": true,
+    "numpy_rng": true,
+    "python_rng": true,
+    "latent_domain": true,
+    "global_step": true
+  },
+  "baseline_reusable": true
+}

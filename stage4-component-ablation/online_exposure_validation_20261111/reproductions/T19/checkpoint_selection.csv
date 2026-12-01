@@ -1,0 +1,4 @@
+experiment,protocol,start_epoch,selected_epoch,source_val_loss,checkpoint,center_refits_exposed,target_updates_exposed,target_version,new_test_metrics_used_for_selection
+T19,A,1,28,4.609947472361464,/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/T19_soft_online_dynamic_target050/epochs/epoch_028.pt,1,1,25,False
+T19,B,55,55,4.8047634680666516,/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/T19_soft_online_dynamic_target050/epochs/epoch_055.pt,3,3,45,False
+T19,epoch100,100,100,5.2937310700440525,/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/T19_soft_online_dynamic_target050/epochs/epoch_100.pt,8,8,95,False

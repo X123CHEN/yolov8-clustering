@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "epochs": 100,
+  "selected_epoch": 29,
+  "selected_refreshes": [
+    25
+  ],
+  "images": 9433,
+  "selected_roi_feedback_epochs": [
+    26,
+    29
+  ],
+  "ap_delta_percentage_points": {
+    "all7": 0.20786383653676466,
+    "source3": 0.8680798265783718,
+    "target4": -0.28729815599443653
+  },
+  "source_paired_probe_bootstrap": 200,
+  "source_head_audit_complete": true,
+  "unseen_ap_used_for_training_decision": false,
+  "success": false,
+  "next_mechanism": "C07 source-backed local ROI DANN clock after completed D16 decomposition; direct C05; no grid",
+  "onset_decomposition": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round16_roi_onset_decomposition_20261108/completion.json"
+}

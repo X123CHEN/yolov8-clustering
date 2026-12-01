@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "prefix_epochs": 50,
+  "source_only": true,
+  "first25_source_losses_exactly_equal_C08": true,
+  "original_global_DANN_verified": true,
+  "background_mask_counts_match_independent_diagnosis": true,
+  "training_modified": false,
+  "unseen_ap_read": false,
+  "new_gpu_jobs": 0,
+  "decision": "continue unchanged to100"
+}

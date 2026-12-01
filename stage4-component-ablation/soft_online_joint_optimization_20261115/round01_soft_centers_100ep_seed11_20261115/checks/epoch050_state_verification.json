@@ -1,0 +1,188 @@
+{
+  "passed": true,
+  "epoch": 50,
+  "training_records_checked": 200,
+  "refresh_fits_checked": 12,
+  "results": [
+    {
+      "experiment": "J01_student_r100_soft_centers",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_optimizer_steps": [
+        53100
+      ],
+      "temperature": 111.03002952565828,
+      "best_epoch": 27,
+      "best_val_loss": 4.611972459596605,
+      "epoch50_train_loss": 3.6069469272276424,
+      "epoch50_val_loss": 4.723609113813046,
+      "fits": [
+        {
+          "epoch": 25,
+          "iterations": 8,
+          "objective_start": 243.4874255084584,
+          "objective_end": 242.93355923939973,
+          "mass": [
+            6241.571364292887,
+            6500.428635707096
+          ]
+        },
+        {
+          "epoch": 35,
+          "iterations": 8,
+          "objective_start": 252.78450596338408,
+          "objective_end": 252.1010627820919,
+          "mass": [
+            6217.845899568789,
+            6524.1541004312085
+          ]
+        },
+        {
+          "epoch": 45,
+          "iterations": 9,
+          "objective_start": 258.6827778739137,
+          "objective_end": 257.6987093666034,
+          "mass": [
+            6601.092967083701,
+            6140.907032916296
+          ]
+        }
+      ]
+    },
+    {
+      "experiment": "J02_student_r050_soft_centers",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_optimizer_steps": [
+        53100
+      ],
+      "temperature": 111.03002952565828,
+      "best_epoch": 30,
+      "best_val_loss": 4.607219530709425,
+      "epoch50_train_loss": 3.612249089866582,
+      "epoch50_val_loss": 4.71354466287335,
+      "fits": [
+        {
+          "epoch": 25,
+          "iterations": 8,
+          "objective_start": 243.4874255084584,
+          "objective_end": 242.93355923939973,
+          "mass": [
+            6241.571364292887,
+            6500.428635707096
+          ]
+        },
+        {
+          "epoch": 35,
+          "iterations": 9,
+          "objective_start": 258.44489077913977,
+          "objective_end": 257.67956496065653,
+          "mass": [
+            6063.058206442277,
+            6678.941793557728
+          ]
+        },
+        {
+          "epoch": 45,
+          "iterations": 10,
+          "objective_start": 245.85344748914704,
+          "objective_end": 244.5988614933916,
+          "mass": [
+            6151.552373678554,
+            6590.447626321454
+          ]
+        }
+      ]
+    },
+    {
+      "experiment": "J03_ema_r100_soft_centers",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_optimizer_steps": [
+        53100
+      ],
+      "temperature": 111.03002952565828,
+      "best_epoch": 30,
+      "best_val_loss": 4.610127550872726,
+      "epoch50_train_loss": 3.605802095435961,
+      "epoch50_val_loss": 4.727081795433658,
+      "fits": [
+        {
+          "epoch": 25,
+          "iterations": 9,
+          "objective_start": 240.8907590937561,
+          "objective_end": 239.994961136702,
+          "mass": [
+            6086.864742627825,
+            6655.135257372175
+          ]
+        },
+        {
+          "epoch": 35,
+          "iterations": 9,
+          "objective_start": 236.42079313482088,
+          "objective_end": 235.32868095364168,
+          "mass": [
+            6135.333254330899,
+            6606.6667456690875
+          ]
+        },
+        {
+          "epoch": 45,
+          "iterations": 10,
+          "objective_start": 245.90456036530054,
+          "objective_end": 244.57049444274708,
+          "mass": [
+            6159.697878551068,
+            6582.302121448932
+          ]
+        }
+      ]
+    },
+    {
+      "experiment": "J04_ema_r050_soft_centers",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_optimizer_steps": [
+        53100
+      ],
+      "temperature": 111.03002952565828,
+      "best_epoch": 30,
+      "best_val_loss": 4.610570877640691,
+      "epoch50_train_loss": 3.6101964502015753,
+      "epoch50_val_loss": 4.7392681142193585,
+      "fits": [
+        {
+          "epoch": 25,
+          "iterations": 9,
+          "objective_start": 240.8907590937561,
+          "objective_end": 239.994961136702,
+          "mass": [
+            6086.864742627825,
+            6655.135257372175
+          ]
+        },
+        {
+          "epoch": 35,
+          "iterations": 10,
+          "objective_start": 253.2111692416483,
+          "objective_end": 252.0860077627579,
+          "mass": [
+            6110.108404286807,
+            6631.891595713171
+          ]
+        },
+        {
+          "epoch": 45,
+          "iterations": 10,
+          "objective_start": 247.10275034674825,
+          "objective_end": 245.74893649782112,
+          "mass": [
+            6622.635032804698,
+            6119.364967195311
+          ]
+        }
+      ]
+    }
+  ]
+}

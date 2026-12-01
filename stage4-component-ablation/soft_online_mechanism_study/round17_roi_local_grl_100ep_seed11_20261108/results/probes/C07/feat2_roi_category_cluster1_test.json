@@ -1,0 +1,52 @@
+{
+  "probe": "feat2_roi_category_cluster1",
+  "split": "test",
+  "macro_f1": 0.8780580658298944,
+  "balanced_accuracy": 0.8886348815256455,
+  "macro_f1_ci_low": 0.8654000057966333,
+  "macro_f1_ci_high": 0.8913818548824671,
+  "balanced_accuracy_ci_low": 0.8757310664314313,
+  "balanced_accuracy_ci_high": 0.9014110402020815,
+  "confusion_matrix": [
+    [
+      1087,
+      23,
+      96,
+      41
+    ],
+    [
+      20,
+      534,
+      23,
+      3
+    ],
+    [
+      31,
+      13,
+      440,
+      22
+    ],
+    [
+      9,
+      6,
+      43,
+      482
+    ]
+  ],
+  "samples": 2873,
+  "images": 1316,
+  "true_class_counts": [
+    1247,
+    580,
+    506,
+    540
+  ],
+  "C": 1.0,
+  "class_weight": "balanced",
+  "max_iter": 1000,
+  "iterations": [
+    125
+  ],
+  "converged": true,
+  "checkpoint_scope": "features from detector trained on source training set; held-out probe images only"
+}

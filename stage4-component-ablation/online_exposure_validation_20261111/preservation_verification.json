@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "experiments": [
+    "T02",
+    "T05",
+    "M04",
+    "C08"
+  ],
+  "short_epochs": 2,
+  "steps_per_epoch": 3,
+  "complete_model_optimizer_EMA_and_RNG_equal": true,
+  "epoch_files_immutable": true,
+  "no_formal_training_used_for_this_check": true
+}

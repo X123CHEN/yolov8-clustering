@@ -1,0 +1,85 @@
+{
+  "source": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/unified_soft_online_100ep_seed11_20261022_run1",
+  "scope": "已有源训练缓存上的温度反事实回放，不是新训练结果",
+  "gradients": {
+    "A_hard_fixed": {
+      "epochs": [
+        11,
+        25
+      ],
+      "sampling": "每轮首batch",
+      "median_domain_det_ratio": 0.005599357086202649
+    },
+    "B_soft_fixed": {
+      "epochs": [
+        11,
+        25
+      ],
+      "sampling": "每轮首batch",
+      "median_domain_det_ratio": 0.0008591372322494965
+    },
+    "C_hard_online": {
+      "epochs": [
+        11,
+        25
+      ],
+      "sampling": "每轮首batch",
+      "median_domain_det_ratio": 0.0029784391545964223
+    },
+    "D_soft_online": {
+      "epochs": [
+        11,
+        25
+      ],
+      "sampling": "每轮首batch",
+      "median_domain_det_ratio": 0.0012948903243785042
+    }
+  },
+  "temperature_replay": [
+    {
+      "completed_epochs": 0,
+      "fixed_temperature": 111.03002952565828,
+      "dynamic_temperature": 111.03002952565828,
+      "fixed_mean_pmax": 0.8355510949546889,
+      "fixed_mean_entropy": 0.37361011415838136,
+      "dynamic_mean_pmax": 0.8355510949546889,
+      "dynamic_mean_entropy": 0.37361011415838136
+    },
+    {
+      "completed_epochs": 10,
+      "fixed_temperature": 111.03002952565828,
+      "dynamic_temperature": 202.84281890452172,
+      "fixed_mean_pmax": 0.910510402310996,
+      "fixed_mean_entropy": 0.21817433071883996,
+      "dynamic_mean_pmax": 0.8343399695091064,
+      "dynamic_mean_entropy": 0.38371335150725117
+    },
+    {
+      "completed_epochs": 15,
+      "fixed_temperature": 111.03002952565828,
+      "dynamic_temperature": 208.45242976458536,
+      "fixed_mean_pmax": 0.9134316202583511,
+      "fixed_mean_entropy": 0.21101841535980628,
+      "dynamic_mean_pmax": 0.8352473455026808,
+      "dynamic_mean_entropy": 0.38110882661631756
+    },
+    {
+      "completed_epochs": 20,
+      "fixed_temperature": 111.03002952565828,
+      "dynamic_temperature": 222.80858971373036,
+      "fixed_mean_pmax": 0.9185877201915643,
+      "fixed_mean_entropy": 0.19677204379373228,
+      "dynamic_mean_pmax": 0.8351435716840143,
+      "dynamic_mean_entropy": 0.38024535942966503
+    },
+    {
+      "completed_epochs": 25,
+      "fixed_temperature": 111.03002952565828,
+      "dynamic_temperature": 214.85622870985895,
+      "fixed_mean_pmax": 0.9153278736818407,
+      "fixed_mean_entropy": 0.2050922467754628,
+      "dynamic_mean_pmax": 0.8345445559492288,
+      "dynamic_mean_entropy": 0.3819367151535314
+    }
+  ]
+}

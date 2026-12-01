@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "source": "existing 96-image short-check CSV; no new inference",
+  "summary_rows": 25,
+  "roi_weighted_probability_aggregation": true,
+  "class_ce_and_delta_sum_to_total": true,
+  "true_condition_is_exact_reference": true,
+  "short_check_report_explicit": true,
+  "unfinished_formal_training_rejected_before_gpu_launch": true
+}

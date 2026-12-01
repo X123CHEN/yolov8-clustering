@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "epoch": 50,
+  "results": [
+    {
+      "experiment": "J17_student_centerT075",
+      "epochs": 50,
+      "refresh_epochs": [
+        25,
+        35,
+        45
+      ],
+      "max_target_formula_error": 0.0,
+      "best_epoch": 28,
+      "selected_effective_refreshes": 1,
+      "val_loss_at_checkpoint": 4.610915569803822
+    },
+    {
+      "experiment": "J18_student_centerT125",
+      "epochs": 50,
+      "refresh_epochs": [
+        25,
+        35,
+        45
+      ],
+      "max_target_formula_error": 0.0,
+      "best_epoch": 27,
+      "selected_effective_refreshes": 1,
+      "val_loss_at_checkpoint": 4.612296920325888
+    },
+    {
+      "experiment": "J19_ema_centerT075",
+      "epochs": 50,
+      "refresh_epochs": [
+        25,
+        35,
+        45
+      ],
+      "max_target_formula_error": 0.0,
+      "best_epoch": 28,
+      "selected_effective_refreshes": 1,
+      "val_loss_at_checkpoint": 4.610350295526898
+    },
+    {
+      "experiment": "J20_ema_centerT125",
+      "epochs": 50,
+      "refresh_epochs": [
+        25,
+        35,
+        45
+      ],
+      "max_target_formula_error": 0.0,
+      "best_epoch": 29,
+      "selected_effective_refreshes": 1,
+      "val_loss_at_checkpoint": 4.610730780428978
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "epochs": {
+    "stage2": 100,
+    "stage3_A": 100,
+    "equal": true
+  },
+  "seed": {
+    "stage2": 11,
+    "stage3_A": 11,
+    "equal": true
+  },
+  "num_workers": {
+    "stage2": 8,
+    "stage3_A": 8,
+    "equal": true
+  },
+  "total_batch_size": {
+    "stage2": 12,
+    "stage3_A": 12,
+    "equal": true
+  },
+  "paired_domains_per_row": {
+    "stage2": 1,
+    "stage3_A": 1,
+    "equal": true
+  },
+  "train_rows": {
+    "stage2": 12742,
+    "stage3_A": 12742,
+    "equal": true
+  },
+  "train_appearances": {
+    "stage2": 12742,
+    "stage3_A": 12742,
+    "equal": true
+  },
+  "unique_train_images": {
+    "stage2": 12742,
+    "stage3_A": 12742,
+    "equal": true
+  },
+  "train_order_sha256": {
+    "stage2": "81b086de20eb35cff916558d9fd0c2fb1379f5953943fabeb3ea5bdd10ebc6e4",
+    "stage3_A": "81b086de20eb35cff916558d9fd0c2fb1379f5953943fabeb3ea5bdd10ebc6e4",
+    "equal": true
+  },
+  "validation_images": {
+    "stage2": 1592,
+    "stage3_A": 1592,
+    "equal": true
+  },
+  "steps_per_epoch": {
+    "stage2": 1062,
+    "stage3_A": 1062,
+    "equal": true
+  },
+  "train_sha256": {
+    "stage2": "81ed8544669738d2b10502fa0b90522c6c343be11bb121331d4f03b146947e38",
+    "stage3_A": "81ed8544669738d2b10502fa0b90522c6c343be11bb121331d4f03b146947e38",
+    "equal": true
+  },
+  "val_sha256": {
+    "stage2": "bb1aadc30e9349228f2a140dbcf678ae1c3c025971474afd63a1cbf3286a4ffd",
+    "stage3_A": "bb1aadc30e9349228f2a140dbcf678ae1c3c025971474afd63a1cbf3286a4ffd",
+    "equal": true
+  },
+  "validation_order_sha256": {
+    "stage2": "7e95ff0ac7789cbbd2da32760893c6d858972d4c21980ab7e39c0f2cc972d9f4",
+    "stage3_A": "7e95ff0ac7789cbbd2da32760893c6d858972d4c21980ab7e39c0f2cc972d9f4",
+    "equal": true
+  },
+  "initial_weights": {
+    "stage2": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/model_data/yolov8_s.pth",
+    "stage3_A": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/model_data/yolov8_s.pth",
+    "equal": true
+  },
+  "initial_sha256": {
+    "stage2": "bdc4bb8b12c63e59a6de61ae41295cb27e4c84ea743b8d34cc6339f35a8ede72",
+    "stage3_A": "bdc4bb8b12c63e59a6de61ae41295cb27e4c84ea743b8d34cc6339f35a8ede72",
+    "equal": true
+  },
+  "domains": {
+    "stage2": [
+      "Cluster_0",
+      "Cluster_1"
+    ],
+    "stage3_A": [
+      "Cluster_0",
+      "Cluster_1"
+    ],
+    "equal": true
+  },
+  "experts": {
+    "stage2": [],
+    "stage3_A": [],
+    "equal": true
+  },
+  "discriminators": {
+    "stage2": 1,
+    "stage3_A": 1,
+    "equal": true
+  },
+  "optimizer": {
+    "stage2": "SGD",
+    "stage3_A": "SGD",
+    "equal": true
+  },
+  "momentum": {
+    "stage2": 0.937,
+    "stage3_A": 0.937,
+    "equal": true
+  },
+  "weight_decay": {
+    "stage2": 0.0005,
+    "stage3_A": 0.0005,
+    "equal": true
+  },
+  "nominal_lr": {
+    "stage2": 0.01,
+    "stage3_A": 0.01,
+    "equal": true
+  },
+  "fitted_lr": {
+    "stage2": 0.001875,
+    "stage3_A": 0.001875,
+    "equal": true
+  },
+  "min_lr": {
+    "stage2": 1.8750000000000002e-05,
+    "stage3_A": 1.8750000000000002e-05,
+    "equal": true
+  },
+  "scheduler": {
+    "stage2": "cos",
+    "stage3_A": "cos",
+    "equal": true
+  },
+  "critic_optimizer": {
+    "stage2": "Adam",
+    "stage3_A": "Adam",
+    "equal": true
+  },
+  "critic_lr": {
+    "stage2": 1e-05,
+    "stage3_A": 1e-05,
+    "equal": true
+  },
+  "critic_betas": {
+    "stage2": [
+      0.9,
+      0.999
+    ],
+    "stage3_A": [
+      0.9,
+      0.999
+    ],
+    "equal": true
+  },
+  "input_shape": {
+    "stage2": [
+      640,
+      640
+    ],
+    "stage3_A": [
+      640,
+      640
+    ],
+    "equal": true
+  },
+  "phi": {
+    "stage2": "s",
+    "stage3_A": "s",
+    "equal": true
+  },
+  "fp16": {
+    "stage2": false,
+    "stage3_A": false,
+    "equal": true
+  },
+  "freeze_train": {
+    "stage2": false,
+    "stage3_A": false,
+    "equal": true
+  },
+  "mosaic": {
+    "stage2": false,
+    "stage3_A": false,
+    "equal": true
+  },
+  "mixup": {
+    "stage2": false,
+    "stage3_A": false,
+    "equal": true
+  },
+  "fft": {
+    "stage2": false,
+    "stage3_A": false,
+    "equal": true
+  },
+  "mixstyle": {
+    "stage2": false,
+    "stage3_A": false,
+    "equal": true
+  },
+  "routing": {
+    "stage2": "hard_domain_id",
+    "stage3_A": "hard_domain_id",
+    "equal": true
+  },
+  "detection_weight": {
+    "stage2": 1.0,
+    "stage3_A": 1.0,
+    "equal": true
+  },
+  "adversarial_weight": {
+    "stage2": 0.014579329162945357,
+    "stage3_A": 0.014579329162945357,
+    "equal": true
+  },
+  "triplet_weight": {
+    "stage2": 0.3,
+    "stage3_A": 0.3,
+    "equal": true
+  },
+  "adversarial_feature": {
+    "stage2": "feat3_20x20",
+    "stage3_A": "feat3_20x20",
+    "equal": true
+  },
+  "triplet_features": {
+    "stage2": [
+      "feat3_20x20",
+      "feat2_40x40"
+    ],
+    "stage3_A": [
+      "feat3_20x20",
+      "feat2_40x40"
+    ],
+    "equal": true
+  },
+  "triplet_inter_margin": {
+    "stage2": 0.5,
+    "stage3_A": 0.5,
+    "equal": true
+  },
+  "triplet_intra_margin": {
+    "stage2": 0.1,
+    "stage3_A": 0.1,
+    "equal": true
+  },
+  "triplet_intra_weight": {
+    "stage2": 0.1,
+    "stage3_A": 0.1,
+    "equal": true
+  },
+  "triplet_reduction": {
+    "stage2": "mean over valid pools; mean over scales; no duplicated K=2 global pool",
+    "stage3_A": "mean over valid pools; mean over scales; no duplicated K=2 global pool",
+    "equal": true
+  },
+  "triplet_mining": {
+    "stage2": "class-based batch-hard in domain pools; exclude self/invalid anchors",
+    "stage3_A": "class-based batch-hard in domain pools; exclude self/invalid anchors",
+    "equal": true
+  },
+  "val_loss_reduction": {
+    "stage2": "image-weighted batch mean",
+    "stage3_A": "image-weighted batch mean",
+    "equal": true
+  },
+  "best_criterion": {
+    "stage2": "minimum val_loss",
+    "stage3_A": "minimum val_loss",
+    "equal": true
+  },
+  "smoke_steps": {
+    "stage2": 0,
+    "stage3_A": 0,
+    "equal": true
+  },
+  "architecture": {
+    "stage2": "single_kway",
+    "stage3_A": "single_kway",
+    "equal": true
+  },
+  "alpha_domain": {
+    "stage2": 0.014579329162945357,
+    "stage3_A": 0.014579329162945357,
+    "equal": true
+  },
+  "domain_loss": {
+    "stage2": "hard_ce_mean",
+    "stage3_A": "hard_ce_mean",
+    "equal": true
+  },
+  "grl_schedule": {
+    "stage2": "dann_gamma10_optimizer_step",
+    "stage3_A": "dann_gamma10_optimizer_step",
+    "equal": true
+  },
+  "update_order": {
+    "stage2": "joint_backward_then_student_and_D_step",
+    "stage3_A": "joint_backward_then_student_and_D_step",
+    "equal": true
+  },
+  "scheduler_epochs": {
+    "stage2": 100,
+    "stage3_A": 100,
+    "equal": true
+  },
+  "data_protocol": {
+    "stage2": "unique",
+    "stage3_A": "unique",
+    "equal": true
+  },
+  "domain_counts": {
+    "stage2": [
+      5913,
+      6829
+    ],
+    "stage3_A": [
+      5913,
+      6829
+    ],
+    "equal": true
+  },
+  "majority_accuracy_reference": {
+    "stage2": 0.535944121801915,
+    "stage3_A": 0.535944121801915,
+    "equal": true
+  },
+  "balanced_accuracy_reference": {
+    "stage2": 0.5,
+    "stage3_A": 0.5,
+    "equal": true
+  },
+  "prior_entropy": {
+    "stage2": 0.6905609905461678,
+    "stage3_A": 0.6905609905461678,
+    "equal": true
+  },
+  "head_parameters": {
+    "stage2": 3491968,
+    "stage3_A": 3491968,
+    "equal": true
+  },
+  "expert_parameters": {
+    "stage2": 0,
+    "stage3_A": 0,
+    "equal": true
+  },
+  "student_parameters": {
+    "stage2": 11137148,
+    "stage3_A": 11137148,
+    "equal": true
+  },
+  "trainable_parameters": {
+    "stage2": 14629116,
+    "stage3_A": 14629116,
+    "equal": true
+  },
+  "total_training_parameters": {
+    "stage2": 14629116,
+    "stage3_A": 14629116,
+    "equal": true
+  },
+  "label_audit_without_path": {
+    "stage2": {
+      "images": 12742,
+      "validation_images": 1592,
+      "coverage": 1.0,
+      "cluster_counts": [
+        5913,
+        6829
+      ],
+      "country_cluster": {
+        "India:1": 2272,
+        "India:0": 306,
+        "Japan:0": 5055,
+        "Japan:1": 1265,
+        "United_States:1": 3292,
+        "United_States:0": 552
+      },
+      "identical_unique_protocol": true
+    },
+    "stage3_A": {
+      "images": 12742,
+      "validation_images": 1592,
+      "coverage": 1.0,
+      "cluster_counts": [
+        5913,
+        6829
+      ],
+      "country_cluster": {
+        "India:1": 2272,
+        "India:0": 306,
+        "Japan:0": 5055,
+        "Japan:1": 1265,
+        "United_States:1": 3292,
+        "United_States:0": 552
+      },
+      "identical_unique_protocol": true
+    },
+    "equal": true
+  }
+}

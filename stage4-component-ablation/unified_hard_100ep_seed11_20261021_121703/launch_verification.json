@@ -1,0 +1,139 @@
+{
+  "checked_at": "2026-10-21T12:23:13.471084+08:00",
+  "jobs": {
+    "00_detector_only": {
+      "gpu": 0,
+      "screen": "unified_00_gpu0_20261021_121703",
+      "pid": 4122704,
+      "domains": [
+        "Cluster_0",
+        "Cluster_1"
+      ],
+      "experts": 0,
+      "discriminators": 0,
+      "triplet_enabled": false,
+      "first_batch_matches_verified_run": true,
+      "first_batch": {
+        "epoch": 1,
+        "step": 1,
+        "detection": 1880.397705078125,
+        "adversarial": -0.0,
+        "triplet": -0.0,
+        "critic": 0.0,
+        "valid_triplet_anchors": 0,
+        "gradient_norm": 10481.00390625,
+        "grl_coeff": 0.0,
+        "alpha_domain": 0.0,
+        "domain_valid_samples": 0,
+        "domain_supervision_ratio": 0.0,
+        "total": 1880.397705078125
+      }
+    },
+    "01_country_multi_unique": {
+      "gpu": 1,
+      "screen": "unified_01_gpu1_20261021_121703",
+      "pid": 4122706,
+      "domains": [
+        "Japan",
+        "India",
+        "United_States"
+      ],
+      "experts": 3,
+      "discriminators": 3,
+      "triplet_enabled": true,
+      "first_batch_matches_verified_run": true,
+      "first_batch": {
+        "epoch": 1,
+        "step": 1,
+        "detection": 1880.397705078125,
+        "adversarial": 1.0047105550765991,
+        "triplet": 2.0826947689056396,
+        "critic": 0.6335821698109309,
+        "valid_triplet_anchors": 282,
+        "gradient_norm": 10481.0107421875,
+        "grl_coeff": 0.0,
+        "alpha_domain": 0.7,
+        "domain_valid_samples": 12,
+        "domain_supervision_ratio": 1.0,
+        "total": 1881.7257080078125
+      }
+    },
+    "02_latent_multi_unique": {
+      "gpu": 2,
+      "screen": "unified_02_gpu2_20261021_121703",
+      "pid": 4122705,
+      "domains": [
+        "Cluster_0",
+        "Cluster_1"
+      ],
+      "experts": 2,
+      "discriminators": 2,
+      "triplet_enabled": true,
+      "first_batch_matches_verified_run": true,
+      "first_batch": {
+        "epoch": 1,
+        "step": 1,
+        "detection": 1880.397705078125,
+        "adversarial": 1.0041152238845825,
+        "triplet": 2.2701950073242188,
+        "critic": 0.5897263089815776,
+        "valid_triplet_anchors": 140,
+        "gradient_norm": 10481.015625,
+        "grl_coeff": 0.0,
+        "alpha_domain": 0.7,
+        "domain_valid_samples": 12,
+        "domain_supervision_ratio": 1.0,
+        "total": 1881.7816162109375
+      }
+    },
+    "03_latent_kway_hard": {
+      "gpu": 3,
+      "screen": "unified_03_gpu3_20261021_121703",
+      "pid": 4122710,
+      "domains": [
+        "Cluster_0",
+        "Cluster_1"
+      ],
+      "experts": 0,
+      "discriminators": 1,
+      "triplet_enabled": true,
+      "first_batch_matches_verified_run": true,
+      "first_batch": {
+        "epoch": 1,
+        "step": 1,
+        "detection": 1880.397705078125,
+        "adversarial": 0.7253684401512146,
+        "triplet": 2.2701950073242188,
+        "critic": 0.7253684401512146,
+        "valid_triplet_anchors": 140,
+        "gradient_norm": 10481.0166015625,
+        "grl_coeff": 0.0,
+        "alpha_domain": 0.014579329162945357,
+        "domain_valid_samples": 12,
+        "domain_supervision_ratio": 1.0,
+        "total": 1881.08935546875
+      }
+    }
+  },
+  "shared_fields": {
+    "epochs": 100,
+    "seed": 11,
+    "num_workers": 8,
+    "total_batch_size": 12,
+    "steps_per_epoch": 1062,
+    "unique_train_images": 12742,
+    "validation_images": 1592,
+    "initial_weights": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/model_data/yolov8_s.pth",
+    "fitted_lr": 0.001875,
+    "min_lr": 1.8750000000000002e-05,
+    "deterministic_algorithms": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "cublas_workspace_config": ":4096:8",
+    "primary_metric": "target4_voc_map50",
+    "secondary_metric": "all7_voc_map50"
+  },
+  "all_four_first_detection_losses_equal": true,
+  "source_entry": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/unified_hard_100ep_seed11_20261021_121703/source_snapshot/train_components.py",
+  "component_configuration": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/unified_hard_100ep_seed11_20261021_121703/source_snapshot/component_config.py"
+}

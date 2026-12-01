@@ -1,0 +1,36 @@
+{
+  "recorded_at": "2026-10-29T22:29:53.721896+08:00",
+  "scope": "offline_first_refresh_source_targets_only",
+  "runs": {
+    "T10": {
+      "first_refresh_epoch": 10,
+      "samples": 12742,
+      "hard_switch_rate": 0.07243760791084602,
+      "mean_l1": 0.2028110772371292,
+      "stable_samples_l1_contribution": 0.7729430198669434,
+      "stable_samples_sharpened_rate": 0.910483120399357,
+      "mean_max_before": 0.8355510830879211,
+      "mean_max_after": 0.9034599661827087,
+      "counterfactual_source_margin_temperature": 190.73428770529608,
+      "counterfactual_source_margin_mean_l1": 0.13514223737799513,
+      "counterfactual_source_margin_mean_max": 0.8341873267993967,
+      "stable_samples_mean_l1": 0.16900362074375153,
+      "switched_samples_mean_l1": 0.6357150673866272
+    },
+    "T11/T12": {
+      "first_refresh_epoch": 20,
+      "samples": 12742,
+      "hard_switch_rate": 0.07141735991210171,
+      "mean_l1": 0.20927684009075165,
+      "stable_samples_l1_contribution": 0.7892327308654785,
+      "stable_samples_sharpened_rate": 0.9230899256254226,
+      "mean_max_before": 0.8355510830879211,
+      "mean_max_after": 0.910984456539154,
+      "counterfactual_source_margin_temperature": 203.82167861514068,
+      "counterfactual_source_margin_mean_l1": 0.13157495778201186,
+      "counterfactual_source_margin_mean_max": 0.8353073455555894,
+      "stable_samples_mean_l1": 0.1778712123632431,
+      "switched_samples_mean_l1": 0.6176193356513977
+    }
+  }
+}

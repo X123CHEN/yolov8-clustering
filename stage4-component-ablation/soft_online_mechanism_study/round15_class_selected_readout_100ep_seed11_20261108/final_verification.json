@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "epochs": 100,
+  "images": 9433,
+  "domains": 7,
+  "selected_epoch": 26,
+  "selected_ema_matches_paired_state": true,
+  "source_probes_complete": true,
+  "paired_head_tracking_audit_complete": true,
+  "direct_control": "C02",
+  "single_change": "shared ROI domain readout -> GT-class-selected lightweight readouts; shared trunk unchanged",
+  "success": false
+}

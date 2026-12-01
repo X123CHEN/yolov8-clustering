@@ -1,0 +1,109 @@
+{
+  "recorded_at": "2026-10-31T09:25:21.453564+08:00",
+  "passed": true,
+  "scope": "first50_and_boundary_refresh_at50",
+  "T15_prefix25_matches_T02": true,
+  "T16_prefix20_matches_T13": true,
+  "ema_source_evidence": {
+    "formal_config": "ema / detection_ema_student",
+    "frozen_trainer_selects_existing_ema": true,
+    "startup_tensor_witness": {
+      "completed_epochs": 1,
+      "supplied_model_matches_saved_ema": true,
+      "matched_tensors": 355,
+      "floating_tensors_different_from_student": 297,
+      "global_step": 2,
+      "ema_updates": 2
+    },
+    "boundary": "tensor witness is from startup check after 1 training epoch; formal source selection is established by frozen code and actual config"
+  },
+  "runs": {
+    "T15": {
+      "epochs_verified": 50,
+      "best_epoch_first50": 28,
+      "best_val_loss_first50": 4.608316144152503,
+      "epoch50_val_loss": 4.718085836525538,
+      "feature_model": "student",
+      "online_student": "current_non_ema_student",
+      "epoch50_domain_det_gradient_ratio_percent": 0.07755318244769317,
+      "target_cache_used_at_epoch50": 45,
+      "refreshes": [
+        {
+          "completed_epochs": 25,
+          "effective_from_training_epoch": 26,
+          "temperature": 197.865163510523,
+          "hard_assignment_change_rate": 0.06717940668654843,
+          "mean_l1_drift": 0.12015321105718613,
+          "mean_max_probability": 0.8355071544647217
+        },
+        {
+          "completed_epochs": 35,
+          "effective_from_training_epoch": 36,
+          "temperature": 201.92296271904434,
+          "hard_assignment_change_rate": 0.027468215350808352,
+          "mean_l1_drift": 0.04776240512728691,
+          "mean_max_probability": 0.8360474109649658
+        },
+        {
+          "completed_epochs": 45,
+          "effective_from_training_epoch": 46,
+          "temperature": 173.98797890212404,
+          "hard_assignment_change_rate": 0.026212525506199968,
+          "mean_l1_drift": 0.047070156782865524,
+          "mean_max_probability": 0.8355015516281128
+        }
+      ],
+      "online_updates_before_selected": [
+        25
+      ]
+    },
+    "T16": {
+      "epochs_verified": 50,
+      "best_epoch_first50": 30,
+      "best_val_loss_first50": 4.608184412496174,
+      "epoch50_val_loss": 4.736376823492385,
+      "feature_model": "ema",
+      "online_student": "detection_ema_student",
+      "epoch50_domain_det_gradient_ratio_percent": 0.07494642622094516,
+      "target_cache_used_at_epoch50": 40,
+      "refreshes": [
+        {
+          "completed_epochs": 20,
+          "effective_from_training_epoch": 21,
+          "temperature": 183.6185835832708,
+          "hard_assignment_change_rate": 0.065766755611364,
+          "mean_l1_drift": 0.12357791513204575,
+          "mean_max_probability": 0.8348418474197388
+        },
+        {
+          "completed_epochs": 30,
+          "effective_from_training_epoch": 31,
+          "temperature": 173.39940990496905,
+          "hard_assignment_change_rate": 0.007848061528802385,
+          "mean_l1_drift": 0.01796816475689411,
+          "mean_max_probability": 0.834774374961853
+        },
+        {
+          "completed_epochs": 40,
+          "effective_from_training_epoch": 41,
+          "temperature": 168.3252169729131,
+          "hard_assignment_change_rate": 0.008083503374666458,
+          "mean_l1_drift": 0.014580804854631424,
+          "mean_max_probability": 0.8348337411880493
+        },
+        {
+          "completed_epochs": 50,
+          "effective_from_training_epoch": 51,
+          "temperature": 161.78862612022746,
+          "hard_assignment_change_rate": 0.009103751373410768,
+          "mean_l1_drift": 0.014034961350262165,
+          "mean_max_probability": 0.8355320692062378
+        }
+      ],
+      "online_updates_before_selected": [
+        20
+      ]
+    }
+  },
+  "training_configuration_changed": false
+}

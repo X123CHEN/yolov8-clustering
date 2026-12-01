@@ -1,0 +1,662 @@
+0, GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6, 1, 0
+1, GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c, 6819, 73
+2, GPU-10b5553d-40da-8475-6c6d-a89c1119cd0c, 1519, 31
+3, GPU-a287e17e-812e-3ea5-f2f8-d659a042f5f6, 5035, 64
+4, GPU-f637ace8-f70c-f0f7-f2bd-099a1b675a89, 1, 0
+5, GPU-fc3f624b-2372-0a08-ab7a-1a3e80dfc70d, 1, 0
+6, GPU-be27f98f-bb91-b712-0823-5e26c700058b, 343, 3
+7, GPU-1985fe5f-c6aa-6fd4-4e20-f725dd2a3b5c, 6819, 69
+
+GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c, 1405458, /data4/czh/anaconda3/envs/yolo_dg/bin/python, 6814
+GPU-10b5553d-40da-8475-6c6d-a89c1119cd0c, 1392777, /data1/liqy/anaconda3/envs/EVAL/bin/python, 1516
+GPU-a287e17e-812e-3ea5-f2f8-d659a042f5f6, 1410778, /data1/liqy/anaconda3/envs/EVAL/bin/python, 5032
+GPU-be27f98f-bb91-b712-0823-5e26c700058b, 1409685, /data4/czh/anaconda3/envs/yolo_dg/bin/python, 340
+GPU-1985fe5f-c6aa-6fd4-4e20-f725dd2a3b5c, 1399829, /data4/czh/anaconda3/envs/yolo_dg/bin/python, 6814
+
+USER         PID    PPID COMMAND
+root           1       0 /sbin/init
+root           2       0 [kthreadd]
+root           3       2 [rcu_gp]
+root           4       2 [rcu_par_gp]
+root           6       2 [kworker/0:0H-kblockd]
+root           7       2 [kworker/u64:0-efi_rts_wq]
+root           9       2 [mm_percpu_wq]
+root          10       2 [ksoftirqd/0]
+root          11       2 [rcu_sched]
+root          12       2 [migration/0]
+root          13       2 [idle_inject/0]
+root          15       2 [cpuhp/0]
+root          16       2 [cpuhp/1]
+root          17       2 [idle_inject/1]
+root          18       2 [migration/1]
+root          19       2 [ksoftirqd/1]
+root          21       2 [kworker/1:0H-kblockd]
+root          22       2 [cpuhp/2]
+root          23       2 [idle_inject/2]
+root          24       2 [migration/2]
+root          25       2 [ksoftirqd/2]
+root          27       2 [kworker/2:0H-kblockd]
+root          28       2 [cpuhp/3]
+root          29       2 [idle_inject/3]
+root          30       2 [migration/3]
+root          31       2 [ksoftirqd/3]
+root          33       2 [kworker/3:0H-kblockd]
+root          34       2 [cpuhp/4]
+root          35       2 [idle_inject/4]
+root          36       2 [migration/4]
+root          37       2 [ksoftirqd/4]
+root          39       2 [kworker/4:0H-kblockd]
+root          40       2 [cpuhp/5]
+root          41       2 [idle_inject/5]
+root          42       2 [migration/5]
+root          43       2 [ksoftirqd/5]
+root          45       2 [kworker/5:0H-kblockd]
+root          46       2 [cpuhp/6]
+root          47       2 [idle_inject/6]
+root          48       2 [migration/6]
+root          49       2 [ksoftirqd/6]
+root          51       2 [kworker/6:0H-kblockd]
+root          52       2 [cpuhp/7]
+root          53       2 [idle_inject/7]
+root          54       2 [migration/7]
+root          55       2 [ksoftirqd/7]
+root          57       2 [kworker/7:0H-kblockd]
+root          58       2 [cpuhp/8]
+root          59       2 [idle_inject/8]
+root          60       2 [migration/8]
+root          61       2 [ksoftirqd/8]
+root          63       2 [kworker/8:0H-kblockd]
+root          65       2 [cpuhp/9]
+root          66       2 [idle_inject/9]
+root          67       2 [migration/9]
+root          68       2 [ksoftirqd/9]
+root          70       2 [kworker/9:0H-kblockd]
+root          71       2 [cpuhp/10]
+root          72       2 [idle_inject/10]
+root          73       2 [migration/10]
+root          74       2 [ksoftirqd/10]
+root          76       2 [kworker/10:0H-kblockd]
+root          77       2 [cpuhp/11]
+root          78       2 [idle_inject/11]
+root          79       2 [migration/11]
+root          80       2 [ksoftirqd/11]
+root          82       2 [kworker/11:0H-kblockd]
+root          83       2 [cpuhp/12]
+root          84       2 [idle_inject/12]
+root          85       2 [migration/12]
+root          86       2 [ksoftirqd/12]
+root          88       2 [kworker/12:0H-kblockd]
+root          89       2 [cpuhp/13]
+root          90       2 [idle_inject/13]
+root          91       2 [migration/13]
+root          92       2 [ksoftirqd/13]
+root          94       2 [kworker/13:0H]
+root          95       2 [cpuhp/14]
+root          96       2 [idle_inject/14]
+root          97       2 [migration/14]
+root          98       2 [ksoftirqd/14]
+root         100       2 [kworker/14:0H-kblockd]
+root         101       2 [cpuhp/15]
+root         102       2 [idle_inject/15]
+root         103       2 [migration/15]
+root         104       2 [ksoftirqd/15]
+root         106       2 [kworker/15:0H-kblockd]
+root         107       2 [cpuhp/16]
+root         108       2 [idle_inject/16]
+root         109       2 [migration/16]
+root         110       2 [ksoftirqd/16]
+root         112       2 [kworker/16:0H-kblockd]
+root         113       2 [cpuhp/17]
+root         114       2 [idle_inject/17]
+root         115       2 [migration/17]
+root         116       2 [ksoftirqd/17]
+root         118       2 [kworker/17:0H-kblockd]
+root         119       2 [cpuhp/18]
+root         120       2 [idle_inject/18]
+root         121       2 [migration/18]
+root         122       2 [ksoftirqd/18]
+root         124       2 [kworker/18:0H-kblockd]
+root         125       2 [cpuhp/19]
+root         126       2 [idle_inject/19]
+root         127       2 [migration/19]
+root         128       2 [ksoftirqd/19]
+root         130       2 [kworker/19:0H]
+root         131       2 [cpuhp/20]
+root         132       2 [idle_inject/20]
+root         133       2 [migration/20]
+root         134       2 [ksoftirqd/20]
+root         136       2 [kworker/20:0H-kblockd]
+root         137       2 [cpuhp/21]
+root         138       2 [idle_inject/21]
+root         139       2 [migration/21]
+root         140       2 [ksoftirqd/21]
+root         142       2 [kworker/21:0H-kblockd]
+root         143       2 [cpuhp/22]
+root         144       2 [idle_inject/22]
+root         145       2 [migration/22]
+root         146       2 [ksoftirqd/22]
+root         148       2 [kworker/22:0H-kblockd]
+root         149       2 [cpuhp/23]
+root         150       2 [idle_inject/23]
+root         151       2 [migration/23]
+root         152       2 [ksoftirqd/23]
+root         154       2 [kworker/23:0H-kblockd]
+root         155       2 [cpuhp/24]
+root         156       2 [idle_inject/24]
+root         157       2 [migration/24]
+root         158       2 [ksoftirqd/24]
+root         160       2 [kworker/24:0H]
+root         161       2 [cpuhp/25]
+root         162       2 [idle_inject/25]
+root         163       2 [migration/25]
+root         164       2 [ksoftirqd/25]
+root         166       2 [kworker/25:0H-kblockd]
+root         167       2 [cpuhp/26]
+root         168       2 [idle_inject/26]
+root         169       2 [migration/26]
+root         170       2 [ksoftirqd/26]
+root         172       2 [kworker/26:0H-kblockd]
+root         173       2 [cpuhp/27]
+root         174       2 [idle_inject/27]
+root         175       2 [migration/27]
+root         176       2 [ksoftirqd/27]
+root         178       2 [kworker/27:0H-kblockd]
+root         179       2 [cpuhp/28]
+root         180       2 [idle_inject/28]
+root         181       2 [migration/28]
+root         182       2 [ksoftirqd/28]
+root         184       2 [kworker/28:0H-kblockd]
+root         185       2 [cpuhp/29]
+root         186       2 [idle_inject/29]
+root         187       2 [migration/29]
+root         188       2 [ksoftirqd/29]
+root         190       2 [kworker/29:0H-kblockd]
+root         191       2 [cpuhp/30]
+root         192       2 [idle_inject/30]
+root         193       2 [migration/30]
+root         194       2 [ksoftirqd/30]
+root         196       2 [kworker/30:0H-kblockd]
+root         197       2 [cpuhp/31]
+root         198       2 [idle_inject/31]
+root         199       2 [migration/31]
+root         200       2 [ksoftirqd/31]
+root         202       2 [kworker/31:0H-kblockd]
+root         203       2 [kdevtmpfs]
+root         204       2 [netns]
+root         205       2 [rcu_tasks_kthre]
+root         206       2 [kauditd]
+root         210       2 [khungtaskd]
+root         211       2 [oom_reaper]
+root         212       2 [writeback]
+root         213       2 [kcompactd0]
+root         214       2 [kcompactd1]
+root         215       2 [ksmd]
+root         216       2 [khugepaged]
+root         263       2 [kintegrityd]
+root         264       2 [kblockd]
+root         265       2 [blkcg_punt_bio]
+root         269       2 [tpm_dev_wq]
+root         270       2 [ata_sff]
+root         271       2 [md]
+root         272       2 [edac-poller]
+root         273       2 [devfreq_wq]
+root         274       2 [watchdogd]
+root         278       2 [kswapd0]
+root         279       2 [kswapd1]
+root         280       2 [ecryptfs-kthrea]
+root         282       2 [kthrotld]
+root         283       2 [irq/28-aerdrv]
+root         284       2 [irq/29-aerdrv]
+root         285       2 [irq/30-pciehp]
+root         287       2 [irq/40-aerdrv]
+root         288       2 [irq/41-aerdrv]
+root         315       2 [acpi_thermal_pm]
+root         316       2 [vfio-irqfd-clea]
+root         330       2 [kworker/u64:1-netns]
+root         331       2 [ipv6_addrconf]
+root         340       2 [kstrp]
+root         344       2 [kworker/u67:0]
+root         345       2 [kworker/u68:0]
+root         346       2 [kworker/u69:0]
+root         361       2 [charger_manager]
+root         432       2 [scsi_eh_0]
+root         433       2 [scsi_tmf_0]
+root         435       2 [scsi_eh_1]
+root         436       2 [scsi_tmf_1]
+root         442       2 [scsi_eh_2]
+root         462       2 [scsi_tmf_2]
+root         463       2 [cryptd]
+root         464       2 [scsi_eh_3]
+root         465       2 [scsi_tmf_3]
+root         483       2 [scsi_eh_4]
+root         484       2 [scsi_tmf_4]
+root         485       2 [scsi_eh_5]
+root         486       2 [scsi_tmf_5]
+root         487       2 [scsi_eh_6]
+root         488       2 [scsi_tmf_6]
+root         489       2 [scsi_eh_7]
+root         490       2 [scsi_tmf_7]
+root         491       2 [scsi_eh_8]
+root         492       2 [scsi_tmf_8]
+root         493       2 [scsi_eh_9]
+root         494       2 [scsi_tmf_9]
+root         501       2 [kworker/21:1H-kblockd]
+root         502       2 [kworker/2:1H-kblockd]
+root         503       2 [kworker/23:1H-events_highpri]
+root         504       2 [kworker/6:1H-events_highpri]
+root         546       2 [ttm_swap]
+root         554       2 [kdmflush]
+root         555       2 [kdmflush]
+root         557       2 [kdmflush]
+root         563       2 [kworker/28:1H-events_highpri]
+root         607       2 [raid5wq]
+root         651       2 [kworker/29:1H-events_highpri]
+root         654       2 [kworker/31:1H-events_highpri]
+root         655       2 [jbd2/dm-0-8]
+root         656       2 [ext4-rsv-conver]
+root         657       2 [kworker/13:1H-kblockd]
+root         658       2 [kworker/12:1H-events_highpri]
+root         687       2 [kworker/8:1H-events_highpri]
+root         692       2 [kworker/25:1H-kblockd]
+root         698       2 [kworker/9:1H-events_highpri]
+root         699       2 [kworker/10:1H-events_highpri]
+root         701       2 [kworker/11:1H-events_highpri]
+root         704       2 [kworker/14:1H-kblockd]
+root         719       2 [kworker/26:1H-events_highpri]
+root         723       2 [kworker/30:1H-events_highpri]
+root         726       2 [kworker/3:1H-events_highpri]
+root         728       2 [kworker/19:1H-kblockd]
+root         731       2 [kworker/15:1H-events_highpri]
+root         735       2 [kworker/24:1H-events_highpri]
+root         736       2 [kworker/0:1H-kblockd]
+root         742       2 [kworker/17:1H-events_highpri]
+root         747       1 /lib/systemd/systemd-journald
+root         749       2 [kworker/22:1H-events_highpri]
+root         750       2 [kworker/7:1H-events_highpri]
+root         763       2 [kworker/5:1H-events_highpri]
+root         767       2 [kworker/20:1H-events_highpri]
+root         770       2 [kworker/1:1H-events_highpri]
+root         775       2 [kworker/16:1H-events_highpri]
+root         780       2 bpfilter_umh
+root         797       2 [kworker/18:1H-kblockd]
+root         808       1 /lib/systemd/systemd-udevd
+root         933       2 [kworker/4:1H-kblockd]
+root         936       2 [ipmi-msghandler]
+root         963       2 [kipmi0]
+root         968       2 [irq/62-0-0008]
+root        1011       2 [kworker/27:1H-events_highpri]
+root        1064       2 [nv_queue]
+root        1065       2 [nv_queue]
+root        1067       2 [nv_open_q]
+root        1128       2 [irq/63-1-0008]
+root        1135       2 [nv_open_q]
+root        1226       2 [irq/65-2-0008]
+root        1242       2 [nv_open_q]
+root        1257       2 [irq/66-3-0008]
+root        1259       2 [nv_open_q]
+root        1261       2 [irq/68-4-0008]
+root        1263       2 [nv_open_q]
+root        1264       2 [nv_open_q]
+root        1265       2 [irq/69-5-0008]
+root        1267       2 [nv_open_q]
+root        1269       2 [irq/71-6-0008]
+root        1271       2 [nv_open_q]
+root        1272       2 [irq/74-7-0008]
+root        1274       2 [nvidia-modeset/]
+root        1275       2 [nvidia-modeset/]
+root        1300       2 [kaluad]
+root        1302       2 [kmpath_rdacd]
+root        1303       2 [kmpathd]
+root        1304       2 [kmpath_handlerd]
+root        1305       1 /sbin/multipathd -d -s
+root        1331       2 [jbd2/dm-1-8]
+root        1332       2 [ext4-rsv-conver]
+root        1333       2 [jbd2/sdc1-8]
+root        1335       2 [ext4-rsv-conver]
+root        1339       2 [jbd2/sdb2-8]
+root        1340       2 [ext4-rsv-conver]
+root        1349       2 [jbd2/dm-2-8]
+root        1350       2 [ext4-rsv-conver]
+root        1360       2 [jbd2/sdd1-8]
+root        1362       2 [loop0]
+root        1365       2 [ext4-rsv-conver]
+root        1369       2 [jbd2/sde1-8]
+root        1371       2 [ext4-rsv-conver]
+root        1376       2 [loop1]
+root        1377       2 [loop2]
+root        1380       2 [loop4]
+root        1382       2 [loop6]
+root        1385       2 [loop7]
+root        1388       2 [jbd2/sda1-8]
+root        1389       2 [loop8]
+root        1392       2 [ext4-rsv-conver]
+systemd+    1417       1 /lib/systemd/systemd-timesyncd
+systemd+    1457       1 /lib/systemd/systemd-networkd
+systemd+    1459       1 /lib/systemd/systemd-resolved
+root        1469       1 /usr/lib/accountsservice/accounts-daemon
+message+    1471       1 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root        1472       1 /usr/sbin/NetworkManager --no-daemon
+root        1479       1 /usr/sbin/irqbalance --foreground
+root        1480       1 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root        1483       1 /usr/lib/policykit-1/polkitd --no-debug
+syslog      1488       1 /usr/sbin/rsyslogd -n -iNONE
+root        1490       1 /usr/sbin/smartd -n
+root        1497       1 /lib/systemd/systemd-logind
+root        1500       1 /usr/lib/udisks2/udisksd
+root        1502       1 /sbin/wpa_supplicant -u -s -O /run/wpa_supplicant
+root        1534       1 /usr/sbin/ModemManager
+szfj        1537       1 /usr/local/bin/filebrowser -a 127.0.0.1 -p 8080 -b /filebrowser -d /var/lib/filebrowser/filebrowser.db -r /
+root        1568       1 nginx: master process /usr/sbin/nginx -g daemon on; master_process on;
+www-data    1569    1568 nginx: worker process
+www-data    1570    1568 nginx: worker process
+www-data    1571    1568 nginx: worker process
+www-data    1572    1568 nginx: worker process
+www-data    1573    1568 nginx: worker process
+www-data    1574    1568 nginx: worker process
+www-data    1575    1568 nginx: worker process
+www-data    1576    1568 nginx: worker process
+www-data    1577    1568 nginx: worker process
+www-data    1578    1568 nginx: worker process
+www-data    1579    1568 nginx: worker process
+www-data    1580    1568 nginx: worker process
+www-data    1581    1568 nginx: worker process
+www-data    1582    1568 nginx: worker process
+www-data    1583    1568 nginx: worker process
+www-data    1584    1568 nginx: worker process
+www-data    1585    1568 nginx: worker process
+www-data    1586    1568 nginx: worker process
+www-data    1587    1568 nginx: worker process
+www-data    1588    1568 nginx: worker process
+www-data    1589    1568 nginx: worker process
+www-data    1590    1568 nginx: worker process
+www-data    1591    1568 nginx: worker process
+www-data    1592    1568 nginx: worker process
+www-data    1593    1568 nginx: worker process
+www-data    1594    1568 nginx: worker process
+www-data    1595    1568 nginx: worker process
+www-data    1596    1568 nginx: worker process
+www-data    1597    1568 nginx: worker process
+www-data    1598    1568 nginx: worker process
+www-data    1599    1568 nginx: worker process
+www-data    1600    1568 nginx: worker process
+root        1803       1 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+zhongli+    1829       1 /data3/zhongliang/opt/frp/frp_0.54.0_linux_amd64/frpc -c /data3/zhongliang/opt/frp/frpc.toml
+root        1833       1 /usr/sbin/cron -f
+daemon      1838       1 /usr/sbin/atd -f
+root        1843       1 sshd: /usr/sbin/sshd -D [listener] 3 of 10-100 startups
+root        1852       1 /sbin/agetty -o -p -- \u --noclear tty1 linux
+wangfei     1854       1 /lib/systemd/systemd --user
+wangfei     1855    1854 (sd-pam)
+wangfei     1876       1 tmux new-session -d -s mihomo-proxy /data1/wangfei/.local/bin/mihomo-run
+wangfei     1877    1876 sh -c /data1/wangfei/.local/bin/mihomo-run
+wangfei     1879    1877 /data1/wangfei/.local/bin/mihomo -d /data1/wangfei/.config/mihomo -f /data1/wangfei/.config/mihomo/config.yaml
+wangfei     1885    1854 /usr/bin/ssh -N -T -p 22 -i /data1/wangfei/.ssh/lab_to_ali_ed25519 -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o HostKeyAlgorithms=ssh-ed25519 -o ExitOnForwardFailure=yes -o ConnectTimeout=10 -o ServerAliveInterval=30 -o ServerAliveCountMax=3 -R 127.0.0.1:22022:127.0.0.1:22 labtunnel@8.148.235.167
+root        2423       2 [UVM global queu]
+root        2424       2 [UVM deferred re]
+root        2425       2 [UVM Tools Event]
+jucz        2439       1 /lib/systemd/systemd --user
+jucz        2443    2439 (sd-pam)
+jucz        2682       1 /data4/jucz/.vscode-server/code-e646868227c3e3a9e3f24277c8c7220be42c0be7 --cli-data-dir /data4/jucz/.vscode-server/cli agent host
+liqy        8138       1 /lib/systemd/systemd --user
+liqy        8142    8138 (sd-pam)
+liqy        8415       1 /data1/liqy/.vscode-server/code-e646868227c3e3a9e3f24277c8c7220be42c0be7 --cli-data-dir /data1/liqy/.vscode-server/cli agent host
+liqy        8449       1 sh /data1/liqy/.vscode-server/cli/servers/Stable-e646868227c3e3a9e3f24277c8c7220be42c0be7/server/bin/code-server --connection-token=remotessh --accept-server-license-terms --agent-host-bridge-port=44281 --agent-host-bridge-host=127.0.0.1 --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-a080730e-f23a-4a27-937a-d32f62c1b54b
+liqy        8453    8449 /data1/liqy/.vscode-server/cli/servers/Stable-e646868227c3e3a9e3f24277c8c7220be42c0be7/server/node /data1/liqy/.vscode-server/cli/servers/Stable-e646868227c3e3a9e3f24277c8c7220be42c0be7/server/out/server-main.js --connection-token=remotessh --accept-server-license-terms --agent-host-bridge-port=44281 --agent-host-bridge-host=127.0.0.1 --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-a080730e-f23a-4a27-937a-d32f62c1b54b
+liqy        8530    8453 /data1/liqy/.vscode-server/cli/servers/Stable-e646868227c3e3a9e3f24277c8c7220be42c0be7/server/node /data1/liqy/.vscode-server/cli/servers/Stable-e646868227c3e3a9e3f24277c8c7220be42c0be7/server/out/bootstrap-fork --type=ptyHost --logsPath /data1/liqy/.vscode-server/data/logs/20261030T164623
+liqy        8839    8530 /bin/bash --init-file /data1/liqy/.vscode-server/cli/servers/Stable-e646868227c3e3a9e3f24277c8c7220be42c0be7/server/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+czh        34712       1 /lib/systemd/systemd --user
+czh        34714   34712 (sd-pam)
+czh        35100       1 /data4/czh/.vscode-server/code-e646868227c3e3a9e3f24277c8c7220be42c0be7 --cli-data-dir /data4/czh/.vscode-server/cli agent host
+czh       223445       1 sh /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/bin/code-server --connection-token=remotessh --accept-server-license-terms --agent-host-bridge-port=34143 --agent-host-bridge-host=127.0.0.1 --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-2ef646f2-d812-4353-b753-344e0c9ecb88
+czh       223449  223445 /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/server-main.js --connection-token=remotessh --accept-server-license-terms --agent-host-bridge-port=34143 --agent-host-bridge-host=127.0.0.1 --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-2ef646f2-d812-4353-b753-344e0c9ecb88
+czh       223473   35100 sh /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/bin/code-server --socket-path /tmp/code-f9004e25-284e-4d5d-9882-4db97d38a38b --agent-host-path /tmp/code-a7829613-95bf-4b0d-b9cb-2b7688a0e981 --start-server --accept-server-license-terms --enable-remote-auto-shutdown --without-connection-token
+czh       223477  223473 /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/server-main.js --socket-path /tmp/code-f9004e25-284e-4d5d-9882-4db97d38a38b --agent-host-path /tmp/code-a7829613-95bf-4b0d-b9cb-2b7688a0e981 --start-server --accept-server-license-terms --enable-remote-auto-shutdown --without-connection-token
+czh       223502  223449 /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/bootstrap-fork --type=ptyHost --logsPath /data4/czh/.vscode-server/data/logs/20261101T092313
+czh       223537  223477 /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/bootstrap-fork --type=agentHost --logsPath /data4/czh/.vscode-server/data/logs/20261101T092314 --user-data-dir /data4/czh/.vscode-server/data --telemetry-level all
+czh       223775  223537 /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node_modules/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime --headless --no-auto-update --log-level info --stdio --no-auto-login
+root      225456    1843 sshd: czh [priv]
+czh       225543  225456 sshd: czh@notty
+czh       225544  225543 sh
+czh       225562  225544 /data4/czh/.vscode-server/code-2c33b50b16c472efe58357d1d2a8a5414bc23fbf command-shell --cli-data-dir /data4/czh/.vscode-server/cli --parent-process-id 225544 --on-host=127.0.0.1 --on-port
+czh       226519  223449 /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node --dns-result-order=ipv4first /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+czh       226535  223449 /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/bootstrap-fork --type=fileWatcher
+czh       226597  226519 /data4/czh/.vscode-server/extensions/openai.chatgpt-26.1007.21434-linux-x64/bin/linux-x86_64/codex -c features.code_mode_host=true app-server --analytics-default-enabled
+czh       226606  226519 /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/extensions/markdown-language-features/dist/serverWorkerMain --node-ipc --clientProcessId=226519
+czh       226795  223502 /bin/bash --init-file /data4/czh/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+czh       227145  226597 /data4/czh/.vscode-server/extensions/openai.chatgpt-26.1007.21434-linux-x64/bin/linux-x86_64/codex-code-mode-host
+uuidd     241730       1 /usr/sbin/uuidd --socket-activation
+liqy      290151       1 /bin/sh -c /data1/liqy/.lingma/vscode/bin/2.6.10/x86_64_linux/Lingma start --workDir /data1/liqy/.lingma/vscode/sharedClientCache
+liqy      290152  290151 /data1/liqy/.lingma/vscode/bin/2.6.10/x86_64_linux/Lingma start --workDir /data1/liqy/.lingma/vscode/sharedClientCache
+liqy      301944    8138 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root      323413    1843 sshd: liqy [priv]
+liqy      323533  323413 sshd: liqy@pts/9
+liqy      323534  323533 -bash
+wangfei   556298       1 /data1/wangfei/.vscode-server/code-7debcd0e2acdea1c52de81bf9ee1620444407dda --cli-data-dir /data1/wangfei/.vscode-server/cli agent host
+wangfei   563507    1854 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root      588258       2 [irq/93-nvidia]
+root      588262       2 [nvidia]
+root      588265       2 [nv_queue]
+liqy      641864       1 /data1/liqy/anaconda3/envs/EVAL/bin/python -u /data1/liqy/EVAL-main/research/20261102_complexvad_eval_p0_v1/controller.py
+root      679710       2 [loop9]
+zhongli+  783375       1 /lib/systemd/systemd --user
+zhongli+  783379  783375 (sd-pam)
+zhongli+  784623       1 /data3/zhongliang/.vscode-server/code-e646868227c3e3a9e3f24277c8c7220be42c0be7 --cli-data-dir /data3/zhongliang/.vscode-server/cli agent host
+root      809825       2 [irq/94-nvidia]
+root      809830       2 [nvidia]
+root      809836       2 [nv_queue]
+root      954593       2 [loop3]
+root      954642       1 /usr/lib/snapd/snapd
+liqy     1121150    8530 /bin/bash --init-file /data1/liqy/.vscode-server/cli/servers/Stable-e646868227c3e3a9e3f24277c8c7220be42c0be7/server/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+liqy     1121230 1121150 qoderclicn
+czh      1156068       1 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u -m new_experiments.component_ablation.workflow worker --suite /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104 --experiment M03_ema20_r050_fixedT
+root     1156085       2 [irq/91-nvidia]
+root     1156086       2 [nvidia]
+root     1156087       2 [nv_queue]
+root     1156091       2 [irq/92-nvidia]
+root     1156092       2 [nvidia]
+root     1156093       2 [nv_queue]
+root     1156101       2 [irq/97-nvidia]
+root     1156102       2 [nvidia]
+root     1156103       2 [nv_queue]
+root     1156104       2 [irq/98-nvidia]
+root     1156105       2 [nvidia]
+root     1156106       2 [nv_queue]
+root     1156113       2 [irq/95-nvidia]
+root     1156114       2 [irq/96-nvidia]
+root     1156115       2 [nvidia]
+root     1156116       2 [nv_queue]
+root     1156117       2 [nvidia]
+root     1156118       2 [nv_queue]
+czh      1158851       1 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/diagnostics/notify_training.py
+root     1172865       2 [kworker/3:0-rcu_par_gp]
+root     1174779       2 [kworker/19:0-events]
+root     1235547       2 [kworker/30:0-events]
+root     1245198       2 [kworker/25:0-events]
+root     1245209       2 [kworker/5:0-rcu_par_gp]
+root     1245681       2 [kworker/8:1-rcu_gp]
+root     1284519       2 [kworker/8:0-rcu_par_gp]
+root     1329324       2 [kworker/16:0-mm_percpu_wq]
+root     1343996       2 [kworker/23:2-rcu_par_gp]
+root     1373335       2 [kworker/29:1-rcu_par_gp]
+root     1387272       2 [kworker/15:0-rcu_par_gp]
+liqy     1392777  641864 /data1/liqy/anaconda3/envs/EVAL/bin/python -u /data1/liqy/EVAL-main/research/20261102_complexvad_eval_p0_v1/worker.py --arm EVAL --split Train --video 4261
+root     1392836       2 [vidmem lazy fre]
+root     1392837       2 [UVM GPU2 BH]
+root     1392838       2 [UVM GPU2 KC]
+root     1395544       2 [kworker/2:0-events]
+root     1395564       2 [kworker/19:2-events]
+root     1395759       2 [kworker/22:2-events]
+root     1395767       2 [kworker/11:2-rcu_par_gp]
+root     1396043       2 [kworker/21:3-events]
+root     1396716       2 [kworker/31:0-events]
+root     1396720       2 [kworker/24:1-rcu_gp]
+root     1396721       2 [kworker/25:1-mm_percpu_wq]
+root     1396722       2 [kworker/5:2-rcu_par_gp]
+root     1396730       2 [kworker/27:0-rcu_par_gp]
+root     1396876       2 [kworker/17:5-rcu_par_gp]
+root     1397312       2 [kworker/7:3-rcu_par_gp]
+root     1397930       2 [kworker/22:0-events]
+root     1397970       2 [kworker/0:0-rcu_par_gp]
+root     1397977       2 [kworker/20:1-events]
+root     1398352       2 [kworker/9:2-mm_percpu_wq]
+root     1398353       2 [kworker/13:0-mm_percpu_wq]
+root     1398734       2 [kworker/26:4-rcu_par_gp]
+root     1398737       2 [kworker/30:1-events]
+root     1399022       2 [kworker/28:0-rcu_gp]
+root     1399026       2 [kworker/12:1-rcu_par_gp]
+root     1399092       2 [kworker/23:1-rcu_par_gp]
+root     1399093       2 [kworker/10:5-mm_percpu_wq]
+root     1399379       2 [kworker/24:2-rcu_par_gp]
+czh      1399828       1 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u -m new_experiments.component_ablation.workflow worker --suite /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105 --experiment M05_student25_r100_fixedT_center050
+czh      1399829 1399828 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M05_student25_r100_fixedT_center050 --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105
+root     1399852       2 [vidmem lazy fre]
+root     1399853       2 [UVM GPU5 BH]
+root     1399854       2 [UVM GPU5 KC]
+root     1399876       2 [kworker/u65:3-events_power_efficient]
+czh      1400487       1 /usr/bin/python3 -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/diagnostics/notify_center_ema.py
+root     1400492       2 [kworker/14:0-mm_percpu_wq]
+root     1400583       2 [kworker/31:1-mm_percpu_wq]
+root     1400620       2 [kworker/4:2-rcu_par_gp]
+root     1402335       2 [kworker/21:0-events]
+root     1402339       2 [kworker/7:0-rcu_par_gp]
+root     1402340       2 [kworker/16:1-rcu_par_gp]
+root     1402383       2 [kworker/17:0-events]
+root     1402453       2 [kworker/13:2-rcu_par_gp]
+root     1402454       2 [kworker/15:2-rcu_gp]
+root     1402455       2 [kworker/26:0-mm_percpu_wq]
+root     1402459       2 [kworker/1:0-rcu_gp]
+root     1402463       2 [kworker/18:1-events]
+root     1402466       2 [kworker/3:2-events]
+liqy     1402781       1 bash
+root     1402970       2 [kworker/4:1-rcu_gp]
+liqy     1403093 1402781 /data1/liqy/.cursor-server/bin/linux-x64/25b52e7d03ebf2d5608914158e119f7992432a30/node /data1/liqy/.cursor-server/bin/multiplex-server/e0e6952a313d583840d50b387ab40c7bba7e66b79d95be1f22b3e7fc0706ae74.js 38c24f15-eed0-45c9-ac1f-f105fefd292a 0
+liqy     1403123 1402781 sh /data1/liqy/.cursor-server/bin/linux-x64/25b52e7d03ebf2d5608914158e119f7992432a30/bin/cursor-server --start-server --host 127.0.0.1 --port 0 --connection-token-file /run/user/1016/cursor-remote-code.token.50746b383410ed5c5299d1edc87dfe3a --telemetry-level off --enable-remote-auto-shutdown --accept-server-license-terms
+liqy     1403131 1403123 /data1/liqy/.cursor-server/bin/linux-x64/25b52e7d03ebf2d5608914158e119f7992432a30/node /data1/liqy/.cursor-server/bin/linux-x64/25b52e7d03ebf2d5608914158e119f7992432a30/out/server-main.js --start-server --host 127.0.0.1 --port 0 --connection-token-file /run/user/1016/cursor-remote-code.token.50746b383410ed5c5299d1edc87dfe3a --telemetry-level off --enable-remote-auto-shutdown --accept-server-license-terms
+liqy     1403247 1403131 /data1/liqy/.cursor-server/bin/linux-x64/25b52e7d03ebf2d5608914158e119f7992432a30/node /data1/liqy/.cursor-server/bin/linux-x64/25b52e7d03ebf2d5608914158e119f7992432a30/out/bootstrap-fork --type=ptyHost --logsPath /data1/liqy/.cursor-server/data/logs/20261105T110313
+root     1403458       2 [kworker/2:3-events]
+root     1403472       2 [kworker/0:1-rcu_par_gp]
+root     1403493       2 [kworker/6:2-rcu_par_gp]
+root     1403494       2 [kworker/6:3-events]
+root     1404316       2 [kworker/12:0-rcu_gp]
+root     1404325       2 [kworker/29:0-mm_percpu_wq]
+root     1404328       2 [kworker/27:1-mm_percpu_wq]
+root     1404338       2 [kworker/28:2-mm_percpu_wq]
+root     1404532       2 [kworker/u66:1-events_unbound]
+root     1404728    1843 sshd: liqy [priv]
+liqy     1404823 1404728 sshd: liqy@notty
+liqy     1404824 1404823 /usr/lib/openssh/sftp-server
+root     1405108       2 [kworker/9:0]
+czh      1405457       1 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u -m new_experiments.component_ablation.workflow worker --suite /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105 --experiment M06_ema25_r100_fixedT
+czh      1405458 1405457 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M06_ema25_r100_fixedT --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105
+root     1405501       2 [vidmem lazy fre]
+root     1405502       2 [UVM GPU6 BH]
+root     1405503       2 [UVM GPU6 KC]
+root     1406272       2 [kworker/10:0]
+root     1406273       2 [kworker/11:0-rcu_gp]
+czh      1406393       1 /usr/bin/python3 -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/diagnostics/notify_m06.py
+root     1406513       2 [kworker/14:1-rcu_par_gp]
+root     1406950    1843 sshd: liqy [priv]
+root     1406962    1843 sshd: liqy [priv]
+liqy     1407126 1406950 sshd: liqy@notty
+liqy     1407127 1407126 bash
+liqy     1407277 1403131 /data1/liqy/.cursor-server/bin/linux-x64/25b52e7d03ebf2d5608914158e119f7992432a30/node --dns-result-order=ipv4first --inspect-port=0 --experimental-network-inspection /data1/liqy/.cursor-server/bin/linux-x64/25b52e7d03ebf2d5608914158e119f7992432a30/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+liqy     1407393 1406962 sshd: liqy@notty
+liqy     1407394 1407393 -bash
+liqy     1407399 1407394 sh
+liqy     1407418 1407399 /data1/liqy/.vscode-server/code-e646868227c3e3a9e3f24277c8c7220be42c0be7 command-shell --cli-data-dir /data1/liqy/.vscode-server/cli --parent-process-id 1407399 --on-host=127.0.0.1 --on-port
+root     1407630       2 [kworker/18:0-rcu_par_gp]
+root     1407631       2 [kworker/20:2-mm_percpu_wq]
+liqy     1407634    8453 /data1/liqy/.vscode-server/cli/servers/Stable-e646868227c3e3a9e3f24277c8c7220be42c0be7/server/node --dns-result-order=ipv4first /data1/liqy/.vscode-server/cli/servers/Stable-e646868227c3e3a9e3f24277c8c7220be42c0be7/server/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+liqy     1407637    8415 sh /data1/liqy/.vscode-server/cli/servers/Stable-261c84cb1eddf11235f9e2c921425e9663fbe556/server/bin/code-server --socket-path /tmp/code-c8ba3f3c-c198-4157-aba7-a6122930de2b --agent-host-path /tmp/code-bc012b40-d295-46cf-ae29-e1d3ed8744f1 --start-server --accept-server-license-terms --enable-remote-auto-shutdown --without-connection-token
+liqy     1407641    8453 /data1/liqy/.vscode-server/cli/servers/Stable-e646868227c3e3a9e3f24277c8c7220be42c0be7/server/node /data1/liqy/.vscode-server/cli/servers/Stable-e646868227c3e3a9e3f24277c8c7220be42c0be7/server/out/bootstrap-fork --type=fileWatcher
+liqy     1407642 1407637 /data1/liqy/.vscode-server/cli/servers/Stable-261c84cb1eddf11235f9e2c921425e9663fbe556/server/node /data1/liqy/.vscode-server/cli/servers/Stable-261c84cb1eddf11235f9e2c921425e9663fbe556/server/out/server-main.js --socket-path /tmp/code-c8ba3f3c-c198-4157-aba7-a6122930de2b --agent-host-path /tmp/code-bc012b40-d295-46cf-ae29-e1d3ed8744f1 --start-server --accept-server-license-terms --enable-remote-auto-shutdown --without-connection-token
+liqy     1407699 1407642 /data1/liqy/.vscode-server/cli/servers/Stable-261c84cb1eddf11235f9e2c921425e9663fbe556/server/node /data1/liqy/.vscode-server/cli/servers/Stable-261c84cb1eddf11235f9e2c921425e9663fbe556/server/out/bootstrap-fork --type=agentHost --logsPath /data1/liqy/.vscode-server/data/logs/20261105T110830 --user-data-dir /data1/liqy/.vscode-server/data --telemetry-level all
+liqy     1407730 1407277 /data1/liqy/.cursor-server/bin/linux-x64/25b52e7d03ebf2d5608914158e119f7992432a30/node /data1/liqy/.cursor-server/bin/linux-x64/25b52e7d03ebf2d5608914158e119f7992432a30/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=1407277
+root     1407760       2 [kworker/1:1-rcu_par_gp]
+liqy     1407781 1403131 /data1/liqy/.cursor-server/bin/linux-x64/25b52e7d03ebf2d5608914158e119f7992432a30/node /data1/liqy/.cursor-server/bin/linux-x64/25b52e7d03ebf2d5608914158e119f7992432a30/out/bootstrap-fork --type=fileWatcher
+liqy     1407800 1407699 /data1/liqy/.vscode-server/cli/servers/Stable-261c84cb1eddf11235f9e2c921425e9663fbe556/server/node_modules/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime --headless --no-auto-update --log-level info --stdio --no-auto-login
+liqy     1407898 1407634 /data1/liqy/.vscode-server/extensions/openai.chatgpt-26.1007.21434-linux-x64/bin/linux-x86_64/codex -c features.code_mode_host=true app-server --analytics-default-enabled
+liqy     1407980 1407277 /data1/liqy/.cursor-server/extensions/openai.chatgpt-26.1021.22027-linux-x64/bin/linux-x86_64/codex -c features.code_mode_host=true -c features.windows_sandbox_service=true app-server --analytics-default-enabled
+liqy     1408010 1407634 /data1/liqy/.vscode-server/cli/servers/Stable-e646868227c3e3a9e3f24277c8c7220be42c0be7/server/node /data1/liqy/.vscode-server/cli/servers/Stable-e646868227c3e3a9e3f24277c8c7220be42c0be7/server/extensions/markdown-language-features/dist/serverWorkerMain --node-ipc --clientProcessId=1407634
+liqy     1408219 1403247 /bin/bash --init-file /data1/liqy/.cursor-server/bin/linux-x64/25b52e7d03ebf2d5608914158e119f7992432a30/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+liqy     1408670 1403247 /bin/bash --init-file /data1/liqy/.cursor-server/bin/linux-x64/25b52e7d03ebf2d5608914158e119f7992432a30/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     1408680       2 [kworker/u65:1-events_unbound]
+root     1409503       2 [kworker/u66:2-flush-8:64]
+czh      1409685 1156068 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u -m new_experiments.component_ablation.evaluate --weights /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M03_ema20_r050_fixedT/best_epoch_weights.pth --output /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M03_ema20_r050_fixedT/testing --experiment M03_ema20_r050_fixedT --seed 11
+root     1409719       2 [vidmem lazy fre]
+root     1409720       2 [UVM GPU3 BH]
+root     1409721       2 [UVM GPU3 KC]
+liqy     1410778  641864 /data1/liqy/anaconda3/envs/EVAL/bin/python -u /data1/liqy/EVAL-main/research/20261102_complexvad_eval_p0_v1/worker.py --arm P0 --split Train --video 4337
+root     1410896       2 [vidmem lazy fre]
+root     1410897       2 [UVM GPU1 BH]
+root     1410898       2 [UVM GPU1 KC]
+root     1412259       2 [kworker/21:1-events]
+root     1412260       2 [kworker/1:2-events]
+root     1412261       2 [kworker/22:1-rcu_par_gp]
+root     1412262       2 [kworker/0:2-events]
+root     1412265       2 [kworker/18:2-rcu_par_gp]
+root     1412266       2 [kworker/23:0-events]
+root     1412267       2 [kworker/5:1-mm_percpu_wq]
+root     1412269       2 [kworker/2:1-events]
+root     1412270       2 [kworker/18:3-rcu_par_gp]
+root     1412272       2 [kworker/18:4-rcu_gp]
+root     1412273       2 [kworker/20:0-rcu_par_gp]
+root     1412274       2 [kworker/18:5]
+root     1412275       2 [kworker/2:2-events]
+root     1412331       2 [kworker/11:1-mm_percpu_wq]
+root     1412332       2 [kworker/12:2-mm_percpu_wq]
+root     1412333       2 [kworker/15:1-mm_percpu_wq]
+root     1412336       2 [kworker/24:0-events]
+root     1412337       2 [kworker/28:1-rcu_par_gp]
+root     1412338       2 [kworker/28:3]
+root     1412339       2 [kworker/7:1-mm_percpu_wq]
+root     1412340       2 [kworker/19:1-events]
+root     1412345       2 [kworker/8:2-events]
+root     1412346       2 [kworker/3:1-events]
+root     1412347       2 [kworker/3:3]
+root     1412349       2 [kworker/30:2-mm_percpu_wq]
+root     1412350       2 [kworker/22:3-events]
+root     1412351       2 [kworker/22:4-events]
+czh      1412489 1399829 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M05_student25_r100_fixedT_center050 --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105
+czh      1412490 1399829 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M05_student25_r100_fixedT_center050 --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105
+czh      1412491 1399829 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M05_student25_r100_fixedT_center050 --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105
+czh      1412492 1399829 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M05_student25_r100_fixedT_center050 --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105
+czh      1412493 1399829 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M05_student25_r100_fixedT_center050 --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105
+czh      1412494 1399829 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M05_student25_r100_fixedT_center050 --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105
+czh      1412495 1399829 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M05_student25_r100_fixedT_center050 --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105
+czh      1412496 1399829 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M05_student25_r100_fixedT_center050 --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105
+root     1412810       2 [kworker/16:2-events]
+root     1412813       2 [kworker/17:1-mm_percpu_wq]
+root     1412900       2 [kworker/4:0-mm_percpu_wq]
+root     1412902       2 [kworker/6:0-mm_percpu_wq]
+root     1412903       2 [kworker/6:1]
+root     1412975       2 [kworker/0:3-kacpi_notify]
+root     1412984       2 [kworker/16:3]
+root     1412985       2 [kworker/21:2-events]
+root     1412986       2 [kworker/21:4]
+liqy     1413041 1407399 sleep 180
+root     1413209       2 [kworker/19:3-events]
+root     1413210       2 [kworker/19:4-events]
+root     1413211       2 [kworker/20:3-events]
+root     1413212       2 [kworker/20:4-rcu_par_gp]
+czh      1413389  225544 sleep 180
+root     1413610       2 [kworker/2:4-events]
+root     1413806       2 [kworker/u65:0]
+czh      1413850 1405458 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M06_ema25_r100_fixedT --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105
+czh      1413851 1405458 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M06_ema25_r100_fixedT --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105
+czh      1413852 1405458 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M06_ema25_r100_fixedT --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105
+czh      1413853 1405458 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M06_ema25_r100_fixedT --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105
+czh      1413854 1405458 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M06_ema25_r100_fixedT --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105
+czh      1413855 1405458 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M06_ema25_r100_fixedT --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105
+czh      1413856 1405458 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M06_ema25_r100_fixedT --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105
+czh      1413857 1405458 /data4/czh/anaconda3/envs/yolo_dg/bin/python -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105/source_snapshot/train_components.py --experiment M06_ema25_r100_fixedT --results_path /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105
+liqy     1414382 1407127 sleep 10
+liqy     1414403 1402781 sleep 10
+root     1414425    1843 sshd: [accepted]
+root     1414426    1843 sshd: [accepted]
+sshd     1414427 1414426 sshd: [net]
+sshd     1414428 1414425 sshd: [net]
+root     1414431    1843 sshd: [accepted]
+sshd     1414432 1414431 sshd: [net]
+czh      1414434       1 /usr/bin/python3 -u /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round04_scaler_diagnosis_20261105/worker.py
+czh      1414439 1414434 ps -eo user,pid,ppid,args

@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "cases": [
+    "C08",
+    "C10"
+  ],
+  "source_validation_images_per_case": 1592,
+  "source_training_probe_images_per_case": 96,
+  "optimizer_updates": 0,
+  "new_detection_training_jobs": 0,
+  "unseen_used": false,
+  "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/诊断结果.md"
+}

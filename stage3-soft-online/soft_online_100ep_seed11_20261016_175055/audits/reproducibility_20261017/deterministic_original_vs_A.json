@@ -1,0 +1,84 @@
+{
+  "left": "original_det",
+  "right": "stage3_det",
+  "steps": 200,
+  "sections": {
+    "model": {
+      "tensors": 355,
+      "differing_tensors": 0,
+      "max_abs": 0.0,
+      "different_scalars": 0,
+      "first_differences": [],
+      "equal": true
+    },
+    "ema": {
+      "tensors": 355,
+      "differing_tensors": 0,
+      "max_abs": 0.0,
+      "different_scalars": 0,
+      "first_differences": [],
+      "equal": true
+    },
+    "optimizer": {
+      "tensors": 183,
+      "differing_tensors": 0,
+      "max_abs": 0.0,
+      "different_scalars": 0,
+      "first_differences": [],
+      "equal": true
+    },
+    "discriminators": {
+      "tensors": 26,
+      "differing_tensors": 0,
+      "max_abs": 0.0,
+      "different_scalars": 0,
+      "first_differences": [],
+      "equal": true
+    },
+    "critic_optimizers": {
+      "tensors": 42,
+      "differing_tensors": 0,
+      "max_abs": 0.0,
+      "different_scalars": 0,
+      "first_differences": [],
+      "equal": true
+    },
+    "torch_rng": {
+      "tensors": 1,
+      "differing_tensors": 0,
+      "max_abs": 0.0,
+      "different_scalars": 0,
+      "first_differences": [],
+      "equal": true
+    },
+    "cuda_rng": {
+      "tensors": 1,
+      "differing_tensors": 0,
+      "max_abs": 0.0,
+      "different_scalars": 0,
+      "first_differences": [],
+      "equal": true
+    },
+    "numpy_rng": {
+      "tensors": 0,
+      "differing_tensors": 0,
+      "max_abs": 0.0,
+      "different_scalars": 0,
+      "first_differences": [],
+      "equal": true
+    },
+    "python_rng": {
+      "tensors": 0,
+      "differing_tensors": 0,
+      "max_abs": 0.0,
+      "different_scalars": 0,
+      "first_differences": [],
+      "equal": true
+    }
+  },
+  "best_val_loss": [
+    16.976838918832634,
+    16.976838918832634
+  ],
+  "all_sections_exact": true
+}

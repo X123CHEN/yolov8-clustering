@@ -1,0 +1,27 @@
+{
+  "complete": true,
+  "case": "C10",
+  "epoch": 28,
+  "source_only": true,
+  "images": 96,
+  "batches": 8,
+  "target_versions": [
+    "q25",
+    "q28"
+  ],
+  "new_validation_passes": 0,
+  "new_full_source_feature_extractions": 0,
+  "optimizer_updates": 0,
+  "reused_validation_reference": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/C10/validation_ema_gradient.npy",
+  "Student_and_head_BN": "train; buffers restored each batch; one shared head forward",
+  "coefficient": 0.8853516482022625,
+  "weights": {
+    "detection_weight": 1.0,
+    "triplet_weight": 0.3,
+    "adversarial_weight": 0.029158658325890714
+  },
+  "unseen_used": false,
+  "torch": "2.1.1+cu121",
+  "numpy": "1.26.4",
+  "gpu": "4"
+}

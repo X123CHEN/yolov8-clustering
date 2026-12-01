@@ -1,0 +1,102 @@
+{
+  "reference": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/controlled_100ep_seed11_20261018_171850/03_latent_kway_soft_fixed",
+  "replay": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_replay_100ep_seed11_20261019_233639/03_latent_kway_soft_fixed",
+  "run_config": {
+    "tensors": 0,
+    "differing_tensors": 0,
+    "max_tensor_abs": 0.0,
+    "differing_values": 0,
+    "examples": [],
+    "equal": true
+  },
+  "epoch_metrics": {
+    "tensors": 0,
+    "differing_tensors": 0,
+    "max_tensor_abs": 0.0,
+    "differing_values": 0,
+    "examples": [],
+    "equal": true
+  },
+  "best_checkpoint": {
+    "tensors": 0,
+    "differing_tensors": 0,
+    "max_tensor_abs": 0.0,
+    "differing_values": 0,
+    "examples": [],
+    "equal": true
+  },
+  "gradient_checks.jsonl": {
+    "tensors": 0,
+    "differing_tensors": 0,
+    "max_tensor_abs": 0.0,
+    "differing_values": 0,
+    "examples": [],
+    "equal": true
+  },
+  "epoch_audit.jsonl": {
+    "tensors": 0,
+    "differing_tensors": 0,
+    "max_tensor_abs": 0.0,
+    "differing_values": 0,
+    "examples": [],
+    "equal": true
+  },
+  "best_epoch_weights.pth": {
+    "tensors": 355,
+    "differing_tensors": 0,
+    "max_tensor_abs": 0.0,
+    "differing_values": 0,
+    "examples": [],
+    "equal": true
+  },
+  "last_epoch_weights.pth": {
+    "tensors": 355,
+    "differing_tensors": 0,
+    "max_tensor_abs": 0.0,
+    "differing_values": 0,
+    "examples": [],
+    "equal": true
+  },
+  "training_state.pt": {
+    "tensors": 963,
+    "differing_tensors": 0,
+    "max_tensor_abs": 0.0,
+    "differing_values": 0,
+    "examples": [],
+    "equal": true
+  },
+  "evaluation_protocol": {
+    "tensors": 0,
+    "differing_tensors": 0,
+    "max_tensor_abs": 0.0,
+    "differing_values": 0,
+    "examples": [],
+    "equal": true
+  },
+  "test_metrics": {
+    "tensors": 0,
+    "differing_tensors": 0,
+    "max_tensor_abs": 0.0,
+    "differing_values": 0,
+    "examples": [],
+    "equal": true
+  },
+  "voc_means": {
+    "七域": {
+      "reference_percent": 39.90425354667783,
+      "replay_percent": 39.90425354667783,
+      "difference_pp": 0.0
+    },
+    "源三域": {
+      "reference_percent": 57.387368530111615,
+      "replay_percent": 57.387368530111615,
+      "difference_pp": 0.0
+    },
+    "未见四域": {
+      "reference_percent": 26.791917309102498,
+      "replay_percent": 26.791917309102498,
+      "difference_pp": 0.0
+    }
+  },
+  "all_compared_values_equal": true
+}

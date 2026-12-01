@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-14",
+  "task3_complete": true,
+  "jobs_verified": 6,
+  "complete_epoch_states": 600,
+  "primary_protocol": "A",
+  "primary_positive_folds": 2,
+  "primary_zero_folds": 1,
+  "all_online_primary_weights_unexposed": true,
+  "paired_mean_delta_pp": {
+    "A": 1.5359034899197543,
+    "B": 0.06913357213719033,
+    "epoch100": 0.21404206289340058
+  },
+  "multi_seed_trigger_met": false,
+  "multi_seed_started": false,
+  "new_mechanisms_started": false,
+  "current_recipe_followup_closed": true,
+  "pending_GPU_jobs": [],
+  "checkpoints_deleted": 0,
+  "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/task4_gate_decision.md"
+}

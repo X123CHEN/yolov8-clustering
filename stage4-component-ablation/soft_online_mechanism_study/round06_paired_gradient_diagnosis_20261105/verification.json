@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "experiments": {
+    "M01": {
+      "passed": true,
+      "source_images": 12742,
+      "sampled_images": 768,
+      "batches": 64,
+      "layers": 3,
+      "target_update_rate": 0.5,
+      "fixed_temperature": 111.03002952565828,
+      "counter_temperature": 151.04942028983854,
+      "targets_exactly_reproduced": true,
+      "gradient_norm_cosine_identity": true,
+      "summary_recomputed": true
+    },
+    "M04": {
+      "passed": true,
+      "source_images": 12742,
+      "sampled_images": 768,
+      "batches": 64,
+      "layers": 3,
+      "target_update_rate": 1.0,
+      "fixed_temperature": 111.03002952565828,
+      "counter_temperature": 149.13263257584404,
+      "targets_exactly_reproduced": true,
+      "gradient_norm_cosine_identity": true,
+      "summary_recomputed": true
+    }
+  },
+  "same_source_image_order": true,
+  "source_uses_shared_forward": true,
+  "gpu_reexecution": false
+}

@@ -1,0 +1,15 @@
+{
+  "source_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/source_snapshot",
+  "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/refresh_snapshots/epoch_028_before.pt",
+  "checkpoint_epoch": 28,
+  "weight_kind": "detection EMA at matched epoch; source audit only, not formal selected weight",
+  "new_case": "C10_matched028",
+  "direct_control_case": "C08",
+  "direct_control_root": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109",
+  "control_cached_features": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/features/C08",
+  "source_probe_script": "analyze_features.py",
+  "source_only": true,
+  "unseen_AP_read": false,
+  "optimizer_updates": 0,
+  "seed": 11
+}

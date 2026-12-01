@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "source_only": true,
+  "images_per_model": 12742,
+  "target_epochs": 75,
+  "model_forward_passes": 0,
+  "new_feature_extractions": 0,
+  "new_GPU_jobs": 0,
+  "bootstrap": 200,
+  "seed": 11,
+  "unseen_AP_read": false
+}

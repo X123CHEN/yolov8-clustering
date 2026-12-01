@@ -1,0 +1,30 @@
+{
+  "epochs": 100,
+  "seed": 11,
+  "batch_size": 12,
+  "num_workers": 8,
+  "nominal_lr": 0.01,
+  "min_lr_ratio": 0.01,
+  "momentum": 0.937,
+  "weight_decay": 0.0005,
+  "critic_lr": 1e-05,
+  "critic_betas": [
+    0.9,
+    0.999
+  ],
+  "gradient_clip": 2.0,
+  "detection_weight": 1.0,
+  "fab_weight": 0.3,
+  "soft_assignment": false,
+  "online_clustering": false,
+  "temperature_multiplier": 0.5,
+  "online_warmup_epochs": 10,
+  "online_refresh_interval": 5,
+  "title": "Hard Fixed",
+  "gpu": 4,
+  "domain_partition": "latent",
+  "adversary": "kway",
+  "fab": true,
+  "adversarial_weight": 0.014579329162945357,
+  "experiment": "A_hard_fixed"
+}

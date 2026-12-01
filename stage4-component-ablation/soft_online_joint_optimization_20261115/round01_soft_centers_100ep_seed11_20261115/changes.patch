@@ -1,0 +1,321 @@
+--- reference/component_config.py
++++ source_snapshot/component_config.py
+@@ -487,3 +487,140 @@
+                                'experiment': 'M01_student25_r050_fixedT'}})
+ EXPERIMENT_GROUPS['soft_online_mechanism_fixed_temperature'] = ['M02_ema25_r050_fixedT', 'M04_student25_r100_fixedT', 'M03_ema20_r050_fixedT', 'M01_student25_r050_fixedT']
+ RUN_QUEUES['soft_online_mechanism_fixed_temperature'] = [['M02_ema25_r050_fixedT'], ['M04_student25_r100_fixedT'], ['M03_ema20_r050_fixedT'], ['M01_student25_r050_fixedT']]
++
++EXPERIMENTS.update({'J01_student_r100_soft_centers': {'epochs': 100,
++                                   'seed': 11,
++                                   'batch_size': 12,
++                                   'num_workers': 8,
++                                   'nominal_lr': 0.01,
++                                   'min_lr_ratio': 0.01,
++                                   'momentum': 0.937,
++                                   'weight_decay': 0.0005,
++                                   'critic_lr': 1e-05,
++                                   'critic_betas': [0.9, 0.999],
++                                   'gradient_clip': 2.0,
++                                   'detection_weight': 1.0,
++                                   'fab_weight': 0.3,
++                                   'soft_assignment': True,
++                                   'online_clustering': True,
++                                   'temperature_multiplier': 0.5,
++                                   'temperature_mode': 'fixed',
++                                   'gradient_probe_steps': [0, 265, 531, 796],
++                                   'online_warmup_epochs': 25,
++                                   'online_refresh_interval': 10,
++                                   'online_target_update_rate': 1.0,
++                                   'online_feature_model': 'student',
++                                   'title': 'Soft中心 student r=1.0',
++                                   'gpu': 4,
++                                   'domain_partition': 'latent',
++                                   'adversary': 'kway',
++                                   'fab': True,
++                                   'adversarial_weight': 0.029158658325890714,
++                                   'reference_experiment': 'M04_student25_r100_fixedT',
++                                   'change_summary': '仅在线中心拟合由硬K-means改为固定T0的软归属加权中心优化',
++                                   'hypothesis': '让在线中心与软监督共享距离softmax目标，检验中心估计与软归属的一致性是否改善联合检测表现',
++                                   'primary_metric': 'all7_voc_map50',
++                                   'experiment': 'J01_student_r100_soft_centers',
++                                   'online_center_fit': 'soft'},
++ 'J02_student_r050_soft_centers': {'epochs': 100,
++                                   'seed': 11,
++                                   'batch_size': 12,
++                                   'num_workers': 8,
++                                   'nominal_lr': 0.01,
++                                   'min_lr_ratio': 0.01,
++                                   'momentum': 0.937,
++                                   'weight_decay': 0.0005,
++                                   'critic_lr': 1e-05,
++                                   'critic_betas': [0.9, 0.999],
++                                   'gradient_clip': 2.0,
++                                   'detection_weight': 1.0,
++                                   'fab_weight': 0.3,
++                                   'soft_assignment': True,
++                                   'online_clustering': True,
++                                   'temperature_multiplier': 0.5,
++                                   'temperature_mode': 'fixed',
++                                   'gradient_probe_steps': [0, 265, 531, 796],
++                                   'online_warmup_epochs': 25,
++                                   'online_refresh_interval': 10,
++                                   'online_target_update_rate': 0.5,
++                                   'online_feature_model': 'student',
++                                   'title': 'Soft中心 student r=0.5',
++                                   'gpu': 5,
++                                   'domain_partition': 'latent',
++                                   'adversary': 'kway',
++                                   'fab': True,
++                                   'adversarial_weight': 0.029158658325890714,
++                                   'reference_experiment': 'M01_student25_r050_fixedT',
++                                   'change_summary': '仅在线中心拟合由硬K-means改为固定T0的软归属加权中心优化',
++                                   'hypothesis': '让在线中心与软监督共享距离softmax目标，检验中心估计与软归属的一致性是否改善联合检测表现',
++                                   'primary_metric': 'all7_voc_map50',
++                                   'experiment': 'J02_student_r050_soft_centers',
++                                   'online_center_fit': 'soft'},
++ 'J03_ema_r100_soft_centers': {'epochs': 100,
++                               'seed': 11,
++                               'batch_size': 12,
++                               'num_workers': 8,
++                               'nominal_lr': 0.01,
++                               'min_lr_ratio': 0.01,
++                               'momentum': 0.937,
++                               'weight_decay': 0.0005,
++                               'critic_lr': 1e-05,
++                               'critic_betas': [0.9, 0.999],
++                               'gradient_clip': 2.0,
++                               'detection_weight': 1.0,
++                               'fab_weight': 0.3,
++                               'soft_assignment': True,
++                               'online_clustering': True,
++                               'temperature_multiplier': 0.5,
++                               'temperature_mode': 'fixed',
++                               'gradient_probe_steps': [0, 265, 531, 796],
++                               'online_warmup_epochs': 25,
++                               'online_refresh_interval': 10,
++                               'online_target_update_rate': 1.0,
++                               'online_feature_model': 'ema',
++                               'title': 'Soft中心 ema r=1.0',
++                               'gpu': 6,
++                               'domain_partition': 'latent',
++                               'adversary': 'kway',
++                               'fab': True,
++                               'adversarial_weight': 0.029158658325890714,
++                               'reference_experiment': 'M06_ema25_r100_fixedT',
++                               'change_summary': '仅在线中心拟合由硬K-means改为固定T0的软归属加权中心优化',
++                               'hypothesis': '让在线中心与软监督共享距离softmax目标，检验中心估计与软归属的一致性是否改善联合检测表现',
++                               'primary_metric': 'all7_voc_map50',
++                               'experiment': 'J03_ema_r100_soft_centers',
++                               'online_center_fit': 'soft'},
++ 'J04_ema_r050_soft_centers': {'epochs': 100,
++                               'seed': 11,
++                               'batch_size': 12,
++                               'num_workers': 8,
++                               'nominal_lr': 0.01,
++                               'min_lr_ratio': 0.01,
++                               'momentum': 0.937,
++                               'weight_decay': 0.0005,
++                               'critic_lr': 1e-05,
++                               'critic_betas': [0.9, 0.999],
++                               'gradient_clip': 2.0,
++                               'detection_weight': 1.0,
++                               'fab_weight': 0.3,
++                               'soft_assignment': True,
++                               'online_clustering': True,
++                               'temperature_multiplier': 0.5,
++                               'temperature_mode': 'fixed',
++                               'gradient_probe_steps': [0, 265, 531, 796],
++                               'online_warmup_epochs': 25,
++                               'online_refresh_interval': 10,
++                               'online_target_update_rate': 0.5,
++                               'online_feature_model': 'ema',
++                               'title': 'Soft中心 ema r=0.5',
++                               'gpu': 7,
++                               'domain_partition': 'latent',
++                               'adversary': 'kway',
++                               'fab': True,
++                               'adversarial_weight': 0.029158658325890714,
++                               'reference_experiment': 'M02_ema25_r050_fixedT',
++                               'change_summary': '仅在线中心拟合由硬K-means改为固定T0的软归属加权中心优化',
++                               'hypothesis': '让在线中心与软监督共享距离softmax目标，检验中心估计与软归属的一致性是否改善联合检测表现',
++                               'primary_metric': 'all7_voc_map50',
++                               'experiment': 'J04_ema_r050_soft_centers',
++                               'online_center_fit': 'soft'}})
+--- reference/new_experiments/component_ablation/kmeans_fit.py
++++ source_snapshot/new_experiments/component_ablation/kmeans_fit.py
+@@ -1,5 +1,6 @@
+ """Fit source-training K-means in the stage-zero statistics environment."""
+ import argparse
++import json
+ import os
+ 
+ for name in ('OMP_NUM_THREADS', 'MKL_NUM_THREADS', 'OPENBLAS_NUM_THREADS'):
+@@ -10,18 +11,66 @@
+ from threadpoolctl import threadpool_limits
+ 
+ 
++def soft_center_fit(features, centers, temperature, max_iter=300, tol=1e-4):
++    """Minimize fixed-temperature entropy-regularized squared distortion."""
++    if not np.isfinite(temperature) or temperature <= 0:
++        raise ValueError('Soft center fitting requires positive finite temperature')
++    centers = centers.astype(np.float64, copy=True)
++    def expectation(current):
++        distance = np.stack([np.square(features - c).sum(1) for c in current], axis=1)
++        logits = -distance / temperature
++        peak = logits.max(1, keepdims=True)
++        weights = np.exp(logits - peak)
++        total = weights.sum(1, keepdims=True)
++        q = weights / total
++        objective = float((-temperature * (peak[:, 0] + np.log(total[:, 0]))).mean())
++        return q, objective
++    q, objective = expectation(centers)
++    trajectory = [objective]
++    for iteration in range(1, max_iter + 1):
++        mass = q.sum(0)
++        if not np.isfinite(mass).all() or np.any(mass <= 0):
++            raise ValueError('Soft center fit has invalid cluster mass')
++        updated = q.T @ features / mass[:, None]
++        movement = float(np.linalg.norm(updated - centers) / max(np.linalg.norm(centers), 1e-12))
++        centers = updated
++        q, objective = expectation(centers)
++        if not np.isfinite(objective) or objective > trajectory[-1] + 1e-8 * max(abs(trajectory[-1]), 1.):
++            raise ValueError('Soft center objective must be finite and nonincreasing')
++        trajectory.append(objective)
++        if movement <= tol:
++            break
++    report = dict(temperature=float(temperature), iterations=iteration, converged=movement <= tol,
++                  relative_movement=movement, objective=trajectory, soft_mass=q.sum(0).tolist(),
++                  mean_max_probability=float(q.max(1).mean()),
++                  center_distance=float(np.linalg.norm(centers[0] - centers[1])))
++    return centers, q.argmax(1), report
++
++
+ def main():
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument('--features', required=True)
+     parser.add_argument('--output', required=True)
++    parser.add_argument('--soft-temperature', type=float)
++    parser.add_argument('--fit-report')
+     args = parser.parse_args()
+     features = np.load(args.features, allow_pickle=False)
+     with threadpool_limits(limits=2):
+         model = KMeans(n_clusters=2, init='k-means++', n_init=10,
+                        random_state=2, max_iter=300, tol=1e-4,
+                        algorithm='lloyd').fit(features)
+-    np.savez(args.output, centers=model.cluster_centers_, labels=model.labels_,
+-             inertia=model.inertia_, iterations=model.n_iter_)
++        centers, labels = model.cluster_centers_, model.labels_
++        extra = {}
++        if args.soft_temperature is not None:
++            centers, labels, report = soft_center_fit(features, centers, args.soft_temperature)
++            extra = dict(hard_initial_centers=model.cluster_centers_,
++                         soft_objective=np.array(report['objective']), soft_iterations=report['iterations'],
++                         soft_converged=report['converged'], soft_mass=np.array(report['soft_mass']))
++            if args.fit_report:
++                with open(args.fit_report, 'w') as stream:
++                    json.dump(report, stream, indent=2)
++    np.savez(args.output, centers=centers, labels=labels,
++             inertia=model.inertia_, iterations=model.n_iter_, **extra)
+ 
+ 
+ if __name__ == '__main__':
+--- reference/new_experiments/component_ablation/latent_domain.py
++++ source_snapshot/new_experiments/component_ablation/latent_domain.py
+@@ -127,13 +127,16 @@
+ 
+ class DomainTargetCache:
+     def __init__(self, project, paths, owners, folder, mode, update, temperature_multiplier=0.5, initialize=True,
+-                 temperature_mode='fixed', target_update_rate=1.0):
++                 temperature_mode='fixed', target_update_rate=1.0, center_fit='hard'):
+         self.project, self.paths = Path(project), list(paths)
+         self.folder = Path(folder)
+         self.folder.mkdir(parents=True, exist_ok=True)
+         self.mode, self.update = mode, update
+         self.temperature_multiplier, self.temperature_mode = temperature_multiplier, temperature_mode
+         self.target_update_rate = target_update_rate
++        self.center_fit = center_fit
++        if center_fit not in ('hard', 'soft') or (center_fit == 'soft' and temperature_mode != 'fixed'):
++            raise ValueError('Soft center fitting uses fixed temperature')
+         features, self.mean, self.scale, self.centers, self.temperature = load_initial(project, paths, owners, temperature_multiplier)
+         self.hard = np.array([owners[path] for path in paths], dtype=np.int64)
+         self.soft = membership(distances(features, self.centers), self.temperature).astype(np.float32)
+@@ -172,8 +175,12 @@
+         np.save(feature_path, features)
+         result_path = self.folder / 'current_kmeans.npz'
+         python = self.project / 'stage0-latent_domain_analysis/.venv/bin/python'
+-        subprocess.run([str(python), str(Path(__file__).with_name('kmeans_fit.py')),
+-                        '--features', str(feature_path), '--output', str(result_path)], check=True)
++        command = [str(python), str(Path(__file__).with_name('kmeans_fit.py')),
++                   '--features', str(feature_path), '--output', str(result_path)]
++        if self.center_fit == 'soft':
++            command += ['--soft-temperature', str(self.temperature), '--fit-report',
++                        str(self.folder / f'soft_fit_{completed_epochs:03d}.json')]
++        subprocess.run(command, check=True)
+         with np.load(result_path, allow_pickle=False) as fit:
+             centers = fit['centers'].copy()
+             labels = fit['labels']
+@@ -210,6 +217,13 @@
+                            swapped=bool(swap),
+                            kmeans_inertia=float(fit['inertia']), kmeans_iterations=int(fit['iterations']),
+                            source_images=len(self.paths))
++            metrics['online_center_fit'] = self.center_fit
++            if self.center_fit == 'soft':
++                metrics.update(soft_fit_iterations=int(fit['soft_iterations']),
++                               soft_fit_converged=bool(fit['soft_converged']),
++                               soft_fit_objective_start=float(fit['soft_objective'][0]),
++                               soft_fit_objective_end=float(fit['soft_objective'][-1]),
++                               soft_fit_mass=fit['soft_mass'][::-1].tolist() if swap else fit['soft_mass'].tolist())
+         self.centers, self.hard, self.soft = centers, hard, soft
+         self.last_refresh_epoch = completed_epochs
+         self.save_cache(completed_epochs, distance)
+--- reference/new_experiments/component_ablation/training.py
++++ source_snapshot/new_experiments/component_ablation/training.py
+@@ -181,7 +181,8 @@
+     cache = DomainTargetCache(ROOT, sorted(records), owners, save / 'domain_cache',
+         mode, 'online' if online else 'fixed', components['temperature_multiplier'],
+         initialize=not args.resume, temperature_mode=components['temperature_mode'],
+-        target_update_rate=components['online_target_update_rate']) if indexed else None
++        target_update_rate=components['online_target_update_rate'],
++        center_fit=components.get('online_center_fit', 'hard')) if indexed else None
+     config.update(mode=mode, assignment_mode=mode if kway else ('hard' if adv else None),
+                   center_update=('online' if online else 'fixed') if adv else None, triplet_enabled=use_fab,
+                   triplet_grouping=components['domain_partition'] if use_fab else None,
+@@ -196,6 +197,7 @@
+                   temperature_mode=components['temperature_mode'],
+                   online_target_update_rate=components['online_target_update_rate'],
+                   online_feature_model=components['online_feature_model'],
++                  online_center_fit=components.get('online_center_fit', 'hard'),
+                   warmup_epochs=components['online_warmup_epochs'],
+                   refresh_interval=components['online_refresh_interval'],
+                   online_student=('detection_ema_student' if components['online_feature_model'] == 'ema'
+@@ -224,7 +226,7 @@
+                     'domain_partition', 'adversary', 'triplet_enabled', 'triplet_weight',
+                     'detection_weight', 'total_batch_size', 'num_workers', 'soft_assignment',
+                     'online_clustering', 'temperature', 'temperature_mode', 'temperature_multiplier',
+-                    'warmup_epochs', 'refresh_interval', 'online_target_update_rate', 'online_feature_model', 'smoke_steps'):
++                    'warmup_epochs', 'refresh_interval', 'online_target_update_rate', 'online_feature_model', 'online_center_fit', 'smoke_steps'):
+             if previous[key] != config[key]:
+                 raise ValueError(f'Resume config mismatch: {key}')
+         model.load_state_dict(state['model'])
+@@ -445,6 +447,9 @@
+                          numpy_rng=np.random.get_state(), python_rng=random.getstate(), global_step=global_step,
+                          latent_domain=cache.state_dict() if cache else None,
+                          scheduler=dict(kind='cos', epochs=args.epochs, lr=lr, min_lr=min_lr)), save / 'training_state.pt')
++        if not args.smoke_steps and epoch + 1 in (25, 50, 100):
++            import shutil
++            shutil.copy2(save / 'training_state.pt', save / f'epoch_{epoch + 1:03d}_state.pt')
+     history.writer.close()
+     atomic_json(save / 'completion.json', dict(epochs_completed=epochs, smoke_test=bool(args.smoke_steps), best_val_loss=best))
+ 
+--- reference/new_experiments/component_ablation/workflow.py
++++ source_snapshot/new_experiments/component_ablation/workflow.py
+@@ -54,6 +54,9 @@
+ 
+ 
+ def summarize(suite):
++    if read_json(suite / 'run_manifest.json').get('experiment_group') == 'soft_online_joint':
++        from joint_report import report
++        return report(suite)
+     if read_json(suite / 'run_manifest.json').get('experiment_group') == 'soft_online_mechanism_fixed_temperature':
+         from mechanism_report import report
+         return report(suite)

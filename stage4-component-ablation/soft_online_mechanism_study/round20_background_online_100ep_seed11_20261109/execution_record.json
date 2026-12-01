@@ -1,0 +1,41 @@
+{
+  "controller": {
+    "pid": 2770604,
+    "started": "2026-11-09T06:45:55.842905",
+    "idle": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "command": [
+      "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+      "-u",
+      "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/worker.py"
+    ]
+  },
+  "training": {
+    "pid": 2771191,
+    "gpu": 0,
+    "command": [
+      "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+      "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/source_snapshot/train_components.py",
+      "--experiment",
+      "C08_online_background_style",
+      "--results_path",
+      "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109"
+    ]
+  },
+  "started": "2026-11-09T06:51:01.530676",
+  "implementation_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/implementation_verification.json",
+  "source_decision": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/source_decision.json",
+  "configuration": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/configs/C08_online_background_style.json",
+  "source_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/source_snapshot",
+  "source_diff": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/source_changes.patch",
+  "gpu_checks": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/launch_checks.jsonl",
+  "post_training": "automatic standard7 -> source EMA probes -> full protocol verification -> completion event",
+  "notification_epochs": [
+    50,
+    100
+  ]
+}

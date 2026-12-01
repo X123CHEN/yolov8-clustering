@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "prefix_epochs": 50,
+  "first25_full_state_equal_C08": true,
+  "first26_source_validation_equal_C08": true,
+  "center_epochs": [
+    25,
+    35,
+    45
+  ],
+  "assignment_only_epochs": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    46,
+    47,
+    48,
+    49
+  ],
+  "center_refits": 3,
+  "assignment_only_updates": 22,
+  "S0_T0_weights_and_FAB_preserved": true,
+  "first_assignment_transition_models_optimizers_RNG_preserved": true,
+  "all_target_formulas_and_routing_verified": true,
+  "source_only": true,
+  "first26_existing_gradient_checks_equal_C08": true,
+  "original_global_DANN_and_finite_gradients_verified": true
+}

@@ -1,0 +1,33 @@
+{
+  "NMI_country_cluster": 0.35214267559813545,
+  "counts": [
+    {
+      "country": "Japan",
+      "cluster": 0,
+      "images": 1380,
+      "fraction_within_country": 0.21835443037974683,
+      "fraction_within_cluster": 0.2862476664592408
+    },
+    {
+      "country": "Japan",
+      "cluster": 1,
+      "images": 4940,
+      "fraction_within_country": 0.7816455696202531,
+      "fraction_within_cluster": 0.9245742092457421
+    },
+    {
+      "country": "United_States",
+      "cluster": 0,
+      "images": 3441,
+      "fraction_within_country": 0.8951612903225806,
+      "fraction_within_cluster": 0.7137523335407592
+    },
+    {
+      "country": "United_States",
+      "cluster": 1,
+      "images": 403,
+      "fraction_within_country": 0.10483870967741936,
+      "fraction_within_cluster": 0.07542579075425791
+    }
+  ]
+}

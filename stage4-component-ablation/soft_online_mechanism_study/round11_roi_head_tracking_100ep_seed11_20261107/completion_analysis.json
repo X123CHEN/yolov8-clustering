@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "epochs": 100,
+  "selected_epoch": 26,
+  "selected_refreshes": [
+    25
+  ],
+  "images": 9433,
+  "ap_delta_percentage_points": {
+    "all7": 0.034232255330562955,
+    "source3": 0.23127062197384474,
+    "target4": -0.11354651965189144
+  },
+  "source_paired_probe_bootstrap": 200,
+  "source_head_audit_complete": true,
+  "head_update_counts": {
+    "extra_head_updates": 106200,
+    "selected_extra_head_updates": 27612,
+    "epochs_with_extra_updates": 100
+  },
+  "unseen_ap_used_for_training_decision": false,
+  "clear_detection_gain_supported": false,
+  "next_mechanism": "Continue existing C05/GPU4 and verified C06/GPU5; no duplicate or critic-step/lr grid"
+}

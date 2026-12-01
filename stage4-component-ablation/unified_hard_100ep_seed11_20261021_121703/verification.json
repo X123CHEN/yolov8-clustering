@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "steps_per_run": 20,
+  "learning_rate_horizon": 100,
+  "modes": {
+    "00_detector_only": {
+      "passed": true,
+      "domains": [
+        "Cluster_0",
+        "Cluster_1"
+      ],
+      "experts": 0,
+      "discriminators": 0,
+      "steps": 20,
+      "identical_initial_student": true,
+      "peak_memory_gib": 5.7656073570251465,
+      "reference_20_step_state_exact": true
+    },
+    "01_country_multi_unique": {
+      "passed": true,
+      "domains": [
+        "Japan",
+        "India",
+        "United_States"
+      ],
+      "experts": 3,
+      "discriminators": 3,
+      "steps": 20,
+      "identical_initial_student": true,
+      "peak_memory_gib": 6.0294671058654785,
+      "reference_20_step_state_exact": true
+    },
+    "02_latent_multi_unique": {
+      "passed": true,
+      "domains": [
+        "Cluster_0",
+        "Cluster_1"
+      ],
+      "experts": 2,
+      "discriminators": 2,
+      "steps": 20,
+      "identical_initial_student": true,
+      "peak_memory_gib": 5.957973957061768,
+      "reference_20_step_state_exact": true
+    },
+    "03_latent_kway_hard": {
+      "passed": true,
+      "domains": [
+        "Cluster_0",
+        "Cluster_1"
+      ],
+      "experts": 0,
+      "discriminators": 1,
+      "steps": 20,
+      "identical_initial_student": true,
+      "peak_memory_gib": 5.8460187911987305,
+      "reference_20_step_state_exact": true
+    }
+  },
+  "shared_first_detection_loss": 1880.397705078125,
+  "all_four_initial_students_exact": true,
+  "s4_and_country_reference_state_exact": true,
+  "independent_fab_and_adversary_switches": true,
+  "standard_decoder_and_protocol_verified": true
+}

@@ -1,0 +1,23 @@
+{
+  "experiment_name": "exp4_soft_top2",
+  "mode": "soft_top2",
+  "topk": 2,
+  "use_confidence": false,
+  "temperature": 1.0,
+  "confidence_type": "entropy",
+  "confidence_floor": 0.2,
+  "confidence_power": 1.0,
+  "adv_weight": 0.7,
+  "sparse_expert_forward": false,
+  "eps": 1e-08,
+  "distance_scale": 145.11234085098687,
+  "train_cache": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/style_cache/train_style_distances.npz",
+  "val_cache": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/style_cache/val_style_distances.npz",
+  "style_expert_paths": [
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/results/Pre_train/Style_0/best_epoch_weights.pth",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/results/Pre_train/Style_1/best_epoch_weights.pth",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/results/Pre_train/Style_2/best_epoch_weights.pth"
+  ],
+  "hard_label_match_rate": 1.0,
+  "val_hard_label_match_rate": 1.0
+}

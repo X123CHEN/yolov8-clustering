@@ -1,0 +1,342 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-03T02:28:04.429936+08:00",
+  "standard_protocol_matches": true,
+  "common_training_keys": [
+    "epochs",
+    "seed",
+    "num_workers",
+    "total_batch_size",
+    "train_rows",
+    "train_appearances",
+    "unique_train_images",
+    "validation_images",
+    "steps_per_epoch",
+    "train_txt",
+    "val_txt",
+    "initial_weights",
+    "optimizer",
+    "momentum",
+    "weight_decay",
+    "nominal_lr",
+    "fitted_lr",
+    "min_lr",
+    "scheduler",
+    "critic_optimizer",
+    "critic_lr",
+    "critic_betas",
+    "input_shape",
+    "phi",
+    "fp16",
+    "mosaic",
+    "mixup",
+    "fft",
+    "mixstyle",
+    "detection_weight",
+    "adversarial_weight",
+    "triplet_weight",
+    "triplet_features",
+    "best_criterion",
+    "smoke_steps",
+    "grl_schedule",
+    "scheduler_epochs",
+    "data_protocol",
+    "deterministic_algorithms",
+    "cudnn_benchmark",
+    "cudnn_deterministic",
+    "train_order"
+  ],
+  "matched_baselines": [
+    "T02",
+    "T13",
+    "T15",
+    "T19"
+  ],
+  "runs": {
+    "T27_soft_online_dynamic_target025_warm25": {
+      "checked_epochs": 100,
+      "actual_config_matches_plan": true,
+      "source_images_per_epoch": 12742,
+      "steps_per_epoch": 1062,
+      "alpha_domain": 0.029158658325890714,
+      "feature_model": "student",
+      "feature_evidence": "actual run_config and frozen training call path; no per-refresh model identity field",
+      "refreshes": [
+        {
+          "epoch": 25,
+          "temperature": 197.865163510523,
+          "raw_l1": 0.12015321105718613,
+          "actual_l1": 0.03003830276429653,
+          "ratio": 0.25,
+          "cluster_sizes": [
+            6073,
+            6669
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 35,
+          "temperature": 180.8102513941898,
+          "raw_l1": 0.08767392486333847,
+          "actual_l1": 0.02191847749054432,
+          "ratio": 0.2499999575097122,
+          "cluster_sizes": [
+            6024,
+            6718
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 45,
+          "temperature": 166.54482839484393,
+          "raw_l1": 0.08726592361927032,
+          "actual_l1": 0.02181648090481758,
+          "ratio": 0.25,
+          "cluster_sizes": [
+            5731,
+            7011
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 55,
+          "temperature": 146.63768070074096,
+          "raw_l1": 0.07022449374198914,
+          "actual_l1": 0.017556123435497284,
+          "ratio": 0.25,
+          "cluster_sizes": [
+            6031,
+            6711
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 65,
+          "temperature": 155.9337861019184,
+          "raw_l1": 0.12057695537805557,
+          "actual_l1": 0.030144238844513893,
+          "ratio": 0.25,
+          "cluster_sizes": [
+            5137,
+            7605
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 75,
+          "temperature": 355.8866781738848,
+          "raw_l1": 0.6773226857185364,
+          "actual_l1": 0.1693306714296341,
+          "ratio": 0.25,
+          "cluster_sizes": [
+            2665,
+            10077
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 85,
+          "temperature": 154.8416527046764,
+          "raw_l1": 0.15070511400699615,
+          "actual_l1": 0.03767627850174904,
+          "ratio": 0.25,
+          "cluster_sizes": [
+            4981,
+            7761
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 95,
+          "temperature": 152.81515797834697,
+          "raw_l1": 0.11714612692594528,
+          "actual_l1": 0.02928653173148632,
+          "ratio": 0.25,
+          "cluster_sizes": [
+            5078,
+            7664
+          ],
+          "cache_formula_exact": true
+        }
+      ],
+      "all_losses_finite": true,
+      "schedule_and_target_caches_verified": true,
+      "selected_epoch": 28,
+      "updates_before_selected": [
+        25
+      ],
+      "all7_voc_map50": 0.4066791384621952,
+      "images_tested": 9433,
+      "source_loss_selection_verified": true,
+      "goal_reached": false
+    },
+    "T28_soft_online_dynamic_target050_warm20": {
+      "checked_epochs": 100,
+      "actual_config_matches_plan": true,
+      "source_images_per_epoch": 12742,
+      "steps_per_epoch": 1062,
+      "alpha_domain": 0.029158658325890714,
+      "feature_model": "student",
+      "feature_evidence": "actual run_config and frozen training call path; no per-refresh model identity field",
+      "refreshes": [
+        {
+          "epoch": 20,
+          "temperature": 203.82167861514068,
+          "raw_l1": 0.13157495856285095,
+          "actual_l1": 0.06578747928142548,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5853,
+            6889
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 30,
+          "temperature": 195.2430407022408,
+          "raw_l1": 0.06760413944721222,
+          "actual_l1": 0.03380206972360611,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5896,
+            6846
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 40,
+          "temperature": 191.2595053891303,
+          "raw_l1": 0.05331062152981758,
+          "actual_l1": 0.02665531076490879,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5852,
+            6890
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 50,
+          "temperature": 173.8680169079716,
+          "raw_l1": 0.0365525484085083,
+          "actual_l1": 0.01827627420425415,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5939,
+            6803
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 60,
+          "temperature": 157.82243703122353,
+          "raw_l1": 0.03848414123058319,
+          "actual_l1": 0.019242072477936745,
+          "ratio": 0.5000000484003304,
+          "cluster_sizes": [
+            5694,
+            7048
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 70,
+          "temperature": 151.54630649659552,
+          "raw_l1": 0.03135582059621811,
+          "actual_l1": 0.015677910298109055,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5596,
+            7146
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 80,
+          "temperature": 159.55537088795603,
+          "raw_l1": 0.056938521564006805,
+          "actual_l1": 0.028469260782003403,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5361,
+            7381
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 90,
+          "temperature": 154.55911647643364,
+          "raw_l1": 0.020731627941131592,
+          "actual_l1": 0.010365813970565796,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5608,
+            7134
+          ],
+          "cache_formula_exact": true
+        }
+      ],
+      "all_losses_finite": true,
+      "schedule_and_target_caches_verified": true,
+      "selected_epoch": 27,
+      "updates_before_selected": [
+        20
+      ],
+      "all7_voc_map50": 0.40597237366293637,
+      "images_tested": 9433,
+      "source_loss_selection_verified": true,
+      "goal_reached": false
+    }
+  },
+  "goal_reached": false,
+  "comparisons": [
+    {
+      "split": "all7",
+      "T02": 40.958326415993184,
+      "T13": 40.56302318279947,
+      "T15": 40.7186327383888,
+      "T19": 40.85674397192091,
+      "T27": 40.66791384621952,
+      "T28": 40.59723736629364,
+      "T27_minus_T19_pp": -0.18883012570139357,
+      "T28_minus_T19_pp": -0.2595066056272728,
+      "smoothing_gain_at20_pp": 0.03421418349417138,
+      "smoothing_gain_at25_pp": 0.13811123353211485,
+      "delay_gain_rate1_pp": 0.15560955558932932,
+      "delay_gain_rate05_pp": 0.2595066056272728,
+      "interaction_pp": 0.10389705003794347
+    },
+    {
+      "split": "target4",
+      "T02": 27.55865098248711,
+      "T13": 27.59174545368639,
+      "T15": 27.732982560574936,
+      "T19": 27.611096218696247,
+      "T27": 27.74415334303641,
+      "T28": 27.412027351707607,
+      "T27_minus_T19_pp": 0.13305712434016215,
+      "T28_minus_T19_pp": -0.19906886698863957,
+      "smoothing_gain_at20_pp": -0.17971810197878213,
+      "smoothing_gain_at25_pp": -0.12188634187868885,
+      "delay_gain_rate1_pp": 0.1412371068885463,
+      "delay_gain_rate05_pp": 0.19906886698863957,
+      "interaction_pp": 0.05783176010009328
+    },
+    {
+      "split": "source3",
+      "T02": 58.82456032733464,
+      "T13": 57.858060154950245,
+      "T15": 58.03283297547394,
+      "T19": 58.517607642887135,
+      "T27": 57.899594517130346,
+      "T28": 58.17751738574167,
+      "T27_minus_T19_pp": -0.6180131257567893,
+      "T28_minus_T19_pp": -0.34009025714546226,
+      "smoothing_gain_at20_pp": 0.3194572307914285,
+      "smoothing_gain_at25_pp": 0.4847746674131983,
+      "delay_gain_rate1_pp": 0.17477282052369247,
+      "delay_gain_rate05_pp": 0.34009025714546226,
+      "interaction_pp": 0.1653174366217698
+    }
+  ]
+}

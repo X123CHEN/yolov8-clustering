@@ -1,0 +1,1 @@
+{"completed_epochs": 1, "supplied_model_matches_saved_ema": true, "matched_tensors": 355, "floating_tensors_different_from_student": 297, "global_step": 2, "ema_updates": 2}

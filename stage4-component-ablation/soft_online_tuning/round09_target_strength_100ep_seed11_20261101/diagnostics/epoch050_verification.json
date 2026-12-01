@@ -1,0 +1,206 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-01T16:08:49.492051+08:00",
+  "scope": "first_50_completed_epochs_and_refreshes_25_35_45",
+  "full_100_epoch_training_preserved": true,
+  "completion_notification_screen_alive": true,
+  "model_polling": false,
+  "experiments": {
+    "T19_soft_online_dynamic_target050": {
+      "epochs_completed_at_check": 51,
+      "verified_epochs": 50,
+      "gpu": 0,
+      "gpu_uuid": "GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6",
+      "worker_pid": 227513,
+      "training_pid": 227518,
+      "feature_model": "student",
+      "adversarial_weight": 0.029158658325890714,
+      "target_update_rate": 0.5,
+      "refreshes": [
+        {
+          "epoch": 25,
+          "temperature": 197.865163510523,
+          "raw_mean_l1": 0.12015321105718613,
+          "applied_mean_l1": 0.06007661297917366,
+          "applied_raw_ratio": 0.5000000620090012,
+          "mean_max_probability": 0.8316088318824768,
+          "hard_change_rate": 0.06717940668654843
+        },
+        {
+          "epoch": 35,
+          "temperature": 193.3559821965759,
+          "raw_mean_l1": 0.058764319866895676,
+          "applied_mean_l1": 0.029382161796092987,
+          "applied_raw_ratio": 0.5000000316968725,
+          "mean_max_probability": 0.8327088952064514,
+          "hard_change_rate": 0.01726573536336525
+        },
+        {
+          "epoch": 45,
+          "temperature": 174.06468285076738,
+          "raw_mean_l1": 0.05632847175002098,
+          "applied_mean_l1": 0.02816423587501049,
+          "applied_raw_ratio": 0.5,
+          "mean_max_probability": 0.8337746858596802,
+          "hard_change_rate": 0.019463192591429916
+        }
+      ],
+      "first25_reference": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round07_feature_stability_100ep_seed11_20261030/T15_soft_online_dynamic_warm25",
+      "first25_max_absolute_loss_differences": {
+        "train_loss": 0.0,
+        "val_loss": 0.0,
+        "loss_yolo": 0.0,
+        "loss_triplet": 0.0,
+        "loss_critic": 0.0
+      },
+      "gradient_ratio_median_26_30": 0.0015475873066503206
+    },
+    "T20_soft_online_dynamic_target075": {
+      "epochs_completed_at_check": 52,
+      "verified_epochs": 50,
+      "gpu": 1,
+      "gpu_uuid": "GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c",
+      "worker_pid": 227517,
+      "training_pid": 227523,
+      "feature_model": "student",
+      "adversarial_weight": 0.029158658325890714,
+      "target_update_rate": 0.75,
+      "refreshes": [
+        {
+          "epoch": 25,
+          "temperature": 197.865163510523,
+          "raw_mean_l1": 0.12015321105718613,
+          "applied_mean_l1": 0.09011490643024445,
+          "applied_raw_ratio": 0.7499999844977497,
+          "mean_max_probability": 0.8325395584106445,
+          "hard_change_rate": 0.06717940668654843
+        },
+        {
+          "epoch": 35,
+          "temperature": 177.91998368353245,
+          "raw_mean_l1": 0.04838201403617859,
+          "applied_mean_l1": 0.03628651052713394,
+          "applied_raw_ratio": 0.75,
+          "mean_max_probability": 0.8346177339553833,
+          "hard_change_rate": 0.027782137811960445
+        },
+        {
+          "epoch": 45,
+          "temperature": 161.8246094516325,
+          "raw_mean_l1": 0.036692943423986435,
+          "applied_mean_l1": 0.02751970663666725,
+          "applied_raw_ratio": 0.7499999746184828,
+          "mean_max_probability": 0.8351850509643555,
+          "hard_change_rate": 0.020247998744310155
+        }
+      ],
+      "first25_reference": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round07_feature_stability_100ep_seed11_20261030/T15_soft_online_dynamic_warm25",
+      "first25_max_absolute_loss_differences": {
+        "train_loss": 0.0,
+        "val_loss": 0.0,
+        "loss_yolo": 0.0,
+        "loss_triplet": 0.0,
+        "loss_critic": 0.0
+      },
+      "gradient_ratio_median_26_30": 0.0014200768773899603
+    },
+    "T21_soft_online_dynamic_adv15": {
+      "epochs_completed_at_check": 54,
+      "verified_epochs": 50,
+      "gpu": 2,
+      "gpu_uuid": "GPU-10b5553d-40da-8475-6c6d-a89c1119cd0c",
+      "worker_pid": 227519,
+      "training_pid": 227526,
+      "feature_model": "student",
+      "adversarial_weight": 0.021868993744418037,
+      "target_update_rate": 1.0,
+      "refreshes": [
+        {
+          "epoch": 25,
+          "temperature": 215.2455899352016,
+          "raw_mean_l1": 0.14338915050029755,
+          "applied_mean_l1": 0.14338915050029755,
+          "applied_raw_ratio": 1.0,
+          "mean_max_probability": 0.8352679014205933,
+          "hard_change_rate": 0.078951498979752
+        },
+        {
+          "epoch": 35,
+          "temperature": 189.98732883510874,
+          "raw_mean_l1": 0.07018838077783585,
+          "applied_mean_l1": 0.07018838077783585,
+          "applied_raw_ratio": 1.0,
+          "mean_max_probability": 0.8349601030349731,
+          "hard_change_rate": 0.03500235441845864
+        },
+        {
+          "epoch": 45,
+          "temperature": 171.16445986688166,
+          "raw_mean_l1": 0.030582956969738007,
+          "applied_mean_l1": 0.030582956969738007,
+          "applied_raw_ratio": 1.0,
+          "mean_max_probability": 0.8356103897094727,
+          "hard_change_rate": 0.014989797520012556
+        }
+      ],
+      "first25_reference": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round03_local_strength_100ep_seed11_20261027/T07_soft_fixed_adv15",
+      "first25_max_absolute_loss_differences": {
+        "train_loss": 0.0,
+        "val_loss": 0.0,
+        "loss_yolo": 0.0,
+        "loss_triplet": 0.0,
+        "loss_critic": 0.0
+      },
+      "gradient_ratio_median_26_30": 0.00099772660964905
+    },
+    "T22_soft_online_dynamic_adv25": {
+      "epochs_completed_at_check": 53,
+      "verified_epochs": 50,
+      "gpu": 3,
+      "gpu_uuid": "GPU-a287e17e-812e-3ea5-f2f8-d659a042f5f6",
+      "worker_pid": 227524,
+      "training_pid": 227527,
+      "feature_model": "student",
+      "adversarial_weight": 0.03644832290736339,
+      "target_update_rate": 1.0,
+      "refreshes": [
+        {
+          "epoch": 25,
+          "temperature": 204.57815574341424,
+          "raw_mean_l1": 0.13775020837783813,
+          "applied_mean_l1": 0.13775020837783813,
+          "applied_raw_ratio": 1.0,
+          "mean_max_probability": 0.8356525301933289,
+          "hard_change_rate": 0.07659708052111129
+        },
+        {
+          "epoch": 35,
+          "temperature": 214.19078197989987,
+          "raw_mean_l1": 0.048556920140981674,
+          "applied_mean_l1": 0.048556920140981674,
+          "applied_raw_ratio": 1.0,
+          "mean_max_probability": 0.8349336385726929,
+          "hard_change_rate": 0.025898603045047874
+        },
+        {
+          "epoch": 45,
+          "temperature": 180.7191013335943,
+          "raw_mean_l1": 0.05633091926574707,
+          "applied_mean_l1": 0.05633091926574707,
+          "applied_raw_ratio": 1.0,
+          "mean_max_probability": 0.8336207866668701,
+          "hard_change_rate": 0.029194788887144874
+        }
+      ],
+      "first25_reference": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round03_local_strength_100ep_seed11_20261027/T08_soft_fixed_adv25",
+      "first25_max_absolute_loss_differences": {
+        "train_loss": 0.0,
+        "val_loss": 0.0,
+        "loss_yolo": 0.0,
+        "loss_triplet": 0.0,
+        "loss_critic": 0.0
+      },
+      "gradient_ratio_median_26_30": 0.0016660363013209496
+    }
+  }
+}

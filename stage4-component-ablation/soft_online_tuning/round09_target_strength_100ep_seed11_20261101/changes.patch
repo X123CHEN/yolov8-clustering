@@ -1,0 +1,140 @@
+--- round08/component_config.py
++++ round09/component_config.py
+@@ -154,7 +154,30 @@
+     EXPERIMENTS[name] = dict(EXPERIMENTS['T16_soft_online_dynamic_ema'], title=title, gpu=gpu,
+         change_summary=change, hypothesis=hypothesis, **overrides)
+ 
++for name, title, gpu, change, hypothesis, overrides in (
++    ('T19_soft_online_dynamic_target050', 'Soft Online 动态温度目标更新率0.5', 0,
++     '相对T15仅online_target_update_rate: 1 -> 0.5；25/10、Student及动态温度不变',
++     'T15首次目标L1变化0.120153且仍低于Fixed；保留一半旧目标，检验首次分域扰动与适应速度的折中。',
++     {'online_target_update_rate': 0.5}),
++    ('T20_soft_online_dynamic_target075', 'Soft Online 动态温度目标更新率0.75', 1,
++     '相对T15仅online_target_update_rate: 1 -> 0.75；25/10、Student及动态温度不变',
++     '与T19检验更轻的目标平滑；保留四分之一旧目标，降低对已过时分域的依赖，同时减小首次跳变。',
++     {'online_target_update_rate': 0.75}),
++    ('T21_soft_online_dynamic_adv15', 'Soft Online 动态温度对抗权重1.5倍', 2,
++     '相对T15仅adversarial_weight: 基准2倍 -> 1.5倍；同权重Fixed对照T07',
++     'Online改变了对抗目标；检验较弱的目标驱动能否保留检测性能，并用T07隔离Online净收益。',
++     {'adversarial_weight': 1.5 * 0.014579329162945357}),
++    ('T22_soft_online_dynamic_adv25', 'Soft Online 动态温度对抗权重2.5倍', 3,
++     '相对T15仅adversarial_weight: 基准2倍 -> 2.5倍；同权重Fixed对照T08',
++     'T15刷新后对抗/检测梯度比低于T02；检验更强权重能否改善在线目标利用，并用T08隔离Online净收益。',
++     {'adversarial_weight': 2.5 * 0.014579329162945357}),
++):
++    EXPERIMENTS[name] = dict(EXPERIMENTS['T15_soft_online_dynamic_warm25'], title=title, gpu=gpu,
++        change_summary=change, hypothesis=hypothesis, **overrides)
++
+ EXPERIMENT_GROUPS = {
++    'soft_online_tuning_target_strength': ['T19_soft_online_dynamic_target050', 'T20_soft_online_dynamic_target075',
++                                          'T21_soft_online_dynamic_adv15', 'T22_soft_online_dynamic_adv25'],
+     'hard': ['00_detector_only', '01_country_multi_unique',
+              '02_latent_multi_unique', '03_latent_kway_hard'],
+     'soft_online': ['A_hard_fixed', 'B_soft_fixed', 'C_hard_online', 'D_soft_online'],
+@@ -172,6 +195,7 @@
+ 
+ # Each GPU executes its experiments sequentially, including evaluation.
+ RUN_QUEUES = {
++    'soft_online_tuning_target_strength': [[name] for name in EXPERIMENT_GROUPS['soft_online_tuning_target_strength']],
+     'hard': [[name] for name in EXPERIMENT_GROUPS['hard']],
+     'soft_online': [['B_soft_fixed', 'A_hard_fixed'], ['C_hard_online', 'D_soft_online']],
+     'soft_online_tuning': [['T01_soft_fixed_tau025', 'T03_hard_online_interval10'],
+--- round08/new_experiments/component_ablation/workflow.py
++++ round09/new_experiments/component_ablation/workflow.py
+@@ -293,7 +293,9 @@
+         prepare(suite, args.experiment_group)
+     elif args.action == 'verify':
+         group = read_json(suite / 'run_manifest.json')['experiment_group']
+-        if group == 'soft_online_tuning_ema_schedule':
++        if group == 'soft_online_tuning_target_strength':
++            from new_experiments.component_ablation.verify_target_strength import verify
++        elif group == 'soft_online_tuning_ema_schedule':
+             from new_experiments.component_ablation.verify_ema_schedule import verify
+         elif group == 'soft_online_tuning_feature_stability':
+             from new_experiments.component_ablation.verify_online_features import verify
+--- round08/new_experiments/component_ablation/tuning.py
++++ round09/new_experiments/component_ablation/tuning.py
+@@ -55,6 +55,9 @@
+     if manifest['experiment_group'] == 'soft_online_tuning_feature_stability':
+         method_description = ('本批以T13为直接对照，固定2倍对抗权重、动态温度与完整软目标替换；'
+                               'T15仅推迟首次重聚类至25轮，T16仅使用已有检测EMA提取聚类特征。')
++    if manifest['experiment_group'] == 'soft_online_tuning_target_strength':
++        method_description = ('本批以T15为直接对照，保留Student特征、25/10日程和动态温度；'
++                              'T19/T20只改目标更新率0.5/0.75，T21/T22只改对抗权重1.5倍/2.5倍。')
+     if manifest['experiment_group'] == 'soft_online_tuning_ema_schedule':
+         method_description = ('本批以T16为直接对照，保持2倍权重、检测EMA特征、动态温度及完整目标替换；'
+                               'T17仅推迟首次更新到25轮，T18仅将刷新间隔缩短到5轮。训练与聚类算法沿用第七批源码。')
+@@ -147,9 +150,9 @@
+         batches=[str(p.parent) for p in sorted(suite.parent.glob('*/run_manifest.json'))],
+         goal_reached=bool(best and float(best['all7_voc_map50']) >= .41)))
+     overview = ['# Soft/Online 调参总览', '',
+-        '目标：至少一个保留组件核心思想的方案七域等权VOC AP50≥41%；T01–T10使用GPU4/5，T11起使用GPU2/3。', '',
++        '目标：至少一个保留组件核心思想的方案七域等权VOC AP50≥41%；T01–T10使用GPU4/5，T11–T18使用GPU2/3，T19起使用GPU0/1/2/3。', '',
+         'T01–T10中，T02 Soft Fixed（对抗权重0.029158658325890714、温度系数0.5）的七域VOC最高为40.9583%，同参数启用原Online的T10降至39.6944%。',
+-        'T11–T16中Online最高为T15的40.7186%，仍低于T02；下一阶段以T16为对照，T17只把首次更新推迟到25轮，T18只把刷新间隔缩短到5轮，继续检验EMA表示下的更新日程。', '',
++        'T11–T18中Online最高仍为T15的40.7186%；T17/T18为40.6568%/40.6078%。下一批以T15为对照，四卡分别检验目标更新率0.5/0.75和对抗权重1.5倍/2.5倍。', '',
+         '| 批次/实验 | 状态 | 完成轮数 | 七域VOC/% | 修改 |', '|---|---|---:|---:|---|']
+     for row in all_rows:
+         value = float(row['all7_voc_map50'])*100 if row['all7_voc_map50'] else None
+--- round08/new_experiments/component_ablation/verify_target_strength.py
++++ round09/new_experiments/component_ablation/verify_target_strength.py
+@@ -0,0 +1,59 @@
++"""Verify scalar refinements of the exercised Student online training path."""
++import filecmp
++import numpy as np
++from component_config import resolve
++from new_experiments.component_ablation.workflow import atomic_json, read_json
++
++
++def verify(suite):
++    previous = suite.parent / 'round08_ema_schedule_100ep_seed11_20261031'
++    assert read_json(previous / 'verification.json')['passed']
++    assert read_json(previous / 'diagnostics/final_verification.json')['standard_protocol_matches']
++    changed = {'component_config.py', 'new_experiments/component_ablation/workflow.py',
++               'new_experiments/component_ablation/tuning.py'}
++    unchanged = []
++    for old in (previous / 'source_snapshot').rglob('*.py'):
++        relative = str(old.relative_to(previous / 'source_snapshot'))
++        if relative not in changed:
++            assert filecmp.cmp(old, suite / 'source_snapshot' / relative, shallow=False), relative
++            unchanged.append(relative)
++    baseline = resolve('T15_soft_online_dynamic_warm25')
++    metadata = {'experiment', 'title', 'gpu', 'change_summary', 'hypothesis'}
++    from new_experiments.component_ablation.latent_domain import refresh_due, update_soft_targets
++    from new_experiments.component_ablation.evaluation import verify_standard_confidence
++    changes = [
++        ('T19_soft_online_dynamic_target050', 'online_target_update_rate', .5, 0),
++        ('T20_soft_online_dynamic_target075', 'online_target_update_rate', .75, 1),
++        ('T21_soft_online_dynamic_adv15', 'adversarial_weight', 1.5 * .014579329162945357, 2),
++        ('T22_soft_online_dynamic_adv25', 'adversarial_weight', 2.5 * .014579329162945357, 3)]
++    for name, parameter, value, gpu in changes:
++        c = resolve(name)
++        assert c == read_json(suite / 'configs' / f'{name}.json')
++        assert {k for k in c if c[k] != baseline[k]} - metadata == {parameter}
++        assert c[parameter] == value and c['gpu'] == gpu
++        assert (c['epochs'], c['seed'], c['batch_size'], c['num_workers']) == (100, 11, 12, 8)
++        assert c['online_feature_model'] == 'student' and c['temperature_mode'] == 'source_margin'
++        assert [e for e in range(100) if refresh_due(e, c['online_warmup_epochs'], c['online_refresh_interval'], 0)] == list(range(25,100,10))
++    source = suite.parent / 'round07_feature_stability_100ep_seed11_20261030' / 'T15_soft_online_dynamic_warm25' / 'domain_cache'
++    old = np.load(source / 'epoch_000.npz')['soft']
++    fresh = np.load(source / 'epoch_025.npz')['soft']
++    replay = {}
++    raw_drift = np.abs(fresh-old).sum(1).mean()
++    for rate in (.5, .75):
++        q = update_soft_targets(old, fresh, rate)
++        assert q.shape == (12742, 2) and np.all(np.isfinite(q))
++        assert np.all(q >= 0) and np.allclose(q.sum(1), 1, atol=1e-7)
++        drift = float(np.abs(q-old).sum(1).mean())
++        assert abs(drift / raw_drift - rate) < 1e-6
++        replay[str(rate)] = dict(first_update_mean_l1=drift, mean_max_probability=float(q.max(1).mean()),
++                                 raw_drift=float(raw_drift), scope='T15_first_refresh_target_replay_only')
++    atomic_json(suite / 'diagnostics/first_refresh_replay.json', replay)
++    verify_standard_confidence()
++    atomic_json(suite / 'verification.json', dict(passed=True,
++        scope='existing_scalar_configuration_and_unchanged_training_source',
++        unchanged_python_sources=unchanged, training_algorithm_unchanged=True,
++        standard_decoder_unchanged=True, gpu_training_smoke_repeated=False,
++        single_parameter_differences={name: {parameter: value} for name,parameter,value,_ in changes},
++        refresh_epochs_after_completed_training=list(range(25,100,10)),
++        first_refresh_replay=replay))
++    print('TARGET_STRENGTH_VERIFICATION_PASSED', flush=True)

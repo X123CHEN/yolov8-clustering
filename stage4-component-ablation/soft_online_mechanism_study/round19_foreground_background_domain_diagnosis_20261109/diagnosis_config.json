@@ -1,0 +1,47 @@
+{
+  "source_only": true,
+  "experiments": {
+    "T02": {
+      "run": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/T02_soft_fixed_adv2",
+      "weights": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/T02_soft_fixed_adv2/best_epoch_weights.pth",
+      "source_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/source_snapshot"
+    },
+    "M04": {
+      "run": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M04_student25_r100_fixedT",
+      "weights": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M04_student25_r100_fixedT/best_epoch_weights.pth",
+      "source_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/source_snapshot"
+    }
+  },
+  "image_index": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round19_foreground_background_domain_diagnosis_20261109/image_index.json",
+  "shared_split": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round19_foreground_background_domain_diagnosis_20261109/image_split.json",
+  "layer": "feat1 backbone output",
+  "preprocessing": "RGB BICUBIC direct640 float32 /255; eval",
+  "regions": [
+    "whole",
+    "foreground_GT_union",
+    "background_complement"
+  ],
+  "mask": "floor/ceil GT clipped normalized xyxy, union over all GT classes; no dilation or threshold",
+  "description": "channel mean and sample standard deviation correction=1",
+  "insufficient_region": "valid if grid cells>=2; retain invalid mask and area; paired common-valid cohort for region comparisons; no zero-vector imputation",
+  "clustering": {
+    "K": 2,
+    "init": "k-means++",
+    "n_init": 10,
+    "random_state": 2,
+    "max_iter": 300,
+    "tol": 0.0001,
+    "algorithm": "lloyd"
+  },
+  "probe": {
+    "split": "existing fixed image split",
+    "C": 1,
+    "class_weight": "balanced",
+    "bootstrap": 200,
+    "seed": 11
+  },
+  "country_labels": "explanation/probe only; never cluster fitting",
+  "seed": 11,
+  "python": "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+  "stats_python": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/.venv/bin/python"
+}

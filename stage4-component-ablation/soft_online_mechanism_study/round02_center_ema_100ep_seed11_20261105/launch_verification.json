@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "initial_cache_equal_to_M04": true,
+  "initial_gradient_records": 1,
+  "center_rate": 0.5,
+  "target_rate": 1.0,
+  "temperature": 111.03002952565828
+}

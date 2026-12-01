@@ -1,0 +1,130 @@
+{
+  "seed": {
+    "stage2": 11,
+    "stage3_A": 11,
+    "equal": true
+  },
+  "confidence": {
+    "stage2": 0.001,
+    "stage3_A": 0.001,
+    "equal": true
+  },
+  "nms_iou": {
+    "stage2": 0.5,
+    "stage3_A": 0.5,
+    "equal": true
+  },
+  "score_threshold": {
+    "stage2": 0.5,
+    "stage3_A": 0.5,
+    "equal": true
+  },
+  "confidence_mode": {
+    "stage2": "max_class_sigmoid",
+    "stage3_A": "max_class_sigmoid",
+    "equal": true
+  },
+  "decoder_sha256": {
+    "stage2": "a6999d3ad99266c34ac9eb83642a7b74ba0005f1bf834446938be4f071d748f3",
+    "stage3_A": "a6999d3ad99266c34ac9eb83642a7b74ba0005f1bf834446938be4f071d748f3",
+    "equal": true
+  },
+  "input_shape": {
+    "stage2": [
+      640,
+      640
+    ],
+    "stage3_A": [
+      640,
+      640
+    ],
+    "equal": true
+  },
+  "letterbox": {
+    "stage2": false,
+    "stage3_A": false,
+    "equal": true
+  },
+  "tta": {
+    "stage2": false,
+    "stage3_A": false,
+    "equal": true
+  },
+  "phi": {
+    "stage2": "s",
+    "stage3_A": "s",
+    "equal": true
+  },
+  "classes": {
+    "stage2": [
+      "D00",
+      "D10",
+      "D20",
+      "D40"
+    ],
+    "stage3_A": [
+      "D00",
+      "D10",
+      "D20",
+      "D40"
+    ],
+    "equal": true
+  },
+  "smoke_limit": {
+    "stage2": 0,
+    "stage3_A": 0,
+    "equal": true
+  },
+  "strict_load": {
+    "stage2": true,
+    "stage3_A": true,
+    "equal": true
+  },
+  "domains": {
+    "stage2": [
+      "Japan",
+      "India",
+      "United_States",
+      "Norway",
+      "new_Czech",
+      "new_China_Drone",
+      "new_China_MotorBike"
+    ],
+    "stage3_A": [
+      "Japan",
+      "India",
+      "United_States",
+      "Norway",
+      "new_Czech",
+      "new_China_Drone",
+      "new_China_MotorBike"
+    ],
+    "equal": true
+  },
+  "coordinates": {
+    "stage2": "full precision xyxy; VOC inclusive IoU, COCO continuous xywh",
+    "stage3_A": "full precision xyxy; VOC inclusive IoU, COCO continuous xywh",
+    "equal": true
+  },
+  "test_list_sha256": {
+    "stage2": {
+      "Japan": "021a799a066bece29c7705dcb774ed0d32f604ee12e19a24bc9019bfb0754a29",
+      "India": "a494512d21388eeb17f10b3420e0feab98b89692a896f31e84c82b98910666d9",
+      "United_States": "91bfd75267073a1dae74f89b5e52ae28e14bed77aa74935bf2fd032b250ada2b",
+      "Norway": "404160aec1cbedc7bc6ccb8aebd809f0e9a17d622d770ccc5a112ddab924bdfa",
+      "new_Czech": "d16252975b54084974f5b83398d45fa00cced44a61a60d2dbd7e5525ac92bb14",
+      "new_China_Drone": "a00ebe2aa857bf4fcf06c3b25d51feff1a77668d9343cb2be043e7a8712a7ce6",
+      "new_China_MotorBike": "68c79efd4ca098b265e2ce9b2ccbf0d96bb7fd5447c884e3e5659fcab4f4a8e4"
+    },
+    "stage3_A": {
+      "Japan": "021a799a066bece29c7705dcb774ed0d32f604ee12e19a24bc9019bfb0754a29",
+      "India": "a494512d21388eeb17f10b3420e0feab98b89692a896f31e84c82b98910666d9",
+      "United_States": "91bfd75267073a1dae74f89b5e52ae28e14bed77aa74935bf2fd032b250ada2b",
+      "Norway": "404160aec1cbedc7bc6ccb8aebd809f0e9a17d622d770ccc5a112ddab924bdfa",
+      "new_Czech": "d16252975b54084974f5b83398d45fa00cced44a61a60d2dbd7e5525ac92bb14",
+      "new_China_Drone": "a00ebe2aa857bf4fcf06c3b25d51feff1a77668d9343cb2be043e7a8712a7ce6",
+      "new_China_MotorBike": "68c79efd4ca098b265e2ce9b2ccbf0d96bb7fd5447c884e3e5659fcab4f4a8e4"
+    },
+    "equal": true
+  }
+}

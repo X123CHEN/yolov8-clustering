@@ -1,0 +1,7 @@
+{
+  "handled": true,
+  "decision_report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/task4_gate_decision.md",
+  "multi_seed_started": false,
+  "new_mechanisms_started": false,
+  "pending_GPU_jobs": []
+}

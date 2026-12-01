@@ -1,0 +1,695 @@
+--- stage1-latent-domain/comparison_20261005_100ep/source_snapshot/nets/maddg.py
++++ stage2-k-way/kway_comparison_100ep_seed11_20261015/source_snapshot/nets/maddg.py
+@@ -296,14 +296,14 @@
+ 
+ 
+ class Discriminator1(nn.Module):
+-    def __init__(self, nc=128, ndf=128, input_channels=512):
++    def __init__(self, nc=128, ndf=128, input_channels=128):
+         super(Discriminator1, self).__init__()
+ 
+         self.fea_project = nn.Sequential(
+             nn.Conv2d(input_channels, 128, kernel_size=3, stride=1, padding=1),
+             nn.BatchNorm2d(128),
+             nn.ReLU()
+-        )  # feat3: 512x20x20 => 128x20x20
++        )  # feat1: 128x80x80 => 128x80x80
+ 
+         self.model = nn.Sequential(
+             # input is (nc) x 32 x 32
+@@ -333,7 +333,7 @@
+ 
+ 
+ class Discriminator2(nn.Module):
+-    def __init__(self, nc=128, ndf=128, input_channels=512):
++    def __init__(self, nc=128, ndf=128, input_channels=128):
+         # def __init__(self, nc=128, ndf=128):
+         super(Discriminator2, self).__init__()
+ 
+@@ -341,7 +341,7 @@
+             nn.Conv2d(input_channels, 128, kernel_size=3, stride=1, padding=1),
+             nn.BatchNorm2d(128),
+             nn.ReLU()
+-        )  # feat3: 512x20x20 => 128x20x20
++        )  # feat1: 128x80x80 => 128x80x80
+ 
+         # self.model = nn.Sequential(
+         #     # input is (nc) x 32 x 32
+@@ -387,7 +387,7 @@
+         return output
+ 
+ class Discriminator3(nn.Module):
+-    def __init__(self, nc=128, ndf=128, input_channels=512):
++    def __init__(self, nc=128, ndf=128, input_channels=128):
+         # def __init__(self, nc=128, ndf=128):
+         super(Discriminator3, self).__init__()
+ 
+@@ -395,7 +395,7 @@
+             nn.Conv2d(input_channels, 128, kernel_size=3, stride=1, padding=1),
+             nn.BatchNorm2d(128),
+             nn.ReLU()
+-        )  # feat3: 512x20x20 => 128x20x20
++        )  # feat1: 128x80x80 => 128x80x80
+         self.model = nn.Sequential(
+             # input is (nc) x 32 x 32
+             nn.Conv2d(nc, ndf, 4, 2, 1, bias=False),
+--- stage1-latent-domain/comparison_20261005_100ep/source_snapshot/utils/comparison_training.py
++++ stage2-k-way/kway_comparison_100ep_seed11_20261015/source_snapshot/new_experiments/kway_domain/training.py
+@@ -1,16 +1,9 @@
+-"""Controlled country/K=2 comparison, invoked via train_style_adv.py --experiment.
+-
+-Repeated experiments preserve paired TXT rows; unique experiments traverse the
+-same canonical image order and carry different hard domain IDs. No style cache.
+-"""
++"""Four paired Unique experiments with the stage-one detection and FAB semantics."""
+ import argparse
+-import csv
+ import hashlib
+ import itertools
+ import json
+-import math
+ import os
+-from functools import partial
+ from pathlib import Path
+ import random
+ import time
+@@ -18,8 +11,10 @@
+ import numpy as np
+ import torch
+ from torch import nn
+-from torch.utils.data import Dataset, DataLoader
++from torch.nn import functional as F
++from torch.utils.data import DataLoader
+ from tqdm import tqdm
++from functools import partial
+ 
+ from nets.yolo import YoloBody
+ from nets.backbone import Backbone_pre
+@@ -28,193 +23,45 @@
+ from utils.callbacks import LossHistory, EvalCallback, append_metrics_epoch
+ from utils.dataloader import YoloDataset_eval, yolo_dataset_collate_eval
+ from utils.utils import get_classes, seed_everything, worker_init_fn, init_weights
+-
+-ROOT = Path(__file__).resolve().parents[1]
+-EXPERT_ROOT = ROOT.parent / 'yolov8-pretrain/results/expert_pretrain_20261004_200ep'
++from utils.comparison_training import (ROOT, EXPERT_ROOT, prepare_data, DomainDataset,
++    domain_collate, domain_triplet, require_finite, file_hash, atomic_json, atomic_save)
++from new_experiments.kway_domain.discriminator import (KWayDiscriminator,
++    hard_domain_loss, dann_coefficient, confusion_counts)
++from new_experiments.kway_domain.cluster_index import audit_source_labels
++
+ EXPERIMENTS = {
+-    'baseline': ('country', False, False),
+-    'country_repeat': ('country', False, True),
+-    'latent_repeat': ('latent', False, True),
+-    'country_unique': ('country', True, True),
+-    'latent_unique': ('latent', True, True),
++    '01_country_multi_unique': ('country_unique', False),
++    '02_latent_multi_unique': ('latent_unique', False),
++    '03_country_kway_unique': ('country_unique', True),
++    '04_latent_kway_unique': ('latent_unique', True),
+ }
+-
+-
+-def file_hash(path):
+-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+-
+-
+-def atomic_json(path, value):
+-    path = Path(path)
+-    temp = path.with_suffix(path.suffix + '.tmp')
+-    temp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
+-    temp.replace(path)
+-
+-
+-def atomic_save(value, path):
+-    path = Path(path)
+-    temp = path.with_suffix(path.suffix + '.tmp')
+-    torch.save(value, temp)
+-    temp.replace(path)
+-
+-
+-def read_records(path, domains):
+-    rows, records, owners = [], {}, {}
+-    for line in Path(path).read_text().splitlines():
+-        if not line.strip():
+-            continue
+-        parts = line.split('&')
+-        if len(parts) != domains:
+-            raise ValueError(f'{path}: expected {domains} domains, got {len(parts)}')
+-        row = []
+-        for domain, part in enumerate(parts):
+-            fields = part.split()
+-            image = str(Path(fields[0]).resolve(strict=True))
+-            record = ' '.join([image] + fields[1:])
+-            if image in records and (records[image] != record or owners[image] != domain):
+-                raise ValueError(f'Conflicting annotation/domain for {image}')
+-            records[image], owners[image] = record, domain
+-            row.append(image)
+-        rows.append(row)
+-    return rows, records, owners
+-
+-
+-def prepare_data(experiment):
+-    kind, unique, adversarial = EXPERIMENTS[experiment]
+-    names = ['Japan', 'India', 'United_States'] if kind == 'country' else ['Cluster_0', 'Cluster_1']
+-    base = ROOT / ('datasets/RDD2022/ImageSets' if kind == 'country' else 'latent_domain_analysis/domain_splits')
+-    train = base / ('251030_train.txt' if kind == 'country' else 'combined_train.txt')
+-    val = base / ('251030_val.txt' if kind == 'country' else 'combined_val.txt')
+-    rows, records, owners = read_records(train, len(names))
+-    _, validation, _ = read_records(val, 1)
+-    if records.keys() & validation.keys():
+-        raise ValueError('Training/validation overlap')
+-    keys = sorted(records)
+-    if unique:
+-        rows = [[key] for key in keys]
+-    val_lines = [validation[key] for key in sorted(validation)]
+-    return names, train, val, rows, records, owners, val_lines, adversarial
+-
+-
+-class DomainDataset(Dataset):
+-    def __init__(self, rows, records, owners, classes, epochs):
+-        keys = sorted(records)
+-        indices = {key: i for i, key in enumerate(keys)}
+-        self.rows = [[indices[key] for key in row] for row in rows]
+-        self.domains = [owners[key] for key in keys]
+-        self.base = YoloDataset_eval([records[key] for key in keys], [640, 640], classes,
+-                                    epoch_length=epochs, mosaic=False, mixup=False,
+-                                    mosaic_prob=0, mixup_prob=0, train=True, special_aug_ratio=0)
+-
+-    def __len__(self):
+-        return len(self.rows)
+-
+-    def __getitem__(self, index):
+-        return [(self.base[item], self.domains[item]) for item in self.rows[index]]
+-
+-
+-def domain_collate(batch):
+-    samples = [item for row in batch for item in row]
+-    images, targets = yolo_dataset_collate_eval([item[0] for item in samples])
+-    return images, targets, torch.tensor([item[1] for item in samples], dtype=torch.long)
+-
+-
+-def pooled_objects(feature, targets):
+-    """Mean-pool each box in [y,x] order, clamp to the actual feature size.
+-
+-    Keep bbox-to-feature extraction differentiable, including degenerate boxes.
+-    """
+-    height, width = feature.shape[-2:]
+-    embeddings = []
+-    for row in targets.detach().cpu().tolist():
+-        image, _, cx, cy, bw, bh = row
+-        x1 = min(width - 1, max(0, math.floor((cx - bw / 2) * width)))
+-        y1 = min(height - 1, max(0, math.floor((cy - bh / 2) * height)))
+-        x2 = min(width, max(x1 + 1, math.ceil((cx + bw / 2) * width)))
+-        y2 = min(height, max(y1 + 1, math.ceil((cy + bh / 2) * height)))
+-        embeddings.append(feature[int(image), :, y1:y2, x1:x2].mean((1, 2)))
+-    return torch.stack(embeddings) if embeddings else feature.new_empty((0, feature.shape[1]))
+-
+-
+-def mined_triplet(features, labels, margin):
+-    """Class-based batch-hard mining; exclude self and invalid anchors."""
+-    if len(features) < 3:
+-        return features.sum() * 0, 0
+-    same = labels[:, None].eq(labels[None, :])
+-    positive = same & ~torch.eye(len(labels), device=labels.device, dtype=torch.bool)
+-    negative = ~same
+-    valid = positive.any(1) & negative.any(1)
+-    if not valid.any():
+-        return features.sum() * 0, 0
+-    # Match the original Euclidean metric with a nonzero sqrt floor.
+-    distance = (features.square().sum(1)[:, None] + features.square().sum(1)[None, :]
+-                - 2 * features @ features.t()).clamp_min(1e-12).sqrt()
+-    hardest_positive = distance.masked_fill(~positive, -torch.inf).max(1).values[valid]
+-    hardest_negative = distance.masked_fill(~negative, torch.inf).min(1).values[valid]
+-    return (hardest_positive - hardest_negative + margin).clamp_min(0).mean(), int(valid.sum())
+-
+-
+-def domain_triplet(outputs, targets, domains, count):
+-    zero = outputs[5].sum() * 0
+-    if not len(targets):
+-        return zero, 0
+-    labels = targets[:, 1].long()
+-    object_domains = domains[targets[:, 0].long()]
+-    # Pair pools plus the global pool for K>2; K=2's identical global pool is counted once.
+-    pools = list(itertools.combinations(range(count), 2))
+-    if count > 2:
+-        pools.append(tuple(range(count)))
+-    scale_losses, anchors = [], 0
+-    for feature in (outputs[5], outputs[6]):
+-        embeddings = pooled_objects(feature, targets)
+-        inter, intra = [], []
+-        for pool in pools:
+-            if any(not (object_domains == domain).any() for domain in pool):
+-                continue
+-            mask = torch.zeros_like(labels, dtype=torch.bool)
+-            for domain in pool:
+-                mask |= object_domains == domain
+-            value, n = mined_triplet(embeddings[mask], labels[mask], 0.5)
+-            if n:
+-                inter.append(value)
+-                anchors += n
+-        for domain in range(count):
+-            mask = object_domains == domain
+-            value, n = mined_triplet(embeddings[mask], labels[mask], 0.1)
+-            if n:
+-                intra.append(value)
+-                anchors += n
+-        scale_losses.append((torch.stack(inter).mean() if inter else zero)
+-                            + 0.1 * (torch.stack(intra).mean() if intra else zero))
+-    return torch.stack(scale_losses).mean(), anchors
+-
+-
+-def require_finite(value, description):
+-    if not torch.isfinite(value).all():
+-        raise RuntimeError(f'Non-finite {description}')
+ 
+ 
+ def main():
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument('--experiment', choices=EXPERIMENTS, required=True)
+     parser.add_argument('--results_path', type=Path, required=True)
+-    parser.add_argument('--epochs', type=int, default=100)
++    parser.add_argument('--epochs', type=int, default=60)
+     parser.add_argument('--batch_size', type=int, default=12, help='Total student images per batch, not per domain')
+-    parser.add_argument('--seed', type=int, default=11)
++    parser.add_argument('--seed', type=int, default=42)
+     parser.add_argument('--num_workers', type=int, default=8)
+     parser.add_argument('--smoke_steps', type=int, default=0)
++    parser.add_argument('--alpha_domain', type=float, default=0.7)
++    parser.add_argument('--resume', action='store_true')
+     args = parser.parse_args()
+-    if args.epochs <= 0 or args.batch_size < 2 or args.batch_size % 6 or args.num_workers < 0 or args.smoke_steps < 0:
++    if args.epochs <= 0 or args.batch_size < 2 or args.batch_size % 6 or args.num_workers < 0 or args.smoke_steps < 0 or args.alpha_domain < 0:
+         parser.error('Use positive epochs, a total batch size divisible by 6, and nonnegative workers/smoke_steps')
+     if not torch.cuda.is_available() or torch.cuda.device_count() != 1:
+         raise RuntimeError('Expose exactly one GPU using CUDA_VISIBLE_DEVICES')
+     save = args.results_path.resolve() / args.experiment
+     save.mkdir(parents=True, exist_ok=True)
+-    if (save / 'run_config.json').exists():
++    if (save / 'run_config.json').exists() and not args.resume:
+         raise FileExistsError(f'Use a fresh results_path; {save} already has a run')
+     seed_everything(args.seed)
+     torch.backends.cudnn.benchmark = True
+-    names, train_path, val_path, rows, records, owners, val_lines, adv = prepare_data(args.experiment)
++    data_experiment, kway = EXPERIMENTS[args.experiment]
++    label_audit = audit_source_labels()
++    names, train_path, val_path, rows, records, owners, val_lines, adv = prepare_data(data_experiment)
+     group = len(rows[0])
+     class_names, classes = get_classes(str(ROOT / 'model_data/rdd_classes.txt'))
+     dataset = DomainDataset(rows, records, owners, classes, args.epochs)
+@@ -236,12 +83,10 @@
+     missing, _ = model.load_state_dict(compatible, strict=False)
+     if any(k.startswith('backbone.') for k in missing):
+         raise RuntimeError(f'Incomplete initial backbone: {missing}')
+-    # Capture before allocating domain-dependent modules: all five students must match.
+-    student_hash = hashlib.sha256(b''.join(v.detach().cpu().numpy().tobytes() for v in model.state_dict().values())).hexdigest()
+     loss_fn = Loss(model)
+     ema = ModelEMA(model)
+     experts, discriminators, critic_opts, expert_info = [], [], [], []
+-    if adv:
++    if not kway:
+         for domain, name in enumerate(names):
+             path = EXPERT_ROOT / name / 'best_epoch_weights.pth'
+             expert = Backbone_pre(phi='s', pretrained=False)
+@@ -257,6 +102,13 @@
+             critic_opts.append(torch.optim.Adam(discriminator.parameters(), lr=1e-5, betas=(0.9, 0.999)))
+             expert_info.append(dict(domain=domain, name=name, path=str(path), sha256=file_hash(path),
+                                     best=json.loads((path.parent / 'best_checkpoint.json').read_text())))
++    else:
++        with torch.random.fork_rng(devices=[0]):
++            torch.manual_seed(args.seed + 100)
++            discriminator = KWayDiscriminator(len(names), input_channels=512).cuda()
++            init_weights(discriminator, 'xavier')
++        discriminators.append(discriminator)
++        critic_opts.append(torch.optim.Adam(discriminator.parameters(), lr=1e-5, betas=(0.9, 0.999)))
+     pg0, pg1, pg2 = [], [], []
+     for _, module in model.named_modules():
+         if isinstance(getattr(module, 'bias', None), nn.Parameter):
+@@ -279,28 +131,67 @@
+                   validation_images=len(val_lines), steps_per_epoch=len(loader),
+                   train_txt=str(train_path), val_txt=str(val_path), train_sha256=file_hash(train_path), val_sha256=file_hash(val_path),
+                   validation_order_sha256=hashlib.sha256('\n'.join(val_lines).encode()).hexdigest(),
+-                  initial_weights=str(initial_path), initial_sha256=file_hash(initial_path), student_initial_sha256=student_hash,
++                  initial_weights=str(initial_path), initial_sha256=file_hash(initial_path),
+                   cuda_visible_devices=os.environ.get('CUDA_VISIBLE_DEVICES'), domains=names,
+                   experts=expert_info, discriminators=len(discriminators), optimizer='SGD', momentum=0.937,
+                   weight_decay=5e-4, nominal_lr=0.01, fitted_lr=lr, min_lr=min_lr, scheduler='cos',
+                   critic_optimizer='Adam', critic_lr=1e-5, critic_betas=[0.9, 0.999],
+                   input_shape=[640, 640], phi='s', fp16=False, freeze_train=False,
+                   mosaic=False, mixup=False, fft=False, mixstyle=False, routing='hard_domain_id',
+-                  detection_weight=1.0, adversarial_weight=0.7 if adv else 0.0, triplet_weight=0.3 if adv else 0.0,
++                  detection_weight=1.0, adversarial_weight=args.alpha_domain if kway else 0.7, triplet_weight=0.3,
+                   adversarial_feature='feat3_20x20', triplet_features=['feat3_20x20', 'feat2_40x40'],
+                   triplet_inter_margin=0.5, triplet_intra_margin=0.1, triplet_intra_weight=0.1,
+                   triplet_reduction='mean over valid pools; mean over scales; no duplicated K=2 global pool',
+                   triplet_mining='class-based batch-hard in domain pools; exclude self/invalid anchors',
+                   val_loss_reduction='image-weighted batch mean', best_criterion='minimum val_loss',
+-                  smoke_steps=args.smoke_steps, cluster1_expert_training='stopped during epoch 166; best epoch 52 authorized')
++                  smoke_steps=args.smoke_steps, architecture='single_kway' if kway else 'expert_multi',
++                  alpha_domain=args.alpha_domain if kway else 0.7,
++                  domain_loss='hard_ce_mean' if kway else 'historical_lsgan',
++                  grl_schedule='dann_gamma10_optimizer_step' if kway else None,
++                  update_order='joint_backward_then_student_and_D_step' if kway else 'student_then_D',
++                  scheduler_epochs=args.epochs, data_protocol='unique', label_audit=label_audit,
++                  domain_counts=[sum(value == k for value in owners.values()) for k in range(len(names))],
++                  majority_accuracy_reference=max(sum(value == k for value in owners.values()) for k in range(len(names))) / len(records),
++                  balanced_accuracy_reference=1 / len(names),
++                  prior_entropy=float(-sum((sum(value == k for value in owners.values()) / len(records)) * np.log(sum(value == k for value in owners.values()) / len(records)) for k in range(len(names)))),
++                  head_parameters=sum(p.numel() for d in discriminators for p in d.parameters()),
++                  expert_parameters=sum(p.numel() for e in experts for p in e.parameters()),
++                  student_parameters=sum(p.numel() for p in model.parameters()),
++                  trainable_parameters=sum(p.numel() for p in model.parameters()) + sum(p.numel() for d in discriminators for p in d.parameters()),
++                  total_training_parameters=sum(p.numel() for p in model.parameters()) + sum(p.numel() for d in discriminators for p in d.parameters()) + sum(p.numel() for e in experts for p in e.parameters()))
++    starting_epoch, global_step = 0, 0
++    best = float('inf')
++    if args.resume:
++        state = torch.load(save / 'training_state.pt', map_location='cuda')
++        previous = state['config']
++        for key in ('experiment', 'epochs', 'seed', 'alpha_domain', 'initial_sha256', 'train_sha256', 'val_sha256'):
++            if previous[key] != config[key]:
++                raise ValueError(f'Resume config mismatch: {key}')
++        model.load_state_dict(state['model'])
++        ema.ema.load_state_dict(state['ema']); ema.updates = state['ema_updates']
++        optimizer.load_state_dict(state['optimizer'])
++        for d, saved in zip(discriminators, state['discriminators']): d.load_state_dict(saved)
++        for opt, saved in zip(critic_opts, state['critic_optimizers']): opt.load_state_dict(saved)
++        starting_epoch, global_step, best = state['epoch'], state['global_step'], state['best_val_loss']
++        torch.set_rng_state(state['torch_rng'].cpu())
++        torch.cuda.set_rng_state_all([value.cpu() for value in state['cuda_rng']])
++        np.random.set_state(state['numpy_rng']); random.setstate(state['python_rng'])
+     atomic_json(save / 'run_config.json', config)
+     print('RUN_CONFIG ' + json.dumps(config, ensure_ascii=False), flush=True)
+-    history = LossHistory(str(save / 'metrics'), model, [640, 640])
++    if args.resume:
++        # LossHistory creates its directory; reopen the existing writer on resume.
++        from torch.utils.tensorboard import SummaryWriter
++        history = LossHistory.__new__(LossHistory)
++        history.log_dir = str(save / 'metrics')
++        history.losses = [float(x) for x in (save / 'metrics/epoch_loss.txt').read_text().split()]
++        history.val_loss = [float(x) for x in (save / 'metrics/epoch_val_loss.txt').read_text().split()]
++        history.writer = SummaryWriter(history.log_dir)
++    else:
++        history = LossHistory(str(save / 'metrics'), model, [640, 640])
+     evaluator = EvalCallback(model, [640, 640], class_names, classes, val_lines, str(save / 'metrics'), True,
+                              map_out_path=str(save / 'temp_map_out'), eval_flag=not args.smoke_steps, period=1)
+-    best = float('inf')
+     epochs = 1 if args.smoke_steps else args.epochs
+-    for epoch in range(epochs):
++    for epoch in range(starting_epoch, epochs):
+         started = time.time()
+         generator.manual_seed(args.seed + epoch)
+         dataset.base.epoch_now = epoch
+@@ -310,12 +201,20 @@
+         totals = dict(total=0., detection=0., adversarial=0., triplet=0., critic=0.)
+         images_seen, steps, anchors = 0, 0, 0
+         domain_images = [0] * len(names)
+-        discriminator_updates = [0] * len(names)
++        discriminator_updates = [0] * len(discriminators)
++        confusion = torch.zeros(len(names), len(names), dtype=torch.long, device='cuda')
++        probability_sum = torch.zeros(len(names), device='cuda')
++        domain_confidence_sum = 0.
++        domain_entropy_sum = 0.
++        gradient_checks = []
+         effective_steps = min(len(loader), args.smoke_steps) if args.smoke_steps else len(loader)
+         for images, targets, domains in tqdm(itertools.islice(loader, effective_steps), total=effective_steps,
+                                              desc=f'{args.experiment} epoch {epoch + 1}/{args.epochs}', mininterval=10):
+             images, targets, domains = images.cuda(non_blocking=True), targets.cuda(non_blocking=True), domains.cuda()
+             optimizer.zero_grad(set_to_none=True)
++            if kway:
++                discriminators[0].train().requires_grad_(True)
++                critic_opts[0].zero_grad(set_to_none=True)
+             outputs = model(images)
+             detection = loss_fn(outputs[:5], targets)
+             adversarial = outputs[5].sum() * 0
+@@ -323,22 +222,46 @@
+             n = len(images)
+             for domain in range(len(names)):
+                 domain_images[domain] += int((domains == domain).sum())
+-            if adv:
++            grl_coeff = dann_coefficient(global_step, args.epochs * len(loader)) if kway else 0.
++            if kway:
++                adversarial, logits = hard_domain_loss(discriminators[0], outputs[5], domains, grl_coeff)
++                if logits.shape != (n, len(names)):
++                    raise RuntimeError(f'Invalid K-way logits shape: {logits.shape}')
++                with torch.no_grad():
++                    confusion += confusion_counts(logits, domains)
++                    probabilities = logits.softmax(1)
++                    probability_sum += probabilities.sum(0)
++                    domain_confidence_sum += float(probabilities.max(1).values.sum())
++                    domain_entropy_sum += float(-(probabilities * probabilities.clamp_min(1e-8).log()).sum())
++            else:
+                 for domain, discriminator in enumerate(discriminators):
+                     discriminator.eval().requires_grad_(False)
+                     mask = domains == domain
+                     if mask.any():
+                         prediction = discriminator(outputs[5][mask])
+                         adversarial = adversarial + (prediction - 1).square().flatten(1).mean(1).sum() / n
+-                triplet, valid_anchors = domain_triplet(outputs, targets, domains, len(names))
+-            total = detection + 0.7 * adversarial + 0.3 * triplet
++            triplet, valid_anchors = domain_triplet(outputs, targets, domains, len(names))
++            domain_weight = args.alpha_domain if kway else 0.7
++            total = detection + domain_weight * adversarial + 0.3 * triplet
++            if steps < (3 if args.smoke_steps else 1):
++                norms = {}
++                for key, value in [('detection', detection), ('fab', 0.3 * triplet), ('domain', domain_weight * adversarial)]:
++                    gradient = torch.autograd.grad(value, outputs[5], retain_graph=True, allow_unused=True)[0]
++                    norms[key] = float(gradient.norm()) if gradient is not None else 0.
++                norms.update(epoch=epoch + 1, step=global_step, grl_coeff=grl_coeff,
++                             domain_det_ratio=norms['domain'] / max(norms['detection'], 1e-12))
++                gradient_checks.append(norms)
++                with (save / 'gradient_checks.jsonl').open('a') as stream: stream.write(json.dumps(norms) + '\n')
+             require_finite(total, 'student loss')
+             total.backward()
+             norm = nn.utils.clip_grad_norm_(model.parameters(), 2., error_if_nonfinite=True)
+             optimizer.step()
++            if kway:
++                critic_opts[0].step()
++                discriminator_updates[0] += 1
+             ema.update(model)
+-            critic = 0.
+-            if adv:
++            critic = float(adversarial.detach()) if kway else 0.
++            if not kway:
+                 for domain, (expert, discriminator, opt) in enumerate(zip(experts, discriminators, critic_opts)):
+                     mask = domains == domain
+                     if not mask.any():
+@@ -360,10 +283,14 @@
+             anchors += valid_anchors
+             images_seen += n
+             steps += 1
++            global_step += 1
+             if steps == 1 or steps % 100 == 0:
+                 print(json.dumps(dict(epoch=epoch + 1, step=steps, detection=float(detection.detach()),
+                                       adversarial=float(adversarial.detach()), triplet=float(triplet.detach()),
+-                                      critic=critic, valid_triplet_anchors=valid_anchors, gradient_norm=float(norm))), flush=True)
++                                      critic=critic, valid_triplet_anchors=valid_anchors, gradient_norm=float(norm),
++                                      grl_coeff=grl_coeff, alpha_domain=domain_weight,
++                                      domain_valid_samples=n, domain_supervision_ratio=1.)), flush=True)
++        torch.cuda.synchronize()
+         train_time = time.time() - started
+         peak = torch.cuda.max_memory_allocated() / 1024 ** 3
+         if not args.smoke_steps and images_seen != sum(map(len, rows)):
+@@ -393,7 +320,8 @@
+                          optimizer=optimizer.state_dict(), discriminators=[d.state_dict() for d in discriminators],
+                          critic_optimizers=[o.state_dict() for o in critic_opts], best_val_loss=best, config=config,
+                          torch_rng=torch.get_rng_state(), cuda_rng=torch.cuda.get_rng_state_all(),
+-                         numpy_rng=np.random.get_state(), python_rng=random.getstate()), save / 'training_state.pt')
++                         numpy_rng=np.random.get_state(), python_rng=random.getstate(), global_step=global_step,
++                         scheduler=dict(kind='cos', epochs=args.epochs, lr=lr, min_lr=min_lr)), save / 'training_state.pt')
+         history.append_loss(epoch + 1, totals['total'] / images_seen, val_loss)
+         map50 = evaluator.on_epoch_end(epoch + 1, ema.ema)
+         append_metrics_epoch(str(save / 'metrics'), dict(epoch=epoch + 1, train_loss=totals['total'] / images_seen,
+@@ -405,9 +333,30 @@
+         audit = dict(epoch=epoch + 1, images_seen=images_seen, validation_images=val_count,
+                      domain_images=domain_images, discriminator_updates=discriminator_updates,
+                      valid_triplet_anchors=anchors, peak_mem_GB=peak,
+-                     experts_frozen=all(not p.requires_grad and p.grad is None for e in experts for p in e.parameters()))
++                     experts_frozen=all(not p.requires_grad and p.grad is None for e in experts for p in e.parameters()),
++                     domain_supervision_ratio=1., grl_coeff=grl_coeff, alpha_domain=domain_weight,
++                     gradient_checks=gradient_checks)
++        samples = []
++        for index in random.Random(args.seed + epoch).sample(range(len(dataset.domains)), 3):
++            path = sorted(records)[index]
++            country = Path(path).parent.parent.name
++            samples.append(dict(image_id=Path(path).stem, path=path, country=country, domain_id=owners[path]))
++        audit['label_samples'] = samples
++        if kway:
++            recalls = confusion.diag().float() / confusion.sum(1).clamp_min(1)
++            audit.update(domain_confusion=confusion.cpu().tolist(), per_domain_recall=recalls.cpu().tolist(),
++                         domain_balanced_accuracy=float(recalls.mean()),
++                         domain_accuracy=float(confusion.diag().sum()) / images_seen,
++                         predicted_distribution=(confusion.sum(0).float() / images_seen).cpu().tolist(),
++                         probability_mean=(probability_sum / images_seen).cpu().tolist(),
++                         mean_confidence=domain_confidence_sum / images_seen,
++                         mean_prediction_entropy=domain_entropy_sum / images_seen)
+         with (save / 'epoch_audit.jsonl').open('a') as f:
+             f.write(json.dumps(audit) + '\n')
+         print('EPOCH_COMPLETE ' + json.dumps(dict(**audit, val_loss=val_loss, best_val_loss=best)), flush=True)
+     history.writer.close()
+     atomic_json(save / 'completion.json', dict(epochs_completed=epochs, smoke_test=bool(args.smoke_steps), best_val_loss=best))
++
++
++if __name__ == '__main__':
++    main()
+--- stage2-k-way/kway_comparison_100ep_seed11_20261015/source_snapshot/new_experiments/kway_domain/training.py
++++ stage3-soft-online/soft_online_100ep_seed11_20261016_175055/source_snapshot/new_experiments/stage3_soft_online/training.py
+@@ -1,4 +1,4 @@
+-"""Four paired Unique experiments with the stage-one detection and FAB semantics."""
++"""Seed-paired Hard/Soft × Fixed/Online training with the historical detector recipe."""
+ import argparse
+ import hashlib
+ import itertools
+@@ -29,25 +29,23 @@
+     hard_domain_loss, dann_coefficient, confusion_counts)
+ from new_experiments.kway_domain.cluster_index import audit_source_labels
+ 
+-EXPERIMENTS = {
+-    '01_country_multi_unique': ('country_unique', False),
+-    '02_latent_multi_unique': ('latent_unique', False),
+-    '03_country_kway_unique': ('country_unique', True),
+-    '04_latent_kway_unique': ('latent_unique', True),
+-}
++from new_experiments.stage3_soft_online.latent_domain import (
++    EXPERIMENTS, IndexedDomainDataset, indexed_domain_collate, DomainTargetCache, soft_domain_loss)
++
+ 
+ 
+ def main():
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument('--experiment', choices=EXPERIMENTS, required=True)
+     parser.add_argument('--results_path', type=Path, required=True)
+-    parser.add_argument('--epochs', type=int, default=60)
++    parser.add_argument('--epochs', type=int, default=100)
+     parser.add_argument('--batch_size', type=int, default=12, help='Total student images per batch, not per domain')
+-    parser.add_argument('--seed', type=int, default=42)
++    parser.add_argument('--seed', type=int, default=11)
+     parser.add_argument('--num_workers', type=int, default=8)
+     parser.add_argument('--smoke_steps', type=int, default=0)
+-    parser.add_argument('--alpha_domain', type=float, default=0.7)
++    parser.add_argument('--alpha_domain', type=float, default=0.014579329162945357)
+     parser.add_argument('--resume', action='store_true')
++    parser.add_argument('--smoke_refresh', action='store_true', help='Full source refresh before smoke steps only')
+     args = parser.parse_args()
+     if args.epochs <= 0 or args.batch_size < 2 or args.batch_size % 6 or args.num_workers < 0 or args.smoke_steps < 0 or args.alpha_domain < 0:
+         parser.error('Use positive epochs, a total batch size divisible by 6, and nonnegative workers/smoke_steps')
+@@ -59,12 +57,15 @@
+         raise FileExistsError(f'Use a fresh results_path; {save} already has a run')
+     seed_everything(args.seed)
+     torch.backends.cudnn.benchmark = True
+-    data_experiment, kway = EXPERIMENTS[args.experiment]
++    assignment_mode, center_update = EXPERIMENTS[args.experiment]
++    data_experiment, kway = 'latent_unique', True
++    if args.smoke_refresh and not args.smoke_steps:
++        parser.error('--smoke_refresh requires --smoke_steps')
+     label_audit = audit_source_labels()
+     names, train_path, val_path, rows, records, owners, val_lines, adv = prepare_data(data_experiment)
+     group = len(rows[0])
+     class_names, classes = get_classes(str(ROOT / 'model_data/rdd_classes.txt'))
+-    dataset = DomainDataset(rows, records, owners, classes, args.epochs)
++    dataset = IndexedDomainDataset(rows, records, owners, classes, args.epochs)
+     if args.smoke_steps:
+         val_lines = val_lines[:args.batch_size + 1]
+     validation = YoloDataset_eval(val_lines, [640, 640], classes, epoch_length=args.epochs,
+@@ -72,7 +73,7 @@
+                                   train=False, special_aug_ratio=0)
+     generator = torch.Generator()
+     loader = DataLoader(dataset, batch_size=args.batch_size // group, shuffle=True, drop_last=False,
+-                        num_workers=args.num_workers, pin_memory=True, collate_fn=domain_collate,
++                        num_workers=args.num_workers, pin_memory=True, collate_fn=indexed_domain_collate,
+                         worker_init_fn=partial(worker_init_fn, rank=0, seed=args.seed), generator=generator)
+     val_loader = DataLoader(validation, batch_size=args.batch_size, shuffle=False, drop_last=False,
+                             num_workers=args.num_workers, pin_memory=True, collate_fn=yolo_dataset_collate_eval)
+@@ -159,12 +160,25 @@
+                   student_parameters=sum(p.numel() for p in model.parameters()),
+                   trainable_parameters=sum(p.numel() for p in model.parameters()) + sum(p.numel() for d in discriminators for p in d.parameters()),
+                   total_training_parameters=sum(p.numel() for p in model.parameters()) + sum(p.numel() for d in discriminators for p in d.parameters()) + sum(p.numel() for e in experts for p in e.parameters()))
++    project = Path(initial_path).parent.parent
++    cache = DomainTargetCache(project, sorted(records), owners, save / 'domain_cache', assignment_mode, center_update)
++    config.update(assignment_mode=assignment_mode, center_update=center_update,
++                  temperature=cache.temperature, temperature_multiplier=.5,
++                  warmup_epochs=10, refresh_interval=5, triplet_grouping='fixed_stage2',
++                  online_student='current_non_ema_student',
++                  kmeans=dict(K=2, init='k-means++', n_init=10, random_state=2,
++                              max_iter=300, tol=1e-4, algorithm='lloyd'),
++                  style_preprocessing='RGB; BICUBIC direct resize640; float32 /255; no augmentation; std correction=1',
++                  scaler='fixed_stage0', source_features='fixed_stage0_until_refresh',
++                  domain_loss='hard_ce_mean' if assignment_mode == 'hard' else 'soft_ce_mean',
++                  smoke_refresh=args.smoke_refresh)
+     starting_epoch, global_step = 0, 0
+     best = float('inf')
+     if args.resume:
+         state = torch.load(save / 'training_state.pt', map_location='cuda')
+         previous = state['config']
+-        for key in ('experiment', 'epochs', 'seed', 'alpha_domain', 'initial_sha256', 'train_sha256', 'val_sha256'):
++        for key in ('experiment', 'epochs', 'seed', 'alpha_domain', 'initial_sha256', 'train_sha256', 'val_sha256',
++                    'assignment_mode', 'center_update', 'temperature'):
+             if previous[key] != config[key]:
+                 raise ValueError(f'Resume config mismatch: {key}')
+         model.load_state_dict(state['model'])
+@@ -173,6 +187,7 @@
+         for d, saved in zip(discriminators, state['discriminators']): d.load_state_dict(saved)
+         for opt, saved in zip(critic_opts, state['critic_optimizers']): opt.load_state_dict(saved)
+         starting_epoch, global_step, best = state['epoch'], state['global_step'], state['best_val_loss']
++        cache.load_state_dict(state['latent_domain'])
+         torch.set_rng_state(state['torch_rng'].cpu())
+         torch.cuda.set_rng_state_all([value.cpu() for value in state['cuda_rng']])
+         np.random.set_state(state['numpy_rng']); random.setstate(state['python_rng'])
+@@ -192,6 +207,12 @@
+                              map_out_path=str(save / 'temp_map_out'), eval_flag=not args.smoke_steps, period=1)
+     epochs = 1 if args.smoke_steps else args.epochs
+     for epoch in range(starting_epoch, epochs):
++        refresh_time = 0.
++        if center_update == 'online' and (
++                (epoch >= 10 and (epoch-10) % 5 == 0 and cache.last_refresh_epoch != epoch)
++                or (args.smoke_refresh and epoch == 0 and not args.resume)):
++            metrics = cache.refresh(model, epoch, args.batch_size, args.num_workers)
++            refresh_time = metrics['refresh_time_s']
+         started = time.time()
+         generator.manual_seed(args.seed + epoch)
+         dataset.base.epoch_now = epoch
+@@ -208,7 +229,7 @@
+         domain_entropy_sum = 0.
+         gradient_checks = []
+         effective_steps = min(len(loader), args.smoke_steps) if args.smoke_steps else len(loader)
+-        for images, targets, domains in tqdm(itertools.islice(loader, effective_steps), total=effective_steps,
++        for images, targets, domains, image_indices in tqdm(itertools.islice(loader, effective_steps), total=effective_steps,
+                                              desc=f'{args.experiment} epoch {epoch + 1}/{args.epochs}', mininterval=10):
+             images, targets, domains = images.cuda(non_blocking=True), targets.cuda(non_blocking=True), domains.cuda()
+             optimizer.zero_grad(set_to_none=True)
+@@ -224,11 +245,15 @@
+                 domain_images[domain] += int((domains == domain).sum())
+             grl_coeff = dann_coefficient(global_step, args.epochs * len(loader)) if kway else 0.
+             if kway:
+-                adversarial, logits = hard_domain_loss(discriminators[0], outputs[5], domains, grl_coeff)
++                adv_targets, adv_hard = cache.batch(image_indices, images.device)
++                if assignment_mode == 'hard':
++                    adversarial, logits = hard_domain_loss(discriminators[0], outputs[5], adv_targets, grl_coeff)
++                else:
++                    adversarial, logits = soft_domain_loss(discriminators[0], outputs[5], adv_targets, grl_coeff)
+                 if logits.shape != (n, len(names)):
+                     raise RuntimeError(f'Invalid K-way logits shape: {logits.shape}')
+                 with torch.no_grad():
+-                    confusion += confusion_counts(logits, domains)
++                    confusion += confusion_counts(logits, adv_hard)
+                     probabilities = logits.softmax(1)
+                     probability_sum += probabilities.sum(0)
+                     domain_confidence_sum += float(probabilities.max(1).values.sum())
+@@ -321,6 +346,7 @@
+                          critic_optimizers=[o.state_dict() for o in critic_opts], best_val_loss=best, config=config,
+                          torch_rng=torch.get_rng_state(), cuda_rng=torch.cuda.get_rng_state_all(),
+                          numpy_rng=np.random.get_state(), python_rng=random.getstate(), global_step=global_step,
++                         latent_domain=cache.state_dict(),
+                          scheduler=dict(kind='cos', epochs=args.epochs, lr=lr, min_lr=min_lr)), save / 'training_state.pt')
+         history.append_loss(epoch + 1, totals['total'] / images_seen, val_loss)
+         map50 = evaluator.on_epoch_end(epoch + 1, ema.ema)
+@@ -335,6 +361,9 @@
+                      valid_triplet_anchors=anchors, peak_mem_GB=peak,
+                      experts_frozen=all(not p.requires_grad and p.grad is None for e in experts for p in e.parameters()),
+                      domain_supervision_ratio=1., grl_coeff=grl_coeff, alpha_domain=domain_weight,
++                     assignment_mode=assignment_mode, center_update=center_update,
++                     refresh_time_s=refresh_time, total_refresh_time_s=cache.total_refresh_time_s,
++                     last_refresh_epoch=cache.last_refresh_epoch,
+                      gradient_checks=gradient_checks)
+         samples = []
+         for index in random.Random(args.seed + epoch).sample(range(len(dataset.domains)), 3):

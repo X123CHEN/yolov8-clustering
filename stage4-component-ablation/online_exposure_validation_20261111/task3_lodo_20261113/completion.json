@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "jobs": 6,
+  "complete_epoch_states": 600,
+  "all_primary_fold_deltas_positive": false,
+  "mean_primary_delta_pp": 1.5359034899197543,
+  "all_primary_selected_online_exposed": false,
+  "multi_seed_started": false,
+  "new_mechanisms_started": false
+}

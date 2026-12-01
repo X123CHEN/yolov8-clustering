@@ -1,0 +1,49 @@
+{
+  "complete": true,
+  "jobs": {
+    "T01_soft_fixed_tau025": {
+      "gpu": 4,
+      "screen": "unified_gpu4_20261024",
+      "phase": "complete",
+      "predecessor": null,
+      "worker_pid": 736508,
+      "updated_at": "2026-10-25T05:29:13.569751+08:00",
+      "epochs_completed": 100,
+      "child_pid": 892584,
+      "selected_epoch": 26
+    },
+    "T02_soft_fixed_adv2": {
+      "gpu": 5,
+      "screen": "unified_gpu5_20261024",
+      "phase": "complete",
+      "predecessor": null,
+      "worker_pid": 736511,
+      "updated_at": "2026-10-25T05:31:33.295034+08:00",
+      "epochs_completed": 100,
+      "child_pid": 893251,
+      "selected_epoch": 29
+    },
+    "T03_hard_online_interval10": {
+      "gpu": 4,
+      "screen": "unified_gpu4_20261024",
+      "phase": "complete",
+      "predecessor": "T01_soft_fixed_tau025",
+      "worker_pid": 894462,
+      "updated_at": "2026-10-25T19:26:13.169495+08:00",
+      "epochs_completed": 100,
+      "child_pid": 1075562,
+      "selected_epoch": 32
+    },
+    "T04_soft_online_dynamic_tau": {
+      "gpu": 5,
+      "screen": "unified_gpu5_20261024",
+      "phase": "complete",
+      "predecessor": "T02_soft_fixed_adv2",
+      "worker_pid": 895299,
+      "updated_at": "2026-10-26T04:09:26.592570+08:00",
+      "epochs_completed": 100,
+      "child_pid": 1177015,
+      "selected_epoch": 29
+    }
+  }
+}

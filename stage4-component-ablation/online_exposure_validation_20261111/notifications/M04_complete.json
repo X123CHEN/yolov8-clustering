@@ -1,0 +1,6 @@
+{
+  "returncode": 0,
+  "stdout": "Queued message 01a1cc73-59ba-7130-b3c3-60cfe4793133 for thread 01a1a5e5-e65f-7770-97c1-ea9bfc15230b.\n",
+  "stderr": "",
+  "message": "Online有效暴露验证后台通知。批次目录：/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111。先读项目AGENTS.md和本批实验计划.md、status.json。M04复现100轮、逐轮完整状态及源锁定A/B/100标准七域评估完成。核验reproductions/M04/checkpoint_selection.csv和evaluation_complete.json；继续已锁定其余实验，不按本组未见AP改队列。 用户已授权自动接续，100轮seed11，每轮完整训练状态保留；A为全程最低源验证loss，B为三次有效中心更新后再完成10轮的最低源验证loss，Fixed使用时间匹配窗口。仅启动前确认空闲的0/1/4/5，不抢占；FAB保持，未见AP不选权/调参，不删除权重。等待期间不轮询模型。"
+}

@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-05T17:19:58.776662+08:00",
+  "epochs": 50,
+  "feature_model": "detection_ema_student",
+  "feature_source_evidence": "resolved run config and unchanged archived execution path; first refresh geometry equals M02",
+  "center_update": "full K-means refit, no center smoothing branch",
+  "retained_raw_fit_exact_epochs": [
+    45
+  ],
+  "temperature": 111.03002952565828,
+  "target_rate": 1,
+  "refreshes": [
+    25,
+    35,
+    45
+  ],
+  "initial_targets_equal": true,
+  "first_refresh_geometry_equal_M02": true,
+  "gradient_probes_per_arm": 200,
+  "decision": "Continue original 100-epoch training and standard seven-domain evaluation."
+}

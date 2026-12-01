@@ -1,0 +1,60 @@
+{
+  "gpu_extractions": [
+    {
+      "gpu": 0,
+      "pid": 2768018,
+      "command": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "-u",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round18_matched035_roi_diagnosis_20261109/C05/extract_student_roi.py",
+        "--anchor",
+        "refresh035_before"
+      ],
+      "log": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round18_matched035_roi_diagnosis_20261109/logs/C05_refresh035.log",
+      "prelaunch": {
+        "gpu": [
+          "0",
+          "GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6",
+          "1",
+          "0"
+        ],
+        "applications": [],
+        "owners": []
+      }
+    },
+    {
+      "gpu": 1,
+      "pid": 2768011,
+      "command": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "-u",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round18_matched035_roi_diagnosis_20261109/C07/extract_student_roi.py",
+        "--anchor",
+        "refresh035_before"
+      ],
+      "log": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round18_matched035_roi_diagnosis_20261109/logs/C07_refresh035.log",
+      "prelaunch": {
+        "gpu": [
+          "1",
+          "GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c",
+          "1",
+          "0"
+        ],
+        "applications": [],
+        "owners": []
+      }
+    }
+  ],
+  "cpu_per_experiment": [
+    "prepare_prior.py",
+    "adapt_frozen_head.py --anchor refresh035_before"
+  ],
+  "root_analysis": [
+    "analyze_heads.py",
+    "analyze_probes.py",
+    "report.py"
+  ],
+  "python": "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+  "stats_python": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/.venv/bin/python",
+  "source_only": true
+}

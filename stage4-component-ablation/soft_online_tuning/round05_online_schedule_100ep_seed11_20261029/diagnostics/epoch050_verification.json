@@ -1,0 +1,66 @@
+{
+  "recorded_at": "2026-10-29T22:13:23.241164+08:00",
+  "scope": "first_50_completed_epochs",
+  "fixed_parity_first20": true,
+  "paired_parity_first25": true,
+  "runs": {
+    "T02": {
+      "best_epoch": 29,
+      "best_val_loss": 4.608939948992513,
+      "epoch50_val_loss": 4.712915427720726,
+      "epoch50_domain_det_gradient_ratio_percent": 0.13232253202260438
+    },
+    "T10": {
+      "best_epoch": 25,
+      "best_val_loss": 4.600684902775827,
+      "epoch50_val_loss": 4.736091979184941,
+      "epoch50_domain_det_gradient_ratio_percent": 0.06963071250693023
+    },
+    "T11": {
+      "best_epoch": 28,
+      "best_val_loss": 4.6056858498846465,
+      "epoch50_val_loss": 4.722376998345457,
+      "epoch50_domain_det_gradient_ratio_percent": 0.0791154040241401,
+      "refresh_epochs_before50": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        45
+      ],
+      "refresh_epochs_before_selected_checkpoint": [
+        20,
+        25
+      ],
+      "first_refresh": {
+        "completed_epochs": 20,
+        "hard_assignment_change_rate": 0.07141735991210171,
+        "soft_assignment_drift": 0.20927684009075165,
+        "mean_max_probability": 0.910984456539154,
+        "mean_entropy": 0.21636545658111572
+      }
+    },
+    "T12": {
+      "best_epoch": 27,
+      "best_val_loss": 4.60874473509477,
+      "epoch50_val_loss": 4.732417853034321,
+      "epoch50_domain_det_gradient_ratio_percent": 0.08971404741444639,
+      "refresh_epochs_before50": [
+        20,
+        30,
+        40
+      ],
+      "refresh_epochs_before_selected_checkpoint": [
+        20
+      ],
+      "first_refresh": {
+        "completed_epochs": 20,
+        "hard_assignment_change_rate": 0.07141735991210171,
+        "soft_assignment_drift": 0.20927684009075165,
+        "mean_max_probability": 0.910984456539154,
+        "mean_entropy": 0.21636545658111572
+      }
+    }
+  }
+}

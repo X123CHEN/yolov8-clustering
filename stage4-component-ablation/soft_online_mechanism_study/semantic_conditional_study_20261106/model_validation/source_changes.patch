@@ -1,0 +1,200 @@
+--- M04/component_config.py
++++ C01/component_config.py
+@@ -487,3 +487,5 @@
+                                'experiment': 'M01_student25_r050_fixedT'}})
+ EXPERIMENT_GROUPS['soft_online_mechanism_fixed_temperature'] = ['M02_ema25_r050_fixedT', 'M04_student25_r100_fixedT', 'M03_ema20_r050_fixedT', 'M01_student25_r050_fixedT']
+ RUN_QUEUES['soft_online_mechanism_fixed_temperature'] = [['M02_ema25_r050_fixedT'], ['M04_student25_r100_fixedT'], ['M03_ema20_r050_fixedT'], ['M01_student25_r050_fixedT']]
++
++EXPERIMENTS.update({'C01_online_class_conditional': {'epochs': 100, 'seed': 11, 'batch_size': 12, 'num_workers': 8, 'nominal_lr': 0.01, 'min_lr_ratio': 0.01, 'momentum': 0.937, 'weight_decay': 0.0005, 'critic_lr': 1e-05, 'critic_betas': [0.9, 0.999], 'gradient_clip': 2.0, 'detection_weight': 1.0, 'fab_weight': 0.3, 'soft_assignment': True, 'online_clustering': True, 'temperature_multiplier': 0.5, 'temperature_mode': 'fixed', 'gradient_probe_steps': [0, 265, 531, 796], 'online_warmup_epochs': 25, 'online_refresh_interval': 10, 'online_target_update_rate': 1.0, 'online_feature_model': 'student', 'title': 'M04加共享类别条件ROI域对抗', 'gpu': 5, 'domain_partition': 'latent', 'adversary': 'kway', 'fab': True, 'adversarial_weight': 0.029158658325890714, 'reference_experiment': 'M04_student25_r100_fixedT', 'change_summary': '仅增加共享类别条件ROI域对抗；原图像域对抗、FAB及刷新配置保留', 'hypothesis': '同类别域偏移具有类别依赖，条件ROI约束可能改善边缘对齐', 'primary_metric': 'all7_voc_map50', 'experiment': 'C01_online_class_conditional', 'conditional_enabled': True, 'conditional_adversarial_weight': 0.22017749279966878}, 'check_conditional_zero': {'epochs': 100, 'seed': 11, 'batch_size': 12, 'num_workers': 8, 'nominal_lr': 0.01, 'min_lr_ratio': 0.01, 'momentum': 0.937, 'weight_decay': 0.0005, 'critic_lr': 1e-05, 'critic_betas': [0.9, 0.999], 'gradient_clip': 2.0, 'detection_weight': 1.0, 'fab_weight': 0.3, 'soft_assignment': True, 'online_clustering': True, 'temperature_multiplier': 0.5, 'temperature_mode': 'fixed', 'gradient_probe_steps': [0, 265, 531, 796], 'online_warmup_epochs': 25, 'online_refresh_interval': 10, 'online_target_update_rate': 1.0, 'online_feature_model': 'student', 'title': 'M04加共享类别条件ROI域对抗', 'gpu': 5, 'domain_partition': 'latent', 'adversary': 'kway', 'fab': True, 'adversarial_weight': 0.029158658325890714, 'reference_experiment': 'M04_student25_r100_fixedT', 'change_summary': '仅增加共享类别条件ROI域对抗；原图像域对抗、FAB及刷新配置保留', 'hypothesis': '同类别域偏移具有类别依赖，条件ROI约束可能改善边缘对齐', 'primary_metric': 'all7_voc_map50', 'experiment': 'check_conditional_zero', 'conditional_enabled': True, 'conditional_adversarial_weight': 0.0}, 'check_m04_baseline': {'epochs': 100, 'seed': 11, 'batch_size': 12, 'num_workers': 8, 'nominal_lr': 0.01, 'min_lr_ratio': 0.01, 'momentum': 0.937, 'weight_decay': 0.0005, 'critic_lr': 1e-05, 'critic_betas': [0.9, 0.999], 'gradient_clip': 2.0, 'detection_weight': 1.0, 'fab_weight': 0.3, 'soft_assignment': True, 'online_clustering': True, 'temperature_multiplier': 0.5, 'temperature_mode': 'fixed', 'gradient_probe_steps': [0, 265, 531, 796], 'online_warmup_epochs': 25, 'online_refresh_interval': 10, 'online_target_update_rate': 1.0, 'online_feature_model': 'student', 'title': 'T15配方固定实际温度', 'gpu': 5, 'domain_partition': 'latent', 'adversary': 'kway', 'fab': True, 'adversarial_weight': 0.029158658325890714, 'reference_experiment': 'T15_soft_online_dynamic_warm25', 'change_summary': '仅temperature_mode: source_margin -> fixed；实际温度固定初始T0', 'hypothesis': '隔离刷新时温度重标定对软目标、对抗梯度及检测结果的作用', 'primary_metric': 'all7_voc_map50', 'experiment': 'check_m04_baseline', 'conditional_enabled': False, 'conditional_adversarial_weight': 0.0}})
+--- M04/new_experiments/component_ablation/training.py
++++ C01/new_experiments/component_ablation/training.py
+@@ -31,6 +31,7 @@
+     IndexedDomainDataset, indexed_domain_collate, DomainTargetCache,
+     soft_domain_loss, refresh_due)
+ 
++from new_experiments.component_ablation.class_conditional import ConditionalROIDiscriminator, conditional_roi_loss, mined_records
+ from component_config import DEFAULT_EXPERIMENT, EVALUATION, EXPERIMENTS, resolve
+ 
+ 
+@@ -130,6 +131,14 @@
+             init_weights(discriminator, 'xavier')
+         discriminators.append(discriminator)
+         critic_opts.append(torch.optim.Adam(discriminator.parameters(), lr=components['critic_lr'], betas=tuple(components['critic_betas'])))
++    conditional_enabled = components.get('conditional_enabled', False)
++    conditional_weight = components.get('conditional_adversarial_weight', 0.)
++    conditional_head, conditional_optimizer = None, None
++    if conditional_enabled:
++        with torch.random.fork_rng(devices=[0]):
++            torch.manual_seed(args.seed + 200)
++            conditional_head = ConditionalROIDiscriminator().cuda()
++        conditional_optimizer = torch.optim.Adam(conditional_head.parameters(), lr=components['critic_lr'], betas=tuple(components['critic_betas']))
+     pg0, pg1, pg2 = [], [], []
+     for _, module in model.named_modules():
+         if isinstance(getattr(module, 'bias', None), nn.Parameter):
+@@ -212,6 +221,13 @@
+                   cublas_workspace_config=os.environ.get('CUBLAS_WORKSPACE_CONFIG'),
+                   train_order='sorted canonical paths; generator seed+epoch; shared source lists',
+                   initialization_load_strategy='matching keys and shapes; complete backbone required')
++    config.update(conditional_enabled=conditional_enabled, conditional_adversarial_weight=conditional_weight,
++                  conditional_feature='feat3 GT ROI channel mean', conditional_head='concat GT onehot; 516-128-2 LeakyReLU shared MLP',
++                  conditional_reduction='mean ROI CE per image, mean across batch images, empty image contributes zero',
++                  conditional_head_parameters=sum(p.numel() for p in conditional_head.parameters()) if conditional_head is not None else 0,
++                  refresh_snapshots='full Student/EMA/discriminators/optimizers/RNG/cache before and after refresh')
++    config['trainable_parameters'] += config['conditional_head_parameters']
++    config['total_training_parameters'] += config['conditional_head_parameters']
+     if args.smoke_steps and not args.resume:
+         atomic_save({key: value.detach().cpu().clone() for key, value in model.state_dict().items()},
+                     save / 'initial_student.pt')
+@@ -227,6 +243,11 @@
+                     'warmup_epochs', 'refresh_interval', 'online_target_update_rate', 'online_feature_model', 'smoke_steps'):
+             if previous[key] != config[key]:
+                 raise ValueError(f'Resume config mismatch: {key}')
++        if previous.get('conditional_enabled', False) != conditional_enabled or previous.get('conditional_adversarial_weight', 0.) != conditional_weight:
++            raise ValueError('Resume conditional mechanism mismatch')
++        if conditional_enabled:
++            conditional_head.load_state_dict(state['conditional_head'])
++            conditional_optimizer.load_state_dict(state['conditional_optimizer'])
+         model.load_state_dict(state['model'])
+         ema.ema.load_state_dict(state['ema']); ema.updates = state['ema_updates']
+         optimizer.load_state_dict(state['optimizer'])
+@@ -254,6 +275,20 @@
+         torch.set_rng_state(state['torch_rng'].cpu())
+         torch.cuda.set_rng_state_all([value.cpu() for value in state['cuda_rng']])
+         np.random.set_state(state['numpy_rng']); random.setstate(state['python_rng'])
++    snapshot_root = save / 'refresh_snapshots'
++    snapshot_root.mkdir(exist_ok=True)
++    if cache is not None:
++        np.savez_compressed(snapshot_root / 'fixed_scaler.npz', mean=cache.mean, scale=cache.scale)
++    def refresh_snapshot(epoch, phase):
++        value = dict(epoch=epoch, phase=phase, model=model.state_dict(), ema=ema.ema.state_dict(), ema_updates=ema.updates,
++            optimizer=optimizer.state_dict(), discriminators=[d.state_dict() for d in discriminators],
++            critic_optimizers=[o.state_dict() for o in critic_opts], config=config, global_step=global_step,
++            conditional_head=conditional_head.state_dict() if conditional_enabled else None,
++            conditional_optimizer=conditional_optimizer.state_dict() if conditional_enabled else None,
++            latent_domain=cache.state_dict(), source_validation_loss=history.val_loss[-1] if history.val_loss else None,
++            best_val_loss=best, torch_rng=torch.get_rng_state(), cuda_rng=torch.cuda.get_rng_state_all(),
++            numpy_rng=np.random.get_state(), python_rng=random.getstate())
++        atomic_save(value, snapshot_root / f'epoch_{epoch:03d}_{phase}.pt')
+     epochs = args.smoke_epochs if args.smoke_steps else args.epochs
+     for epoch in range(starting_epoch, epochs):
+         refresh_time = 0.
+@@ -261,7 +296,12 @@
+                 components['online_refresh_interval'], cache.last_refresh_epoch)
+                 or (args.smoke_refresh and epoch == 0 and not args.resume)):
+             feature_model = ema.ema if components['online_feature_model'] == 'ema' else model
++            refresh_snapshot(epoch, 'before')
+             refresh_time = cache.refresh(feature_model, epoch, args.batch_size, args.num_workers)['refresh_time_s']
++            refresh_snapshot(epoch, 'after')
++            import shutil
++            shutil.copy2(cache.folder / 'current_style_features.npy', snapshot_root / f'epoch_{epoch:03d}_source_features.npy')
++            shutil.copy2(cache.folder / 'current_kmeans.npz', snapshot_root / f'epoch_{epoch:03d}_kmeans.npz')
+         started = time.time()
+         generator.manual_seed(args.seed + epoch)
+         dataset.base.epoch_now = epoch
+@@ -270,6 +310,8 @@
+         torch.cuda.reset_peak_memory_stats()
+         totals = dict(total=0., detection=0., adversarial=0., triplet=0., critic=0.)
+         images_seen, steps, anchors = 0, 0, 0
++        conditional_loss_sum, conditional_rois = 0., 0
++        conditional_class_counts = [0] * 4
+         domain_images = [0] * len(names)
+         discriminator_updates = [0] * len(discriminators)
+         confusion = torch.zeros(len(names), len(names), dtype=torch.long, device='cuda')
+@@ -287,6 +329,9 @@
+             if kway:
+                 discriminators[0].train().requires_grad_(True)
+                 critic_opts[0].zero_grad(set_to_none=True)
++            if conditional_enabled:
++                conditional_head.train()
++                conditional_optimizer.zero_grad(set_to_none=True)
+             outputs = model(images)
+             detection = loss_fn(outputs[:5], targets)
+             adversarial = outputs[5].sum() * 0
+@@ -316,11 +361,28 @@
+                         adversarial = adversarial + (prediction - 1).square().flatten(1).mean(1).sum() / n
+             if use_fab:
+                 triplet, valid_anchors = domain_triplet(outputs, targets, domains, len(names))
++            conditional = outputs[5].sum() * 0
++            conditional_stats = dict(rois=0, class_counts=[0]*4)
++            if conditional_enabled and conditional_weight > 0:
++                conditional, conditional_stats = conditional_roi_loss(conditional_head, outputs[5], targets, adv_targets, grl_coeff)
+             total = components['detection_weight'] * detection + domain_weight * adversarial + triplet_weight * triplet
++            if conditional_enabled and conditional_weight > 0:
++                total = total + conditional_weight * conditional
++            conditional_loss_sum += float(conditional.detach()) * n
++            conditional_rois += conditional_stats['rois']
++            conditional_class_counts = [a+b for a,b in zip(conditional_class_counts, conditional_stats['class_counts'])]
++            if steps == 0 and (refresh_time > 0 or args.smoke_steps):
++                record = dict(epoch=epoch+1, refresh_epoch=cache.last_refresh_epoch, image_indices=image_indices.tolist(),
++                    targets=targets.detach().cpu().tolist(), initial_domains=domains.cpu().tolist(),
++                    online_hard=adv_hard.cpu().tolist(), online_soft=adv_targets.detach().cpu().tolist(), scales={})
++                for layer, feature in [('feat3', outputs[5]), ('feat2', outputs[6])]:
++                    record['scales'][layer] = dict(actual_initial_pools=mined_records(feature, targets, domains),
++                        hypothetical_online_pools=mined_records(feature, targets, adv_hard))
++                atomic_json(snapshot_root / f'epoch_{epoch+1:03d}_first_batch_triplets.json', record)
+             if (steps < 3 if args.smoke_steps else steps in components['gradient_probe_steps']):
+                 norms = {}
+                 gradients = {}
+-                for key, value in [('detection', detection), ('fab', triplet_weight * triplet), ('domain', domain_weight * adversarial)]:
++                for key, value in [('detection', detection), ('fab', triplet_weight * triplet), ('domain', domain_weight * adversarial), ('conditional', conditional_weight * conditional)]:
+                     gradient = torch.autograd.grad(value, outputs[5], retain_graph=True, allow_unused=True)[0]
+                     norms[key] = float(gradient.norm()) if gradient is not None else 0.
+                     gradients[key] = gradient
+@@ -329,6 +391,9 @@
+                 if norms['domain'] > 0 and norms['detection'] > 0:
+                     norms['domain_det_cosine'] = float((gradients['domain'] * gradients['detection']).sum() /
+                         (norms['domain'] * norms['detection']))
++                for left, right in [('conditional','detection'), ('conditional','domain'), ('conditional','fab')]:
++                    if norms[left] > 0 and norms[right] > 0:
++                        norms[left+'_'+right+'_cosine'] = float((gradients[left]*gradients[right]).sum()/(norms[left]*norms[right]))
+                 del gradients
+                 gradient_checks.append(norms)
+                 with (save / 'gradient_checks.jsonl').open('a') as stream: stream.write(json.dumps(norms) + '\n')
+@@ -339,6 +404,8 @@
+             if kway:
+                 critic_opts[0].step()
+                 discriminator_updates[0] += 1
++            if conditional_enabled:
++                conditional_optimizer.step()
+             ema.update(model)
+             critic = float(adversarial.detach()) if kway else 0.
+             if not kway:
+@@ -390,7 +457,8 @@
+             raise RuntimeError('Incomplete validation traversal')
+         val_loss = val_total / val_count
+         val_time = time.time() - val_started
+-        if val_loss < best:
++        selected_as_best = val_loss < best
++        if selected_as_best:
+             best = val_loss
+             atomic_save(ema.ema.state_dict(), save / 'best_epoch_weights.pth')
+             atomic_json(save / 'best_checkpoint.json', dict(epoch=epoch + 1, val_loss=val_loss,
+@@ -425,6 +493,8 @@
+             country = Path(path).parent.parent.name
+             samples.append(dict(image_id=Path(path).stem, path=path, country=country, domain_id=owners[path]))
+         audit['label_samples'] = samples
++        audit.update(conditional_loss=conditional_loss_sum/images_seen, conditional_weight=conditional_weight,
++                     conditional_rois=conditional_rois, conditional_class_counts=conditional_class_counts)
+         if kway:
+             recalls = confusion.diag().float() / confusion.sum(1).clamp_min(1)
+             audit.update(domain_confusion=confusion.cpu().tolist(), per_domain_recall=recalls.cpu().tolist(),
+@@ -439,12 +509,18 @@
+         print('EPOCH_COMPLETE ' + json.dumps(dict(**audit, val_loss=val_loss, best_val_loss=best)), flush=True)
+         # Keep optimizer/EMA/discriminator state so interrupted runs can be resumed faithfully.
+         atomic_save(dict(epoch=epoch + 1, model=model.state_dict(), ema=ema.ema.state_dict(), ema_updates=ema.updates,
+-                         optimizer=optimizer.state_dict(), discriminators=[d.state_dict() for d in discriminators],
++                         optimizer=optimizer.state_dict(),
++                         conditional_head=conditional_head.state_dict() if conditional_enabled else None,
++                         conditional_optimizer=conditional_optimizer.state_dict() if conditional_enabled else None,
++                         discriminators=[d.state_dict() for d in discriminators],
+                          critic_optimizers=[o.state_dict() for o in critic_opts], best_val_loss=best, config=config,
+                          torch_rng=torch.get_rng_state(), cuda_rng=torch.cuda.get_rng_state_all(),
+                          numpy_rng=np.random.get_state(), python_rng=random.getstate(), global_step=global_step,
+                          latent_domain=cache.state_dict() if cache else None,
+                          scheduler=dict(kind='cos', epochs=args.epochs, lr=lr, min_lr=min_lr)), save / 'training_state.pt')
++        if selected_as_best:
++            import shutil
++            shutil.copy2(save / 'training_state.pt', save / 'best_training_state.pt')
+     history.writer.close()
+     atomic_json(save / 'completion.json', dict(epochs_completed=epochs, smoke_test=bool(args.smoke_steps), best_val_loss=best))
+ 

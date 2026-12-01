@@ -1,0 +1,998 @@
+{
+  "logs/Style/260711/best_epoch_weights.pth": [
+    "yolo.py"
+  ],
+  "model_data/yolov8_s.pth": [
+    "stage3-soft-online/soft_online_100ep_seed11_20261016_175055/run_manifest.json"
+  ],
+  "stage3-soft-online/soft_online_100ep_seed11_20261016_175055/B_soft_fixed/best_epoch_weights.pth": [
+    "stage3-soft-online/soft_online_100ep_seed11_20261016_175055/B_soft_fixed/testing/evaluation_config.json"
+  ],
+  "stage3-soft-online/soft_online_100ep_seed11_20261016_175055/A_hard_fixed/best_epoch_weights.pth": [
+    "stage3-soft-online/soft_online_100ep_seed11_20261016_175055/audits/reproducibility_20261017/evaluation_config_differences.json"
+  ],
+  "stage3-soft-online/soft_online_100ep_seed11_20261016_175055/C_hard_online/best_epoch_weights.pth": [
+    "stage3-soft-online/soft_online_100ep_seed11_20261016_175055/C_hard_online/testing/evaluation_config.json"
+  ],
+  "stage3-soft-online/soft_online_100ep_seed11_20261016_175055/D_soft_online/best_epoch_weights.pth": [
+    "stage3-soft-online/soft_online_100ep_seed11_20261016_175055/D_soft_online/testing/evaluation_config.json"
+  ],
+  "stage3-soft-online/originalD_dualEMA_100ep_seed11_20261017_165229/F_original_D_center_teacher_EMA/best_epoch_weights.pth": [
+    "stage3-soft-online/originalD_dualEMA_100ep_seed11_20261017_165229/F_original_D_center_teacher_EMA/testing/evaluation_config.json"
+  ],
+  "stage3-soft-online/originalD_dualEMA_100ep_seed11_20261017_165229/E_original_D/best_epoch_weights.pth": [
+    "stage3-soft-online/originalD_dualEMA_100ep_seed11_20261017_165229/E_original_D/testing/evaluation_config.json"
+  ],
+  "historical-replays/original_backend_100ep_seed11_20261020_111534/s2_latent_kway_unique/04_latent_kway_unique/best_epoch_weights.pth": [
+    "historical-replays/original_backend_100ep_seed11_20261020_111534/s2_latent_kway_unique/04_latent_kway_unique/testing/evaluation_config.json"
+  ],
+  "historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/latent_unique/best_epoch_weights.pth": [
+    "historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/latent_unique/testing/evaluation_config.json"
+  ],
+  "stage1-latent-domain/comparison_20261005_100ep/latent_unique/best_epoch_weights.pth": [
+    "historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/checks/evaluation/evaluation_config.json"
+  ],
+  "historical-replays/original_backend_100ep_seed11_20261020_111534/s3_soft_fixed/B_soft_fixed/best_epoch_weights.pth": [
+    "historical-replays/original_backend_100ep_seed11_20261020_111534/s3_soft_fixed/B_soft_fixed/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M04_student25_r100_fixedT/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/M04/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round12_ema_smoothing_100ep_seed11_20261103/T29_soft_online_ema_target050_warm25/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/T29/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/C02_online_unconditional_roi/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/C02/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05_online_roi_grl_warm25/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/C05/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/T19_soft_online_dynamic_target050/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/T19/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/T10_soft_online_adv2/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/T10/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/T02_soft_fixed_adv2/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/T02/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/T05_hard_fixed_adv2/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/T05/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105/M06_ema25_r100_fixedT/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/M06/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M02_ema25_r050_fixedT/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/M02/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M01_student25_r050_fixedT/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/M01/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07_online_roi_local_grl_warm25/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/C07/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105/M05_student25_r100_fixedT_center050/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/M05/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round10_hard_online_100ep_seed11_20261101/T25_hard_online_ema_warm20/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/T25/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/C10/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/C01/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/C08_online_background_style/last_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/epoch100_retest/C08/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/epoch100_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/epochs/epoch_025.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/project/model_data/yolov8_s.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/run_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/evaluation_epoch_025_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/evaluation_epoch_025/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/evaluation_epoch_055_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/evaluation_epoch_100_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/evaluation_epoch_100/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/M04_student25_r100_fixedT/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/M04_student25_r100_fixedT/epoch100_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/M04_student25_r100_fixedT/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/M04_student25_r100_fixedT/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/M04_student25_r100_fixedT/epochs/epoch_025.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/M04_student25_r100_fixedT/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/M04_student25_r100_fixedT/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/M04_student25_r100_fixedT/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/M04_student25_r100_fixedT/evaluation_epoch_025_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/M04_student25_r100_fixedT/evaluation_epoch_025/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/M04_student25_r100_fixedT/evaluation_epoch_055_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/M04_student25_r100_fixedT/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/M04_student25_r100_fixedT/evaluation_epoch_100_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/M04_student25_r100_fixedT/evaluation_epoch_100/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/epoch100_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/epochs/epoch_027.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/project/model_data/yolov8_s.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/run_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/evaluation_epoch_027_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/evaluation_epoch_027/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/evaluation_epoch_055_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/evaluation_epoch_100_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/evaluation_epoch_100/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/epoch100_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/epochs/epoch_025.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/evaluation_epoch_025_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/evaluation_epoch_025/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/evaluation_epoch_055_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/evaluation_epoch_100_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/evaluation_epoch_100/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/epoch100_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/epochs/epoch_029.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/project/model_data/yolov8_s.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/run_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/evaluation_epoch_055_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/evaluation_epoch_029_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/evaluation_epoch_029/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/evaluation_epoch_100_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/evaluation_epoch_100/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/epoch100_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/epochs/epoch_021.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/evaluation_epoch_021_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/evaluation_epoch_021/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/evaluation_epoch_055_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/evaluation_epoch_100_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/evaluation_epoch_100/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M04/M04_student25_r100_fixedT/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M04/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M04/M04_student25_r100_fixedT/epochs/epoch_031.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M04/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M04/M04_student25_r100_fixedT/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M04/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M04/M04_student25_r100_fixedT/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M04/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M04/evaluation_epoch_055_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M04/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M04/evaluation_epoch_031_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M04/evaluation_epoch_031/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/T29_soft_online_ema_target050_warm25/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/T29_soft_online_ema_target050_warm25/epochs/epoch_028.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/T29_soft_online_ema_target050_warm25/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/T29_soft_online_ema_target050_warm25/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/evaluation_epoch_055_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/evaluation_epoch_028_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/evaluation_epoch_028/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/T19_soft_online_dynamic_target050/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/T19_soft_online_dynamic_target050/epochs/epoch_028.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/T19_soft_online_dynamic_target050/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/T19_soft_online_dynamic_target050/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/evaluation_epoch_055_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/evaluation_epoch_028_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/evaluation_epoch_028/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T10/T10_soft_online_adv2/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T10/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T10/T10_soft_online_adv2/epochs/epoch_025.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T10/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T10/T10_soft_online_adv2/epochs/epoch_030.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T10/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T10/T10_soft_online_adv2/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T10/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T10/evaluation_epoch_025_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T10/evaluation_epoch_025/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T10/evaluation_epoch_030_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T10/evaluation_epoch_030/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/T02_soft_fixed_adv2/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/T02_soft_fixed_adv2/epochs/epoch_029.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/T02_soft_fixed_adv2/epochs/epoch_030.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/T02_soft_fixed_adv2/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/T02_soft_fixed_adv2/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/evaluation_epoch_055_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/evaluation_epoch_029_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/evaluation_epoch_029/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/evaluation_epoch_050_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/evaluation_epoch_050/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/evaluation_epoch_030_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/evaluation_epoch_030/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T05/T05_hard_fixed_adv2/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T05/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T05/T05_hard_fixed_adv2/epochs/epoch_029.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T05/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T05/T05_hard_fixed_adv2/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T05/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T05/evaluation_epoch_029_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T05/evaluation_epoch_029/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T05/evaluation_epoch_050_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T05/evaluation_epoch_050/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M06/M06_ema25_r100_fixedT/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M06/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M06/M06_ema25_r100_fixedT/epochs/epoch_028.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M06/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M06/M06_ema25_r100_fixedT/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M06/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M06/M06_ema25_r100_fixedT/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M06/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M06/evaluation_epoch_055_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M06/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M06/evaluation_epoch_028_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M06/evaluation_epoch_028/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M02/M02_ema25_r050_fixedT/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M02/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M02/M02_ema25_r050_fixedT/epochs/epoch_032.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M02/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M02/M02_ema25_r050_fixedT/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M02/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M02/M02_ema25_r050_fixedT/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M02/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M02/evaluation_epoch_032_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M02/evaluation_epoch_032/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M02/evaluation_epoch_055_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M02/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/M01_student25_r050_fixedT/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/M01_student25_r050_fixedT/epochs/epoch_027.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/M01_student25_r050_fixedT/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/M01_student25_r050_fixedT/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/evaluation_epoch_027_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/evaluation_epoch_027/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/evaluation_epoch_055_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M05/M05_student25_r100_fixedT_center050/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M05/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M05/M05_student25_r100_fixedT_center050/epochs/epoch_028.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M05/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M05/M05_student25_r100_fixedT_center050/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M05/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M05/M05_student25_r100_fixedT_center050/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M05/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M05/evaluation_epoch_055_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M05/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M05/evaluation_epoch_028_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/M05/evaluation_epoch_028/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T25/T25_hard_online_ema_warm20/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T25/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T25/T25_hard_online_ema_warm20/epochs/epoch_029.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T25/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T25/T25_hard_online_ema_warm20/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T25/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T25/evaluation_epoch_029_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T25/evaluation_epoch_029/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T25/evaluation_epoch_050_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/T25/evaluation_epoch_050/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/C08/C08_online_background_style/epochs/epoch_050.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/C08/epoch050_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/C08/C08_online_background_style/epochs/epoch_028.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/C08/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/C08/C08_online_background_style/epochs/epoch_055.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/C08/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/C08/C08_online_background_style/epochs/epoch_100.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/C08/completion_audit.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/reproductions/C08/evaluation_epoch_055_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/C08/evaluation_epoch_055/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/C08_online_background_style/best_epoch_weights.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/reproductions/C08/evaluation_epoch_028/reused_evaluation.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/refresh_snapshots/epoch_055_before.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/launches/history_B_C10.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/C02_online_unconditional_roi/refresh_snapshots/epoch_055_before.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/launches/history_B_C02.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07_online_roi_local_grl_warm25/refresh_snapshots/epoch_055_before.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/launches/history_B_C07.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/C08_online_background_style/refresh_snapshots/epoch_055_before.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/launches/history_B_C08.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_055_before.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/launches/history_B_C01.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05_online_roi_grl_warm25/refresh_snapshots/epoch_055_before.pt": [
+    "stage4-component-ablation/online_exposure_validation_20261111/launches/history_B_C05.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/history_recovery/C02/protocol_B_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/history_recovery/C02/protocol_B/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/history_recovery/C05/protocol_B_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/history_recovery/C05/protocol_B/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/history_recovery/C07/protocol_B_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/history_recovery/C07/protocol_B/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/history_recovery/C10/protocol_B_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/history_recovery/C10/protocol_B/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/history_recovery/C01/protocol_B_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/history_recovery/C01/protocol_B/evaluation_config.json"
+  ],
+  "stage4-component-ablation/online_exposure_validation_20261111/history_recovery/C08/protocol_B_selected_ema.pth": [
+    "stage4-component-ablation/online_exposure_validation_20261111/history_recovery/C08/protocol_B/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_replay_100ep_seed11_20261019_233639/03_latent_kway_soft_fixed/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_replay_100ep_seed11_20261019_233639/03_latent_kway_soft_fixed/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/controlled_100ep_seed11_20261018_171850/03_latent_kway_soft_fixed/best_epoch_weights.pth": [
+    "stage4-component-ablation/unified_soft_online_100ep_seed11_20261022_run1/run_manifest.json"
+  ],
+  "stage4-component-ablation/unified_soft_online_100ep_seed11_20261022_run1/B_soft_fixed/best_epoch_weights.pth": [
+    "stage4-component-ablation/unified_soft_online_100ep_seed11_20261022_run1/B_soft_fixed/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/unified_soft_online_100ep_seed11_20261022_run1/C_hard_online/best_epoch_weights.pth": [
+    "stage4-component-ablation/unified_soft_online_100ep_seed11_20261022_run1/C_hard_online/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/unified_soft_online_100ep_seed11_20261022_run1/A_hard_fixed/best_epoch_weights.pth": [
+    "stage4-component-ablation/unified_soft_online_100ep_seed11_20261022_run1/A_hard_fixed/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/unified_soft_online_100ep_seed11_20261022_run1/checks/warmup/B_soft_fixed/best_epoch_weights.pth": [
+    "stage4-component-ablation/unified_soft_online_100ep_seed11_20261022_run1/checks/standard_evaluation/evaluation_config.json"
+  ],
+  "stage4-component-ablation/unified_soft_online_100ep_seed11_20261022_run1/D_soft_online/best_epoch_weights.pth": [
+    "stage4-component-ablation/unified_soft_online_100ep_seed11_20261022_run1/D_soft_online/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round01_soft_centers_100ep_seed11_20261115/J02_student_r050_soft_centers/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/status.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round05_center_entropy_100ep_seed11_20261118/J19_ema_centerT075/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round05_center_entropy_100ep_seed11_20261118/J19_ema_centerT075/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round05_center_entropy_100ep_seed11_20261118/J20_ema_centerT125/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round05_center_entropy_100ep_seed11_20261118/J20_ema_centerT125/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round05_center_entropy_100ep_seed11_20261118/J17_student_centerT075/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round05_center_entropy_100ep_seed11_20261118/J17_student_centerT075/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round05_center_entropy_100ep_seed11_20261118/J18_student_centerT125/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round05_center_entropy_100ep_seed11_20261118/J18_student_centerT125/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round04_refresh_timing_100ep_seed11_20261117/J14_student_r050_warm23/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round04_refresh_timing_100ep_seed11_20261117/J14_student_r050_warm23/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round04_refresh_timing_100ep_seed11_20261117/J16_ema_r050_warm23/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round04_refresh_timing_100ep_seed11_20261117/J16_ema_r050_warm23/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round04_refresh_timing_100ep_seed11_20261117/J15_ema_r050_warm20/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round04_refresh_timing_100ep_seed11_20261117/J15_ema_r050_warm20/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round04_refresh_timing_100ep_seed11_20261117/J13_student_r050_warm20/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round04_refresh_timing_100ep_seed11_20261117/J13_student_r050_warm20/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round01_soft_centers_100ep_seed11_20261115/J01_student_r100_soft_centers/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round01_soft_centers_100ep_seed11_20261115/J01_student_r100_soft_centers/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round01_soft_centers_100ep_seed11_20261115/J03_ema_r100_soft_centers/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round01_soft_centers_100ep_seed11_20261115/J03_ema_r100_soft_centers/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round01_soft_centers_100ep_seed11_20261115/J04_ema_r050_soft_centers/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round01_soft_centers_100ep_seed11_20261115/J04_ema_r050_soft_centers/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round03_adversarial_strength_100ep_seed11_20261117/J10_student_r050_adv25/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round03_adversarial_strength_100ep_seed11_20261117/J10_student_r050_adv25/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round03_adversarial_strength_100ep_seed11_20261117/J12_ema_r050_adv25/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round03_adversarial_strength_100ep_seed11_20261117/J12_ema_r050_adv25/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round03_adversarial_strength_100ep_seed11_20261117/J11_ema_r050_adv15/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round03_adversarial_strength_100ep_seed11_20261117/J11_ema_r050_adv15/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round03_adversarial_strength_100ep_seed11_20261117/J09_student_r050_adv15/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round03_adversarial_strength_100ep_seed11_20261117/J09_student_r050_adv15/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round02_target_rate_100ep_seed11_20261116/J05_student_r025_soft_centers/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round02_target_rate_100ep_seed11_20261116/J05_student_r025_soft_centers/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round02_target_rate_100ep_seed11_20261116/J06_student_r075_soft_centers/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round02_target_rate_100ep_seed11_20261116/J06_student_r075_soft_centers/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round02_target_rate_100ep_seed11_20261116/J08_ema_r075_soft_centers/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round02_target_rate_100ep_seed11_20261116/J08_ema_r075_soft_centers/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_joint_optimization_20261115/round02_target_rate_100ep_seed11_20261116/J07_ema_r025_soft_centers/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_joint_optimization_20261115/round02_target_rate_100ep_seed11_20261116/J07_ema_r025_soft_centers/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/controlled_100ep_seed11_20261018_171850/02_latent_kway_hard/best_epoch_weights.pth": [
+    "stage4-component-ablation/controlled_100ep_seed11_20261018_171850/02_latent_kway_hard/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/controlled_100ep_seed11_20261018_171850/00_detector_only/best_epoch_weights.pth": [
+    "stage4-component-ablation/controlled_100ep_seed11_20261018_171850/00_detector_only/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/controlled_100ep_seed11_20261018_171850/01_latent_multi_unique/best_epoch_weights.pth": [
+    "stage4-component-ablation/controlled_100ep_seed11_20261018_171850/01_latent_multi_unique/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/T22_soft_online_dynamic_adv25/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/T22_soft_online_dynamic_adv25/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/T19_soft_online_dynamic_target050/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/T19_soft_online_dynamic_target050/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/T21_soft_online_dynamic_adv15/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/T21_soft_online_dynamic_adv15/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/T20_soft_online_dynamic_target075/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/T20_soft_online_dynamic_target075/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round08_ema_schedule_100ep_seed11_20261031/T18_soft_online_dynamic_ema_interval5/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round08_ema_schedule_100ep_seed11_20261031/T18_soft_online_dynamic_ema_interval5/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round08_ema_schedule_100ep_seed11_20261031/T17_soft_online_dynamic_ema_warm25/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round08_ema_schedule_100ep_seed11_20261031/T17_soft_online_dynamic_ema_warm25/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round12_ema_smoothing_100ep_seed11_20261103/T29_soft_online_ema_target050_warm25/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round12_ema_smoothing_100ep_seed11_20261103/T29_soft_online_ema_target050_warm25/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round12_ema_smoothing_100ep_seed11_20261103/T30_soft_online_ema_target050_warm20/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round12_ema_smoothing_100ep_seed11_20261103/T30_soft_online_ema_target050_warm20/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round03_local_strength_100ep_seed11_20261027/T08_soft_fixed_adv25/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round03_local_strength_100ep_seed11_20261027/T08_soft_fixed_adv25/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round03_local_strength_100ep_seed11_20261027/T07_soft_fixed_adv15/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round03_local_strength_100ep_seed11_20261027/T07_soft_fixed_adv15/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round14_smoothed_strength_100ep_seed11_20261103/T33_soft_online_student_target050_adv15/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round14_smoothed_strength_100ep_seed11_20261103/T33_soft_online_student_target050_adv15/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round14_smoothed_strength_100ep_seed11_20261103/T34_soft_online_ema_target050_adv15/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round14_smoothed_strength_100ep_seed11_20261103/T34_soft_online_ema_target050_adv15/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round10_hard_online_100ep_seed11_20261101/T24_hard_online_student_warm25/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round10_hard_online_100ep_seed11_20261101/T24_hard_online_student_warm25/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round10_hard_online_100ep_seed11_20261101/T26_hard_online_ema_warm25/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round10_hard_online_100ep_seed11_20261101/T26_hard_online_ema_warm25/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round10_hard_online_100ep_seed11_20261101/T25_hard_online_ema_warm20/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round10_hard_online_100ep_seed11_20261101/T25_hard_online_ema_warm20/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round10_hard_online_100ep_seed11_20261101/T23_hard_online_student_warm20/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round10_hard_online_100ep_seed11_20261101/T23_hard_online_student_warm20/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round05_online_schedule_100ep_seed11_20261029/T12_soft_online_adv2_warm20_interval10/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round05_online_schedule_100ep_seed11_20261029/T12_soft_online_adv2_warm20_interval10/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round05_online_schedule_100ep_seed11_20261029/T11_soft_online_adv2_warm20/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round05_online_schedule_100ep_seed11_20261029/T11_soft_online_adv2_warm20/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round15_temperature_pairs_100ep_seed11_20261104/T35_soft_fixed_adv2_tau0375/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round15_temperature_pairs_100ep_seed11_20261104/T35_soft_fixed_adv2_tau0375/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round15_temperature_pairs_100ep_seed11_20261104/T36_soft_online_target050_tau0375/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round15_temperature_pairs_100ep_seed11_20261104/T36_soft_online_target050_tau0375/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round15_temperature_pairs_100ep_seed11_20261104/T37_soft_online_target050_tau0625/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round15_temperature_pairs_100ep_seed11_20261104/T37_soft_online_target050_tau0625/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round06_online_targets_100ep_seed11_20261030/T13_soft_online_adv2_warm20_interval10_dynamic_tau/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round06_online_targets_100ep_seed11_20261030/T13_soft_online_adv2_warm20_interval10_dynamic_tau/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round06_online_targets_100ep_seed11_20261030/T14_soft_online_adv2_warm20_interval10_target025/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round06_online_targets_100ep_seed11_20261030/T14_soft_online_adv2_warm20_interval10_target025/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/inputs/model_data/yolov8_s.pth": [
+    "stage4-component-ablation/soft_online_tuning/inputs/input_sources.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/T09_soft_fixed_adv2_tau0625/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/T09_soft_fixed_adv2_tau0625/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/T10_soft_online_adv2/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/T10_soft_online_adv2/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/T05_hard_fixed_adv2/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/T05_hard_fixed_adv2/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/T06_soft_fixed_adv3/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/T06_soft_fixed_adv3/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/T01_soft_fixed_tau025/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/T01_soft_fixed_tau025/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/T02_soft_fixed_adv2/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/T02_soft_fixed_adv2/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/T03_hard_online_interval10/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/T03_hard_online_interval10/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/T04_soft_online_dynamic_tau/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/T04_soft_online_dynamic_tau/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round13_refresh_timing_100ep_seed11_20261103/T31_soft_online_student_target050_warm23/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round13_refresh_timing_100ep_seed11_20261103/T31_soft_online_student_target050_warm23/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round13_refresh_timing_100ep_seed11_20261103/T32_soft_online_ema_target050_warm23/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round13_refresh_timing_100ep_seed11_20261103/T32_soft_online_ema_target050_warm23/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round11_rate_schedule_100ep_seed11_20261102/T28_soft_online_dynamic_target050_warm20/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round11_rate_schedule_100ep_seed11_20261102/T28_soft_online_dynamic_target050_warm20/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round11_rate_schedule_100ep_seed11_20261102/T27_soft_online_dynamic_target025_warm25/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round11_rate_schedule_100ep_seed11_20261102/T27_soft_online_dynamic_target025_warm25/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round07_feature_stability_100ep_seed11_20261030/T16_soft_online_dynamic_ema/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round07_feature_stability_100ep_seed11_20261030/T16_soft_online_dynamic_ema/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round07_feature_stability_100ep_seed11_20261030/T15_soft_online_dynamic_warm25/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_tuning/round07_feature_stability_100ep_seed11_20261030/T15_soft_online_dynamic_warm25/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/unified_hard_100ep_seed11_20261021_121703/00_detector_only/best_epoch_weights.pth": [
+    "stage4-component-ablation/unified_hard_100ep_seed11_20261021_121703/00_detector_only/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/unified_hard_100ep_seed11_20261021_121703/02_latent_multi_unique/best_epoch_weights.pth": [
+    "stage4-component-ablation/unified_hard_100ep_seed11_20261021_121703/02_latent_multi_unique/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/unified_hard_100ep_seed11_20261021_121703/03_latent_kway_hard/best_epoch_weights.pth": [
+    "stage4-component-ablation/unified_hard_100ep_seed11_20261021_121703/03_latent_kway_hard/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/unified_hard_100ep_seed11_20261021_121703/checks/unified/00_detector_only/best_epoch_weights.pth": [
+    "stage4-component-ablation/unified_hard_100ep_seed11_20261021_121703/checks/standard_evaluation/evaluation_config.json"
+  ],
+  "stage4-component-ablation/unified_hard_100ep_seed11_20261021_121703/01_country_multi_unique/best_epoch_weights.pth": [
+    "stage4-component-ablation/unified_hard_100ep_seed11_20261021_121703/01_country_multi_unique/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05_online_roi_grl_warm25/refresh_snapshots/epoch_025_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round16_roi_onset_decomposition_20261108/diagnosis_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M04_student25_r100_fixedT/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/results/probes/M04/completion.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/results/probes/C01/completion.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_025_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_025_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_035_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_035_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_045_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_045_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_055_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_065_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_065_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_075_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_075_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_085_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_085_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_095_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_095_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/final_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/checks/final_weight/C01_online_class_conditional/training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/condition_usage_audit/implementation_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/best_training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/condition_usage_audit/selected_best/summary.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/C09_online_background_image_head_prestep/best_training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round25_augmentation_target_consistency_20261110/C09/completion.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/C08_online_background_style/best_training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round25_augmentation_target_consistency_20261110/C08/completion.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/C08_online_background_style/refresh_snapshots/epoch_025_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round21_background_gradient_scope_diagnosis_20261109/refresh025_after/completion.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/refresh_snapshots/epoch_026_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round30_backbone_BN_style_drift_20261110/diagnosis_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/refresh_snapshots/epoch_027_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round30_backbone_BN_style_drift_20261110/diagnosis_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05_online_roi_grl_warm25/refresh_snapshots/epoch_035_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round18_matched035_roi_diagnosis_20261109/C05/diagnosis_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07_online_roi_local_grl_warm25/refresh_snapshots/epoch_035_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round18_matched035_roi_diagnosis_20261109/C07/diagnosis_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05_online_roi_grl_warm25/best_training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/selected_head_audit/diagnosis_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05_online_roi_grl_warm25/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/results/probes/C05/completion.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05_online_roi_grl_warm25/refresh_snapshots/epoch_025_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05_online_roi_grl_warm25/refresh_snapshots/epoch_035_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05_online_roi_grl_warm25/refresh_snapshots/epoch_045_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05_online_roi_grl_warm25/refresh_snapshots/epoch_045_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round09_fixed_roi_target_100ep_seed11_20261107/C03_online_fixed_roi_target/refresh_snapshots/epoch_025_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C03/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round09_fixed_roi_target_100ep_seed11_20261107/C03_online_fixed_roi_target/refresh_snapshots/epoch_025_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C03/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round09_fixed_roi_target_100ep_seed11_20261107/C03_online_fixed_roi_target/refresh_snapshots/epoch_035_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C03/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round09_fixed_roi_target_100ep_seed11_20261107/C03_online_fixed_roi_target/refresh_snapshots/epoch_035_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C03/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round09_fixed_roi_target_100ep_seed11_20261107/C03_online_fixed_roi_target/refresh_snapshots/epoch_045_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C03/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round09_fixed_roi_target_100ep_seed11_20261107/C03_online_fixed_roi_target/refresh_snapshots/epoch_045_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C03/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/C02_online_unconditional_roi/refresh_snapshots/epoch_025_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C02/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/C02_online_unconditional_roi/refresh_snapshots/epoch_025_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C02/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/C02_online_unconditional_roi/refresh_snapshots/epoch_035_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C02/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/C02_online_unconditional_roi/refresh_snapshots/epoch_035_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C02/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/C02_online_unconditional_roi/refresh_snapshots/epoch_045_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C02/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/C02_online_unconditional_roi/refresh_snapshots/epoch_045_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C02/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/C04_online_roi_head_prestep/refresh_snapshots/epoch_025_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C04/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/C04_online_roi_head_prestep/refresh_snapshots/epoch_025_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C04/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/C04_online_roi_head_prestep/refresh_snapshots/epoch_035_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C04/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/C04_online_roi_head_prestep/refresh_snapshots/epoch_035_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C04/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/C04_online_roi_head_prestep/refresh_snapshots/epoch_045_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C04/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/C04_online_roi_head_prestep/refresh_snapshots/epoch_045_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C04/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/T02_soft_fixed_adv2/training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/results/cache_diagnostics/inventory.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/T09_soft_fixed_adv2_tau0625/last_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/results/cache_diagnostics/inventory.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/T09_soft_fixed_adv2_tau0625/training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/results/cache_diagnostics/inventory.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/T19_soft_online_dynamic_target050/training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/results/cache_diagnostics/inventory.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round12_ema_smoothing_100ep_seed11_20261103/T29_soft_online_ema_target050_warm25/training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/results/cache_diagnostics/inventory.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round12_ema_smoothing_100ep_seed11_20261103/T30_soft_online_ema_target050_warm20/last_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/results/cache_diagnostics/inventory.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round12_ema_smoothing_100ep_seed11_20261103/T30_soft_online_ema_target050_warm20/training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/results/cache_diagnostics/inventory.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round15_temperature_pairs_100ep_seed11_20261104/T35_soft_fixed_adv2_tau0375/last_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/results/cache_diagnostics/inventory.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round15_temperature_pairs_100ep_seed11_20261104/T35_soft_fixed_adv2_tau0375/training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/results/cache_diagnostics/inventory.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round15_temperature_pairs_100ep_seed11_20261104/T36_soft_online_target050_tau0375/last_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/results/cache_diagnostics/inventory.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round15_temperature_pairs_100ep_seed11_20261104/T36_soft_online_target050_tau0375/training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/results/cache_diagnostics/inventory.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round15_temperature_pairs_100ep_seed11_20261104/T37_soft_online_target050_tau0625/last_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/results/cache_diagnostics/inventory.json"
+  ],
+  "stage4-component-ablation/soft_online_tuning/round15_temperature_pairs_100ep_seed11_20261104/T37_soft_online_target050_tau0625/training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/results/cache_diagnostics/inventory.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/refresh_snapshots/epoch_028_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round33_paired_target_parameter_feedback_20261110/diagnosis_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M04_student25_r100_fixedT/training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round06_paired_gradient_diagnosis_20261105/results/M04/completion.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M01_student25_r050_fixedT/training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round06_paired_gradient_diagnosis_20261105/results/M01/completion.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M01_student25_r050_fixedT/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/round04_scaler_diagnosis_20261105/results/scaler_comparison/M01/best_ema/pair.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round05_center_target050_100ep_seed11_20261105/M07_student25_r050_fixedT_center050/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/round05_center_target050_100ep_seed11_20261105/M07_student25_r050_fixedT_center050/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/checks/final_weight/C01_online_class_conditional/initial_student.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/implementation_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/C02_online_unconditional_roi/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/C02_online_unconditional_roi/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/C04_online_roi_head_prestep/best_training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/selected_head_audit/diagnosis_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/C04_online_roi_head_prestep/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/results/probes/C04/completion.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/refresh_snapshots/epoch_028_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round28_matched028_source_audit_20261110/diagnosis_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105/M06_ema25_r100_fixedT/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/round03_ema_full_target_100ep_seed11_20261105/M06_ema25_r100_fixedT/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/C09_online_background_image_head_prestep/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/results/probes/C09/completion.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round09_fixed_roi_target_100ep_seed11_20261107/C03_online_fixed_roi_target/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/round09_fixed_roi_target_100ep_seed11_20261107/results/probes/C03/completion.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/checks/positive/C02_online_unconditional_roi/initial_student.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/implementation_verification.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/best_training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/selected_head_audit/diagnosis_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/results/probes/C06/completion.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/refresh_snapshots/epoch_025_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/refresh_snapshots/epoch_025_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/refresh_snapshots/epoch_035_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/refresh_snapshots/epoch_035_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/refresh_snapshots/epoch_045_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06_online_class_selected_readout/refresh_snapshots/epoch_045_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M03_ema20_r050_fixedT/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M03_ema20_r050_fixedT/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M02_ema25_r050_fixedT/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M02_ema25_r050_fixedT/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105/M05_student25_r100_fixedT_center050/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/round02_center_ema_100ep_seed11_20261105/M05_student25_r100_fixedT_center050/testing/evaluation_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/C02_online_unconditional_roi/best_training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round14_unconditional_head_diagnosis_20261108/diagnosis_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07_online_roi_local_grl_warm25/best_training_state.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/selected_head_audit/diagnosis_config.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07_online_roi_local_grl_warm25/best_epoch_weights.pth": [
+    "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/results/probes/C07/completion.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07_online_roi_local_grl_warm25/refresh_snapshots/epoch_025_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07_online_roi_local_grl_warm25/refresh_snapshots/epoch_025_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07_online_roi_local_grl_warm25/refresh_snapshots/epoch_035_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07_online_roi_local_grl_warm25/refresh_snapshots/epoch_045_before.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07/analysis.json"
+  ],
+  "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07_online_roi_local_grl_warm25/refresh_snapshots/epoch_045_after.pt": [
+    "stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07/analysis.json"
+  ],
+  "stage5-supcon-ablation/round01_J02_supcon_100ep_seed11_20261119/S01_J02_supcon_T007/best_epoch_weights.pth": [
+    "stage5-supcon-ablation/round01_J02_supcon_100ep_seed11_20261119/launch_manifest.json"
+  ],
+  "logs/Style_soft/260712/exp5_soft_top2_conf_tau1.0_floor0.2_adv0.7/best_epoch_weights.pth": [
+    "stage1-latent-domain/test_comparison_standard_conf_20261006_201514/source_before/yolo.py"
+  ]
+}

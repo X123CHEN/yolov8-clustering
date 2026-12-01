@@ -1,0 +1,36 @@
+{
+  "backend": {
+    "deterministic_algorithms": false,
+    "cudnn_benchmark": true,
+    "cudnn_deterministic": true,
+    "cublas_workspace_config": null
+  },
+  "backend_matches_requested": true,
+  "config_differences_after_path_relocation": {},
+  "environment": {
+    "python": "3.10.20",
+    "torch": "2.1.1+cu121",
+    "torchvision": "0.16.1+cu121",
+    "cuda": "12.1",
+    "cudnn": 8906
+  },
+  "executable": "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+  "gpu_visible": "5",
+  "loaded_modules": {
+    "nets.backbone": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/source_snapshot/nets/backbone.py",
+    "utils.utils_bbox": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/source_snapshot/utils/utils_bbox.py",
+    "nets.yolo_training": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/source_snapshot/nets/yolo_training.py",
+    "nets.yolo": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/source_snapshot/nets/yolo.py",
+    "nets.maddg": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/source_snapshot/nets/maddg.py",
+    "utils.utils": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/source_snapshot/utils/utils.py",
+    "utils.utils_map": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/source_snapshot/utils/utils_map.py",
+    "utils.callbacks": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/source_snapshot/utils/callbacks.py",
+    "utils.dataloader": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/source_snapshot/utils/dataloader.py",
+    "utils.comparison_training": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/source_snapshot/utils/comparison_training.py",
+    "utils.comparison_evaluation": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/source_snapshot/utils/comparison_evaluation.py"
+  },
+  "restoration_limitations": [
+    "S1仅8个训练源码文件有原始快照，其他依赖取自S2存档，不能证明缺失依赖与S1当时逐字节一致。",
+    "S1历史Python/Torch版本未记录；使用原启动记录指定的yolo_dg环境。"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "models": [
+    "C08",
+    "C09"
+  ],
+  "images_per_model": 96,
+  "source_only": true,
+  "optimizer_updates": 0,
+  "unseen_used": false,
+  "targets_overwritten": false,
+  "next": "source interpretation at completion event; do not infer harmful labels from sensitivity alone"
+}

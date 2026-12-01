@@ -1,0 +1,22 @@
+{
+  "gpu": 0,
+  "pid": 2252925,
+  "command": [
+    "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+    "-u",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round10_roi_feature_dependency_diagnosis_20261107/extract_student_roi.py",
+    "--anchor",
+    "refresh025_before"
+  ],
+  "log": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round10_roi_feature_dependency_diagnosis_20261107/logs/refresh025_before_matched_batch.log",
+  "prelaunch": {
+    "gpu": [
+      "0",
+      "GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6",
+      "1",
+      "0"
+    ],
+    "applications": [],
+    "owners": []
+  }
+}

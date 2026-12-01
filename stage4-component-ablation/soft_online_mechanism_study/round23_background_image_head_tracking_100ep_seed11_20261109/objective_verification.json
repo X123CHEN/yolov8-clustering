@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "feature_and_target_detached": true,
+  "original_head_parameters_updated": true,
+  "BN_running_buffers_preserved": true,
+  "RNG_preserved": true,
+  "pre_step_gradients_cleared": true,
+  "Adam_step_once": true
+}

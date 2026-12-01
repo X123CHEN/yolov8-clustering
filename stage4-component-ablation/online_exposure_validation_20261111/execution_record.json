@@ -1,0 +1,52 @@
+{
+  "audit_complete": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task1_completion.json",
+  "matched_prefix": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/T02_M04_matched_prefix.json",
+  "evaluation_controller": {
+    "pid": 3305366,
+    "command": [
+      "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+      "-u",
+      "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/epoch100_controller.py"
+    ]
+  },
+  "reproduction_controller": {
+    "pid": 3312058,
+    "command": [
+      "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+      "-u",
+      "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproduction_controller.py"
+    ],
+    "dependency": "epoch100_completion.json",
+    "preflight_same_GPU_pairs": [
+      "T02",
+      "T05",
+      "M04",
+      "C08"
+    ]
+  },
+  "compiled_sources": 12,
+  "preservation_regression_status": "passed",
+  "original_files": "T/M/C code, configs, weights, logs and evaluation results read-only",
+  "planned_complete_epoch_states": 1200,
+  "initial_available_GiB": 501,
+  "runtime_gpu_checks": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/gpu_checks.jsonl",
+  "preservation_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/preservation_verification.json",
+  "active_phase": "validation_complete_followup_not_triggered",
+  "active_jobs": {},
+  "completed_reproductions": 12,
+  "retained_full_epoch_states": 1200,
+  "completed_historical_mature_recoveries": 6,
+  "task2_stage_report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task2_stage_report.md",
+  "task2_stage_event_queued": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/notifications/task2_complete.json",
+  "task3_started": true,
+  "task3_directory": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113",
+  "next_mechanism_decision": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/next_mechanism_decision.md",
+  "task3_complete": true,
+  "task3_retained_full_epoch_states": 600,
+  "total_retained_reproduction_epoch_states": 1800,
+  "task3_report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/leave_one_source_domain_out.md",
+  "task4_trigger_met": false,
+  "task5_new_mechanism_started": false,
+  "final_decision_report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/task4_gate_decision.md",
+  "pending_GPU_jobs": []
+}

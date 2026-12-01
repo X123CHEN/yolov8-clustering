@@ -1,0 +1,17 @@
+mode,group,rois,images
+within_class,0,1935,1256
+within_class,1,1152,736
+within_class,2,1463,1152
+within_class,3,897,509
+within_class_country,0|India,258,194
+within_class_country,0|Japan,651,443
+within_class_country,0|United_States,1026,619
+within_class_country,1|India,13,12
+within_class_country,1|Japan,638,355
+within_class_country,1|United_States,501,369
+within_class_country,2|India,336,280
+within_class_country,2|Japan,985,748
+within_class_country,2|United_States,142,124
+within_class_country,3|India,481,239
+within_class_country,3|Japan,388,249
+within_class_country,3|United_States,28,21

@@ -1,0 +1,42 @@
+{
+  "epochs": 100,
+  "seed": 11,
+  "batch_size": 12,
+  "num_workers": 8,
+  "nominal_lr": 0.01,
+  "min_lr_ratio": 0.01,
+  "momentum": 0.937,
+  "weight_decay": 0.0005,
+  "critic_lr": 1e-05,
+  "critic_betas": [
+    0.9,
+    0.999
+  ],
+  "gradient_clip": 2.0,
+  "detection_weight": 1.0,
+  "fab_weight": 0.3,
+  "soft_assignment": true,
+  "online_clustering": true,
+  "temperature_multiplier": 0.5,
+  "temperature_mode": "fixed",
+  "gradient_probe_steps": [
+    0,
+    265,
+    531,
+    796
+  ],
+  "online_warmup_epochs": 20,
+  "online_refresh_interval": 10,
+  "online_target_update_rate": 0.25,
+  "title": "Soft Online 日程20/10软目标更新率0.25",
+  "gpu": 3,
+  "domain_partition": "latent",
+  "adversary": "kway",
+  "fab": true,
+  "adversarial_weight": 0.029158658325890714,
+  "reference_experiment": "D_soft_online",
+  "change_summary": "相对T12仅online_target_update_rate: 1 -> 0.25；q更新为0.75×旧目标+0.25×当前距离软归属",
+  "hypothesis": "T12首次软目标L1跳变0.209277；更新率0.25将单次跳变约束为原来的四分之一，接近后续普通刷新幅度，检验逐步更新目标的效果。",
+  "primary_metric": "all7_voc_map50",
+  "experiment": "T14_soft_online_adv2_warm20_interval10_target025"
+}

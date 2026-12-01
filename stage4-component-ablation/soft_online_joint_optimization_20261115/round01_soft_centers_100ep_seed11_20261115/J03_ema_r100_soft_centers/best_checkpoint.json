@@ -1,0 +1,6 @@
+{
+  "epoch": 30,
+  "val_loss": 4.610127550872726,
+  "criterion": "minimum val_loss",
+  "validation_images": 1592
+}

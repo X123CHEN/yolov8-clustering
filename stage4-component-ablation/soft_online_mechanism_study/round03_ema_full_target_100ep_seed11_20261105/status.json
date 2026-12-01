@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "jobs": {
+    "M06_ema25_r100_fixedT": {
+      "gpu": 1,
+      "phase": "complete",
+      "predecessor": null,
+      "worker_pid": 1405457,
+      "updated_at": "2026-11-06T01:10:54.557794+08:00",
+      "epochs_completed": 100,
+      "child_pid": 1832769,
+      "selected_epoch": 28
+    }
+  }
+}

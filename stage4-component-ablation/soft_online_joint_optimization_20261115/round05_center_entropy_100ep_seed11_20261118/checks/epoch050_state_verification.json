@@ -1,0 +1,159 @@
+{
+  "passed": true,
+  "epoch": 50,
+  "results": [
+    {
+      "experiment": "J17_student_centerT075",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_steps": 53100,
+      "best_epoch": 28,
+      "best_val_loss": 4.610915569803822,
+      "epoch50_val_loss": 4.725553730025363,
+      "adversarial_weight": 0.029158658325890714,
+      "target_update_rate": 0.5,
+      "supervision_temperature": 111.03002952565828,
+      "center_temperature_ratio": 0.75,
+      "center_fit_temperature": 83.27252214424371,
+      "selected_effective_refreshes": 1,
+      "fits": [
+        {
+          "epoch": 25,
+          "iterations": 7,
+          "objective_start": 248.8680777102215,
+          "objective_end": 248.6976812029354,
+          "center_distance": 19.449167768606138
+        },
+        {
+          "epoch": 35,
+          "iterations": 8,
+          "objective_start": 245.14648948967758,
+          "objective_end": 244.95130183505327,
+          "center_distance": 19.45842231224288
+        },
+        {
+          "epoch": 45,
+          "iterations": 9,
+          "objective_start": 241.59575589950742,
+          "objective_end": 241.31258716147403,
+          "center_distance": 18.051905824569147
+        }
+      ]
+    },
+    {
+      "experiment": "J18_student_centerT125",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_steps": 53100,
+      "best_epoch": 27,
+      "best_val_loss": 4.612296920325888,
+      "epoch50_val_loss": 4.726260997542185,
+      "adversarial_weight": 0.029158658325890714,
+      "target_update_rate": 0.5,
+      "supervision_temperature": 111.03002952565828,
+      "center_temperature_ratio": 1.25,
+      "center_fit_temperature": 138.78753690707285,
+      "selected_effective_refreshes": 1,
+      "fits": [
+        {
+          "epoch": 25,
+          "iterations": 8,
+          "objective_start": 236.52335254309463,
+          "objective_end": 235.1694453256169,
+          "center_distance": 17.715453284291538
+        },
+        {
+          "epoch": 35,
+          "iterations": 9,
+          "objective_start": 245.19118084324685,
+          "objective_end": 243.3536157005934,
+          "center_distance": 16.990020889863153
+        },
+        {
+          "epoch": 45,
+          "iterations": 9,
+          "objective_start": 226.6446893494231,
+          "objective_end": 223.76709820921832,
+          "center_distance": 14.441760461378731
+        }
+      ]
+    },
+    {
+      "experiment": "J19_ema_centerT075",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_steps": 53100,
+      "best_epoch": 28,
+      "best_val_loss": 4.610350295526898,
+      "epoch50_val_loss": 4.741825665660839,
+      "adversarial_weight": 0.029158658325890714,
+      "target_update_rate": 0.5,
+      "supervision_temperature": 111.03002952565828,
+      "center_temperature_ratio": 0.75,
+      "center_fit_temperature": 83.27252214424371,
+      "selected_effective_refreshes": 1,
+      "fits": [
+        {
+          "epoch": 25,
+          "iterations": 9,
+          "objective_start": 246.90935561767935,
+          "objective_end": 246.6228915329795,
+          "center_distance": 18.202682235963824
+        },
+        {
+          "epoch": 35,
+          "iterations": 9,
+          "objective_start": 239.79548911697552,
+          "objective_end": 239.4594475746142,
+          "center_distance": 17.59614724332364
+        },
+        {
+          "epoch": 45,
+          "iterations": 10,
+          "objective_start": 240.62583938117152,
+          "objective_end": 240.1681877719006,
+          "center_distance": 16.7649394216707
+        }
+      ]
+    },
+    {
+      "experiment": "J20_ema_centerT125",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_steps": 53100,
+      "best_epoch": 29,
+      "best_val_loss": 4.610730780428978,
+      "epoch50_val_loss": 4.717477651696709,
+      "adversarial_weight": 0.029158658325890714,
+      "target_update_rate": 0.5,
+      "supervision_temperature": 111.03002952565828,
+      "center_temperature_ratio": 1.25,
+      "center_fit_temperature": 138.78753690707285,
+      "selected_effective_refreshes": 1,
+      "fits": [
+        {
+          "epoch": 25,
+          "iterations": 9,
+          "objective_start": 233.16991793940687,
+          "objective_end": 231.08090382963923,
+          "center_distance": 16.028276850609867
+        },
+        {
+          "epoch": 35,
+          "iterations": 9,
+          "objective_start": 224.21255050103355,
+          "objective_end": 221.8111810337623,
+          "center_distance": 15.195546788474315
+        },
+        {
+          "epoch": 45,
+          "iterations": 9,
+          "objective_start": 230.80706742363586,
+          "objective_end": 227.9459724139663,
+          "center_distance": 14.436147623884903
+        }
+      ]
+    }
+  ],
+  "target_cache_audit": "epoch050_audit.json"
+}

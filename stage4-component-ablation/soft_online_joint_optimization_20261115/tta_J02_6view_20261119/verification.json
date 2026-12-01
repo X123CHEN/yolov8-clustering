@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "selected_epoch": 30,
+  "strict_load": true,
+  "one_view_reproduced": true,
+  "flip_and_shared_nms_checked": true,
+  "gpu_uuid": "GPU-fc3f624b-2372-0a08-ab7a-1a3e80dfc70d",
+  "tta_views": 6,
+  "checks": [
+    {
+      "domain": "Japan",
+      "image": "Japan_000319",
+      "single_view_max_error": 0.0,
+      "historical_max_error": 0.0,
+      "tta_detections": 34
+    },
+    {
+      "domain": "India",
+      "image": "India_006519",
+      "single_view_max_error": 0.0,
+      "historical_max_error": 0.0,
+      "tta_detections": 141
+    },
+    {
+      "domain": "United_States",
+      "image": "United_States_000945",
+      "single_view_max_error": 0.0,
+      "historical_max_error": 0.0,
+      "tta_detections": 43
+    },
+    {
+      "domain": "Norway",
+      "image": "Norway_000000",
+      "single_view_max_error": 0.0,
+      "historical_max_error": 0.0,
+      "tta_detections": 30
+    },
+    {
+      "domain": "new_Czech",
+      "image": "Czech_000006",
+      "single_view_max_error": 0.0,
+      "historical_max_error": 0.0,
+      "tta_detections": 64
+    },
+    {
+      "domain": "new_China_Drone",
+      "image": "China_Drone_000000",
+      "single_view_max_error": 0.0,
+      "historical_max_error": 0.0,
+      "tta_detections": 14
+    },
+    {
+      "domain": "new_China_MotorBike",
+      "image": "China_MotorBike_000000",
+      "single_view_max_error": 0.0,
+      "historical_max_error": 0.0,
+      "tta_detections": 63
+    }
+  ]
+}

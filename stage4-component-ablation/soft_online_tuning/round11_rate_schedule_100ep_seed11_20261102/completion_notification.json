@@ -1,0 +1,10 @@
+{
+  "worker_pids": {
+    "T27_soft_online_dynamic_target025_warm25": 588100,
+    "T28_soft_online_dynamic_target050_warm20": 588101
+  },
+  "thread": "01a16422-7b17-7f12-adcd-bac772234c72",
+  "returncode": 0,
+  "stdout": "Queued message 01a19d83-5c7f-7bd1-9d48-53f5becf0f77 for thread 01a16422-7b17-7f12-adcd-bac772234c72.\n",
+  "stderr": ""
+}

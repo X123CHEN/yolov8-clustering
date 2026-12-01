@@ -1,0 +1,29 @@
+{
+  "complete": true,
+  "experiment": "C06",
+  "source_only": true,
+  "prefix_epochs": 50,
+  "head_snapshot_verification": {
+    "epoch": 45,
+    "shared_trunk_parameters": 66176,
+    "total_parameters": 67208,
+    "input_padding_zero": true,
+    "gt_class_selects_output": true,
+    "trained_readouts_differ": true,
+    "synthetic_logit_class_spread": 0.900048017501831,
+    "roi_head_adam_steps": 47790,
+    "student_steps": 47790
+  },
+  "fixed_weights_verified": true,
+  "unseen_ap_read": false,
+  "training_modified": false,
+  "new_gpu_jobs": 0,
+  "decision": "continue unchanged to100",
+  "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06/节点结论.md",
+  "command": [
+    "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/audit_epoch050.py",
+    "--experiment",
+    "C06"
+  ]
+}

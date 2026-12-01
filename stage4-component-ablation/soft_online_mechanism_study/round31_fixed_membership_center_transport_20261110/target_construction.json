@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "source_only": true,
+  "source_epochs": [
+    26,
+    27
+  ],
+  "source_images": 12742,
+  "reference_epoch": 25,
+  "reference_formula_exactly_reproduces_anchor_centers": true,
+  "no_Kmeans_refit": true,
+  "no_country_or_class_labels_fitted": true,
+  "full_source_fit": "primary fixed formula",
+  "probe_train_fit": "held-out source validation sensitivity only; not formula selection",
+  "new_model_forward_passes": 0,
+  "new_GPU_jobs": 0,
+  "optimizer_updates": 0,
+  "formal_targets_changed": false,
+  "seed": 11,
+  "bootstrap": 200
+}

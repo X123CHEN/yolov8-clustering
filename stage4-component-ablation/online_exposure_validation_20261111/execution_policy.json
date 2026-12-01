@@ -1,0 +1,78 @@
+{
+  "active": true,
+  "authorization_date": "2026-11-11",
+  "allowed_gpus": [
+    0,
+    1,
+    4,
+    5
+  ],
+  "full_state_each_epoch": true,
+  "delete_checkpoints_automatically": false,
+  "seed": 11,
+  "epochs": 100,
+  "automatic_followup": true,
+  "per_experiment_confirmation_required": false,
+  "model_notifications": [
+    "epoch50",
+    "evaluation_complete",
+    "stage_complete",
+    "actual_failure"
+  ],
+  "idle_model_polling": false,
+  "evaluation_controller": {
+    "pid": 3305366,
+    "command": [
+      "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+      "-u",
+      "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/epoch100_controller.py"
+    ]
+  },
+  "reproduction_controller": {
+    "pid": 3312058,
+    "command": [
+      "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+      "-u",
+      "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproduction_controller.py"
+    ],
+    "dependency": "epoch100_completion.json",
+    "preflight_same_GPU_pairs": [
+      "T02",
+      "T05",
+      "M04",
+      "C08"
+    ]
+  },
+  "tasks3plus": "task3 complete; task4 preregistered trigger not met; task5 not launched",
+  "locked_cohort": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/locked_cohort.json",
+  "policy_document": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/自动接续执行约定.md",
+  "task3": {
+    "controller": {
+      "pid": 4041572,
+      "command": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "-u",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/controller.py"
+      ],
+      "cwd": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113",
+      "allowed_gpus": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "reuse_completed_preflight": true
+    },
+    "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/locked_plan.json",
+    "directory": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113",
+    "primary_protocol": "A",
+    "mature_protocol": "diagnostic only",
+    "new_mechanisms": false,
+    "multi_seed": false,
+    "complete": true,
+    "controller_running": false,
+    "followup_decision": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/followup_decision.json"
+  },
+  "pending_GPU_jobs": [],
+  "followup_gate_state": "not_met"
+}

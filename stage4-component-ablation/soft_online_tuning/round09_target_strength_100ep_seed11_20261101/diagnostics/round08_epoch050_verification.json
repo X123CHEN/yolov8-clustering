@@ -1,0 +1,90 @@
+{
+  "T17_soft_online_dynamic_ema_warm25": {
+    "verified_retrospectively_after_completion": true,
+    "first_50_epochs_complete": true,
+    "feature_model": "ema",
+    "refreshes": [
+      {
+        "completed_epochs": 25,
+        "temperature": 178.41817943953748,
+        "median_margin_over_temperature": 2.0,
+        "soft_assignment_drift": 0.12478210777044296,
+        "hard_assignment_change_rate": 0.06553131376549992,
+        "source_images": 12742
+      },
+      {
+        "completed_epochs": 35,
+        "temperature": 167.20757136103674,
+        "median_margin_over_temperature": 2.0,
+        "soft_assignment_drift": 0.015634773299098015,
+        "hard_assignment_change_rate": 0.00651389106890598,
+        "source_images": 12742
+      },
+      {
+        "completed_epochs": 45,
+        "temperature": 160.34412372864736,
+        "median_margin_over_temperature": 2.0,
+        "soft_assignment_drift": 0.01911349780857563,
+        "hard_assignment_change_rate": 0.00894679014283472,
+        "source_images": 12742
+      }
+    ],
+    "refresh_after_epoch50": null
+  },
+  "T18_soft_online_dynamic_ema_interval5": {
+    "verified_retrospectively_after_completion": true,
+    "first_50_epochs_complete": true,
+    "feature_model": "ema",
+    "refreshes": [
+      {
+        "completed_epochs": 20,
+        "temperature": 183.6185835832708,
+        "median_margin_over_temperature": 2.0,
+        "soft_assignment_drift": 0.12357791513204575,
+        "hard_assignment_change_rate": 0.065766755611364,
+        "source_images": 12742
+      },
+      {
+        "completed_epochs": 25,
+        "temperature": 180.45940465838436,
+        "median_margin_over_temperature": 2.0,
+        "soft_assignment_drift": 0.020896436646580696,
+        "hard_assignment_change_rate": 0.008632867681682624,
+        "source_images": 12742
+      },
+      {
+        "completed_epochs": 30,
+        "temperature": 175.17559128494287,
+        "median_margin_over_temperature": 2.0,
+        "soft_assignment_drift": 0.00893678329885006,
+        "hard_assignment_change_rate": 0.004237953225553289,
+        "source_images": 12742
+      },
+      {
+        "completed_epochs": 35,
+        "temperature": 170.99155187583892,
+        "median_margin_over_temperature": 2.0,
+        "soft_assignment_drift": 0.01080816239118576,
+        "hard_assignment_change_rate": 0.004316433840841312,
+        "source_images": 12742
+      },
+      {
+        "completed_epochs": 40,
+        "temperature": 167.21786747543257,
+        "median_margin_over_temperature": 2.0,
+        "soft_assignment_drift": 0.006772868800908327,
+        "hard_assignment_change_rate": 0.003845550149113169,
+        "source_images": 12742
+      },
+      {
+        "completed_epochs": 45,
+        "temperature": 163.36962552117618,
+        "median_margin_over_temperature": 2.0,
+        "soft_assignment_drift": 0.010738296434283257,
+        "hard_assignment_change_rate": 0.006043007377177837,
+        "source_images": 12742
+      }
+    ],
+    "refresh_after_epoch50": 160.43200513786442
+  }
+}

@@ -1,0 +1,6842 @@
+[
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 12077,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003976.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 55.82610165172275,
+    "squared_distance1": 384.9437645230805,
+    "relative_distance_gap": 0.7466882110784638,
+    "foreground_fraction": 0.1003125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 9406,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000644.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 56.160870479802945,
+    "squared_distance1": 347.2510687482027,
+    "relative_distance_gap": 0.721570608012862,
+    "foreground_fraction": 0.06453125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 1574,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_006060.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 57.689184391466796,
+    "squared_distance1": 413.15301792169237,
+    "relative_distance_gap": 0.7549532131654694,
+    "foreground_fraction": 0.1509375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 9090,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000239.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 58.231802971086005,
+    "squared_distance1": 333.3466231286156,
+    "relative_distance_gap": 0.702579105028328,
+    "foreground_fraction": 0.05609375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 906,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_003546.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 59.98573182287733,
+    "squared_distance1": 359.8172834980612,
+    "relative_distance_gap": 0.7142196238060923,
+    "foreground_fraction": 0.17265625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 2332,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_008953.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      3
+    ],
+    "squared_distance0": 61.04671510742548,
+    "squared_distance1": 316.92681884192774,
+    "relative_distance_gap": 0.6769788907198699,
+    "foreground_fraction": 0.241875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 11098,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002750.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 61.55227415447162,
+    "squared_distance1": 298.92690687467206,
+    "relative_distance_gap": 0.6584974811652422,
+    "foreground_fraction": 0.0225
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 9338,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000550.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 62.63901438003165,
+    "squared_distance1": 295.2690666992732,
+    "relative_distance_gap": 0.6499714999944236,
+    "foreground_fraction": 0.06703125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 10656,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002213.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "squared_distance0": 63.80040305146463,
+    "squared_distance1": 260.5440627281717,
+    "relative_distance_gap": 0.6065886131393935,
+    "foreground_fraction": 0.0634375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 11882,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003737.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 64.17469676643701,
+    "squared_distance1": 309.7769018341316,
+    "relative_distance_gap": 0.6567753848006177,
+    "foreground_fraction": 0.04609375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 9415,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000654.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 64.28918276942626,
+    "squared_distance1": 283.0759459479083,
+    "relative_distance_gap": 0.6298466515230374,
+    "foreground_fraction": 0.03984375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 1917,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_007390.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 64.68667043399853,
+    "squared_distance1": 306.86332605295183,
+    "relative_distance_gap": 0.6518009901998723,
+    "foreground_fraction": 0.00875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 10042,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_001440.jpg",
+    "country": "United_States",
+    "category_counts": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 65.01314783872868,
+    "squared_distance1": 398.2098927142337,
+    "relative_distance_gap": 0.7193008890010278,
+    "foreground_fraction": 0.019375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 854,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_003353.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "squared_distance0": 65.4664390410707,
+    "squared_distance1": 405.49587271485296,
+    "relative_distance_gap": 0.7219886287843826,
+    "foreground_fraction": 0.275625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 1210,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_004600.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      2
+    ],
+    "squared_distance0": 66.04767379033669,
+    "squared_distance1": 346.0843262524833,
+    "relative_distance_gap": 0.6794829142921472,
+    "foreground_fraction": 0.19875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 11768,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003587.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 66.11353773155881,
+    "squared_distance1": 369.09678681652497,
+    "relative_distance_gap": 0.6961766116177956,
+    "foreground_fraction": 0.04875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 10106,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_001524.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 66.7461937339987,
+    "squared_distance1": 383.5884187144179,
+    "relative_distance_gap": 0.7035706699464763,
+    "foreground_fraction": 0.02015625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 519,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_002010.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 66.75410927050724,
+    "squared_distance1": 393.88455898770144,
+    "relative_distance_gap": 0.7101671489155637,
+    "foreground_fraction": 0.213125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 1018,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_003913.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 67.28004938074824,
+    "squared_distance1": 409.9172222076791,
+    "relative_distance_gap": 0.7180199746038116,
+    "foreground_fraction": 0.20421875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 2147,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_008271.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 67.50406930371939,
+    "squared_distance1": 469.3160954108292,
+    "relative_distance_gap": 0.7485039730591553,
+    "foreground_fraction": 0.150625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 9122,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000281.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "squared_distance0": 247.8177014684802,
+    "squared_distance1": 247.856761579689,
+    "relative_distance_gap": 7.880194385763179e-05,
+    "foreground_fraction": 0.04859375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 1015,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_003908.jpg",
+    "country": "India",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 367.50047435896596,
+    "squared_distance1": 367.7292477896685,
+    "relative_distance_gap": 0.000311159116410515,
+    "foreground_fraction": 0.0203125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 7701,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010625.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 457.4501920396667,
+    "squared_distance1": 458.0887566057271,
+    "relative_distance_gap": 0.000697473949093246,
+    "foreground_fraction": 0.1546875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 9173,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000351.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 273.3406683040597,
+    "squared_distance1": 273.7881706925437,
+    "relative_distance_gap": 0.0008179104382519582,
+    "foreground_fraction": 0.008125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 3633,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002242.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 313.80775415107934,
+    "squared_distance1": 314.52342055916364,
+    "relative_distance_gap": 0.001138995543893449,
+    "foreground_fraction": 0.18
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 5138,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_005304.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      3
+    ],
+    "squared_distance0": 182.3234996990748,
+    "squared_distance1": 182.76980550046255,
+    "relative_distance_gap": 0.0012224431262683067,
+    "foreground_fraction": 0.0359375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 10327,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_001812.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      2,
+      1,
+      0
+    ],
+    "squared_distance0": 249.79126310835218,
+    "squared_distance1": 250.4702336267632,
+    "relative_distance_gap": 0.0013572312137596228,
+    "foreground_fraction": 0.219375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 6835,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_008874.jpg",
+    "country": "Japan",
+    "category_counts": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "squared_distance0": 260.92143358615874,
+    "squared_distance1": 261.7990653984455,
+    "relative_distance_gap": 0.0016789695716766372,
+    "foreground_fraction": 0.0675
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 12020,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003906.jpg",
+    "country": "United_States",
+    "category_counts": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 237.5968998888546,
+    "squared_distance1": 238.42585613807992,
+    "relative_distance_gap": 0.001741421473511257,
+    "foreground_fraction": 0.11046875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 733,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_002921.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 187.24401121990803,
+    "squared_distance1": 187.92874763049167,
+    "relative_distance_gap": 0.001825122945178112,
+    "foreground_fraction": 0.00859375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 3648,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002280.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      2,
+      0,
+      1
+    ],
+    "squared_distance0": 285.7357520338493,
+    "squared_distance1": 287.0239570963811,
+    "relative_distance_gap": 0.0022491195557173835,
+    "foreground_fraction": 0.0353125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 3375,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001685.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 272.78643886054584,
+    "squared_distance1": 274.06112567952823,
+    "relative_distance_gap": 0.002330972837109485,
+    "foreground_fraction": 0.00234375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 2850,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000566.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      3
+    ],
+    "squared_distance0": 1035.0674690790188,
+    "squared_distance1": 1040.160616029441,
+    "relative_distance_gap": 0.002454258877358985,
+    "foreground_fraction": 0.01
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 6948,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009087.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 249.9166786669196,
+    "squared_distance1": 251.19220490636934,
+    "relative_distance_gap": 0.0025454073580860434,
+    "foreground_fraction": 0.2584375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 7774,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010770.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "squared_distance0": 344.41418498723834,
+    "squared_distance1": 346.4998230232519,
+    "relative_distance_gap": 0.0030186651476632044,
+    "foreground_fraction": 0.231875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 4027,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003071.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 164.08085189069658,
+    "squared_distance1": 165.16760276232145,
+    "relative_distance_gap": 0.0033007015105664082,
+    "foreground_fraction": 0.01515625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 10483,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002004.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      3,
+      0,
+      0
+    ],
+    "squared_distance0": 177.9777307506565,
+    "squared_distance1": 179.19787283304845,
+    "relative_distance_gap": 0.0034160846097821902,
+    "foreground_fraction": 0.11875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 2844,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000551.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "squared_distance0": 286.25769524093056,
+    "squared_distance1": 288.59086937355914,
+    "relative_distance_gap": 0.004058763083444906,
+    "foreground_fraction": 0.05359375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 8649,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012622.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 333.2654200968756,
+    "squared_distance1": 336.0876349016394,
+    "relative_distance_gap": 0.004216332148913647,
+    "foreground_fraction": 0.0459375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 752,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_002976.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 236.0902481051739,
+    "squared_distance1": 238.31581233226302,
+    "relative_distance_gap": 0.004691264325411392,
+    "foreground_fraction": 0.0084375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 7990,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011248.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1766.7063296848908,
+    "squared_distance1": 1891.0040803397812,
+    "relative_distance_gap": 0.033982392459017026,
+    "foreground_fraction": 0.16453125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 4614,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_004234.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1554.7881550548498,
+    "squared_distance1": 1890.3575268898385,
+    "relative_distance_gap": 0.09740353610984868,
+    "foreground_fraction": 0.0075
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 5757,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006638.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1440.365359417337,
+    "squared_distance1": 1824.1692560973192,
+    "relative_distance_gap": 0.1175677215539267,
+    "foreground_fraction": 0.0065625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 8857,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_013062.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "squared_distance0": 1427.1794273332232,
+    "squared_distance1": 1821.3544636615918,
+    "relative_distance_gap": 0.12133936401927406,
+    "foreground_fraction": 0.0675
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 5509,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006097.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1385.4390992733086,
+    "squared_distance1": 1740.9621044123683,
+    "relative_distance_gap": 0.11371637290823006,
+    "foreground_fraction": 0.00625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 4053,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003122.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1320.1547713464179,
+    "squared_distance1": 1661.5474448148434,
+    "relative_distance_gap": 0.1144958982215016,
+    "foreground_fraction": 0.0171875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 3128,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001131.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "squared_distance0": 1290.4614470483446,
+    "squared_distance1": 1618.6329097105172,
+    "relative_distance_gap": 0.11280880659635996,
+    "foreground_fraction": 0.06171875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 3182,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001273.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1265.797943517268,
+    "squared_distance1": 1772.442430425866,
+    "relative_distance_gap": 0.16675589306683364,
+    "foreground_fraction": 0.0075
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 5380,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_005838.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1264.5416999640347,
+    "squared_distance1": 1673.8139380049656,
+    "relative_distance_gap": 0.13928614792313604,
+    "foreground_fraction": 0.0140625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 2994,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000851.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1263.2487950943917,
+    "squared_distance1": 1466.799410324192,
+    "relative_distance_gap": 0.07455934837553208,
+    "foreground_fraction": 0.0875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 8359,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012015.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1242.5599845243858,
+    "squared_distance1": 1384.891653933246,
+    "relative_distance_gap": 0.05417099493881148,
+    "foreground_fraction": 0.255
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 6386,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007926.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1174.3787499037362,
+    "squared_distance1": 1460.7127619349378,
+    "relative_distance_gap": 0.10866188545816682,
+    "foreground_fraction": 0.01875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 8733,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012796.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1172.762815886598,
+    "squared_distance1": 1358.3810260560613,
+    "relative_distance_gap": 0.07333372647324572,
+    "foreground_fraction": 0.0153125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 3366,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001668.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1155.6524297038425,
+    "squared_distance1": 1501.5442313363712,
+    "relative_distance_gap": 0.1301716981298337,
+    "foreground_fraction": 0.046875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 6235,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007614.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1152.494382531979,
+    "squared_distance1": 1514.6068490335797,
+    "relative_distance_gap": 0.13577004960139616,
+    "foreground_fraction": 0.02125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 8322,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011944.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1152.1475835591198,
+    "squared_distance1": 1295.3447215410865,
+    "relative_distance_gap": 0.058507696912290776,
+    "foreground_fraction": 0.0584375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 7806,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010851.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1149.854228922489,
+    "squared_distance1": 1493.7301171219456,
+    "relative_distance_gap": 0.1300794085552799,
+    "foreground_fraction": 0.02125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 7928,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011125.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 1142.9526439975314,
+    "squared_distance1": 1238.22561692252,
+    "relative_distance_gap": 0.04001085281543624,
+    "foreground_fraction": 0.5615625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 6275,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007696.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 1139.3456398043459,
+    "squared_distance1": 1464.7848562164506,
+    "relative_distance_gap": 0.12497039488204889,
+    "foreground_fraction": 0.34546875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 7417,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010052.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "squared_distance0": 1130.8803230918186,
+    "squared_distance1": 1370.2158641585086,
+    "relative_distance_gap": 0.09569225777350546,
+    "foreground_fraction": 0.035
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 3506,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001975.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 323.4182626044932,
+    "squared_distance1": 44.63379279020497,
+    "relative_distance_gap": 0.7574593477417765,
+    "foreground_fraction": 0.03125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 2705,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000264.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 328.6542478242075,
+    "squared_distance1": 45.12963681946522,
+    "relative_distance_gap": 0.7585255080620331,
+    "foreground_fraction": 0.0425
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 5378,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_005836.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "squared_distance0": 304.4742658244153,
+    "squared_distance1": 46.04408172996219,
+    "relative_distance_gap": 0.7372800479562963,
+    "foreground_fraction": 0.104375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 5732,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006591.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "squared_distance0": 245.86017905455896,
+    "squared_distance1": 49.09101023827267,
+    "relative_distance_gap": 0.6671245140189319,
+    "foreground_fraction": 0.024375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 6173,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007503.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 312.9926444566538,
+    "squared_distance1": 49.22597196317199,
+    "relative_distance_gap": 0.7281974491000918,
+    "foreground_fraction": 0.09078125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 7094,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009358.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 298.7971784898087,
+    "squared_distance1": 49.42242971246993,
+    "relative_distance_gap": 0.7161421783935801,
+    "foreground_fraction": 0.205625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 4165,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003340.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 295.1694912983191,
+    "squared_distance1": 50.25775147286992,
+    "relative_distance_gap": 0.7090110723770524,
+    "foreground_fraction": 0.09375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 7073,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009325.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 382.2352895800505,
+    "squared_distance1": 50.45922445608054,
+    "relative_distance_gap": 0.766767440680484,
+    "foreground_fraction": 0.12234375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 4046,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003106.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 314.1423479158702,
+    "squared_distance1": 51.48393633041602,
+    "relative_distance_gap": 0.7183794571194646,
+    "foreground_fraction": 0.3209375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 7935,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011136.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 347.75336715350807,
+    "squared_distance1": 51.81041834450582,
+    "relative_distance_gap": 0.7406650941604749,
+    "foreground_fraction": 0.0175
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 3943,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002918.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 380.6741675101434,
+    "squared_distance1": 51.8283178799667,
+    "relative_distance_gap": 0.7603328552749545,
+    "foreground_fraction": 0.0525
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 6201,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007550.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      5
+    ],
+    "squared_distance0": 364.1245910778311,
+    "squared_distance1": 51.85470641896131,
+    "relative_distance_gap": 0.7506861195689136,
+    "foreground_fraction": 0.0165625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 2750,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000353.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      4,
+      1,
+      0
+    ],
+    "squared_distance0": 298.86249469211504,
+    "squared_distance1": 52.554456295900906,
+    "relative_distance_gap": 0.7008997081777474,
+    "foreground_fraction": 0.294375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 5599,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006307.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 367.7171770255963,
+    "squared_distance1": 52.648906243453126,
+    "relative_distance_gap": 0.749509257102667,
+    "foreground_fraction": 0.2228125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 5321,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_005708.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 312.52365756545566,
+    "squared_distance1": 53.33916989733387,
+    "relative_distance_gap": 0.7084198453981565,
+    "foreground_fraction": 0.03265625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 6817,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_008832.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "squared_distance0": 385.15174265190535,
+    "squared_distance1": 53.474158201601824,
+    "relative_distance_gap": 0.7561741880835204,
+    "foreground_fraction": 0.2378125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 8841,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_013030.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "squared_distance0": 397.99382497026244,
+    "squared_distance1": 53.52246631710967,
+    "relative_distance_gap": 0.7629212174625843,
+    "foreground_fraction": 0.02140625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 7250,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009690.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "squared_distance0": 358.0826693417162,
+    "squared_distance1": 53.79175358760826,
+    "relative_distance_gap": 0.7387953677481031,
+    "foreground_fraction": 0.1778125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 8607,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012541.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 369.2357128735008,
+    "squared_distance1": 53.92778468991963,
+    "relative_distance_gap": 0.7451208102757617,
+    "foreground_fraction": 0.103125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 6172,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007502.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      3,
+      2,
+      0
+    ],
+    "squared_distance0": 270.3543944481873,
+    "squared_distance1": 54.229118380265916,
+    "relative_distance_gap": 0.6658541408483263,
+    "foreground_fraction": 0.0825
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 4093,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003189.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 337.54181556346884,
+    "squared_distance1": 337.46663864584445,
+    "relative_distance_gap": 0.00011137181639072941,
+    "foreground_fraction": 0.170625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 2126,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_008215.jpg",
+    "country": "India",
+    "category_counts": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 200.8226604628477,
+    "squared_distance1": 200.72200519516946,
+    "relative_distance_gap": 0.0002506701652063777,
+    "foreground_fraction": 0.10484375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 10997,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002630.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 286.18524766616855,
+    "squared_distance1": 285.90513277786204,
+    "relative_distance_gap": 0.0004896339772206996,
+    "foreground_fraction": 0.0196875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 2593,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000026.jpg",
+    "country": "Japan",
+    "category_counts": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 192.27441937102415,
+    "squared_distance1": 192.0177813050884,
+    "relative_distance_gap": 0.0006678201261546265,
+    "foreground_fraction": 0.00703125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 6471,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_008081.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 810.6906930673557,
+    "squared_distance1": 809.4541549867362,
+    "relative_distance_gap": 0.0007632268695633655,
+    "foreground_fraction": 0.7109375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 10777,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002365.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 240.27647075858198,
+    "squared_distance1": 239.80149431452378,
+    "relative_distance_gap": 0.0009893735572426678,
+    "foreground_fraction": 0.36328125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 11863,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003707.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 212.93943479931758,
+    "squared_distance1": 212.50527961994422,
+    "relative_distance_gap": 0.0010204737881536288,
+    "foreground_fraction": 0.025
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 10541,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002073.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "squared_distance0": 319.8446102393905,
+    "squared_distance1": 319.15877215479884,
+    "relative_distance_gap": 0.0010732933556970696,
+    "foreground_fraction": 0.164375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 11547,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003317.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 185.9880293473592,
+    "squared_distance1": 185.5794696379498,
+    "relative_distance_gap": 0.0010995571747397152,
+    "foreground_fraction": 0.043125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 2746,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000339.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 377.03589330875997,
+    "squared_distance1": 376.1424298457147,
+    "relative_distance_gap": 0.0011862575376615648,
+    "foreground_fraction": 0.015625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 3349,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001642.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "squared_distance0": 219.8370123344319,
+    "squared_distance1": 219.2976902506831,
+    "relative_distance_gap": 0.0012281472645498028,
+    "foreground_fraction": 0.06109375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 7730,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010683.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 295.29580112966113,
+    "squared_distance1": 294.5521385454871,
+    "relative_distance_gap": 0.0012607699953713664,
+    "foreground_fraction": 0.073125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 6790,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_008780.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 411.71429112138156,
+    "squared_distance1": 410.6727031220069,
+    "relative_distance_gap": 0.0012665424023794738,
+    "foreground_fraction": 0.2896875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 11458,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003203.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 159.86466274116322,
+    "squared_distance1": 159.4242615848738,
+    "relative_distance_gap": 0.001379318613130835,
+    "foreground_fraction": 0.06875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 6057,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007267.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 283.11805272362125,
+    "squared_distance1": 282.17629806487884,
+    "relative_distance_gap": 0.0016659544844713308,
+    "foreground_fraction": 0.13078125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 8057,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011383.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 396.6532387332085,
+    "squared_distance1": 395.26873605312863,
+    "relative_distance_gap": 0.0017482816794589307,
+    "foreground_fraction": 0.13875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 6552,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_008261.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 298.1550283477231,
+    "squared_distance1": 297.11143331025454,
+    "relative_distance_gap": 0.0017531561152661875,
+    "foreground_fraction": 0.22859375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 7778,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010779.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      3
+    ],
+    "squared_distance0": 251.23477028875257,
+    "squared_distance1": 250.29009265660264,
+    "relative_distance_gap": 0.0018836107677733663,
+    "foreground_fraction": 0.31578125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 3172,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001247.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      3
+    ],
+    "squared_distance0": 420.86320334149735,
+    "squared_distance1": 419.2622519438221,
+    "relative_distance_gap": 0.0019056099152852742,
+    "foreground_fraction": 0.19828125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 6111,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007375.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 379.9634795191405,
+    "squared_distance1": 378.457217878295,
+    "relative_distance_gap": 0.0019860502831928295,
+    "foreground_fraction": 0.1015625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 4890,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_004815.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      0,
+      3
+    ],
+    "squared_distance0": 1343.4822191193064,
+    "squared_distance1": 1315.8065777322386,
+    "relative_distance_gap": 0.01040715901929654,
+    "foreground_fraction": 0.2359375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 7039,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009269.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 1969.549169165003,
+    "squared_distance1": 1306.7319048040558,
+    "relative_distance_gap": 0.20230781468269313,
+    "foreground_fraction": 0.02125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 5897,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006946.jpg",
+    "country": "Japan",
+    "category_counts": [
+      2,
+      0,
+      1,
+      5
+    ],
+    "squared_distance0": 1149.0661044115907,
+    "squared_distance1": 1037.8248166036478,
+    "relative_distance_gap": 0.05086732344030235,
+    "foreground_fraction": 0.22296875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 7732,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010686.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "squared_distance0": 1047.3552391636817,
+    "squared_distance1": 992.9762893104403,
+    "relative_distance_gap": 0.02665201664256455,
+    "foreground_fraction": 0.68890625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 3427,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001793.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      2
+    ],
+    "squared_distance0": 940.0563297119289,
+    "squared_distance1": 924.007152467038,
+    "relative_distance_gap": 0.008609780406260866,
+    "foreground_fraction": 0.8
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 5062,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_005146.jpg",
+    "country": "Japan",
+    "category_counts": [
+      3,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 851.2210034716998,
+    "squared_distance1": 811.4336005831897,
+    "relative_distance_gap": 0.023930047041325595,
+    "foreground_fraction": 0.2671875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 6471,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_008081.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 810.6906930673557,
+    "squared_distance1": 809.4541549867362,
+    "relative_distance_gap": 0.0007632268695633655,
+    "foreground_fraction": 0.7109375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 3236,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001420.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 832.8859028773917,
+    "squared_distance1": 794.1711858359538,
+    "relative_distance_gap": 0.023794320008803726,
+    "foreground_fraction": 0.04375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 8141,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011570.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 880.2130446112484,
+    "squared_distance1": 785.8309791518633,
+    "relative_distance_gap": 0.056650403058499804,
+    "foreground_fraction": 0.43015625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 3297,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001536.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 918.1270933855785,
+    "squared_distance1": 781.6217283133955,
+    "relative_distance_gap": 0.08030913940316188,
+    "foreground_fraction": 0.5709375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 4761,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_004569.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "squared_distance0": 1350.7001080688171,
+    "squared_distance1": 770.613517016377,
+    "relative_distance_gap": 0.2734563075411083,
+    "foreground_fraction": 0.809375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 7169,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009509.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      4,
+      1
+    ],
+    "squared_distance0": 790.6826353093793,
+    "squared_distance1": 767.4271474145185,
+    "relative_distance_gap": 0.014925448869337974,
+    "foreground_fraction": 0.491875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 4722,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_004476.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      1,
+      4
+    ],
+    "squared_distance0": 910.5672649584961,
+    "squared_distance1": 762.0634900185846,
+    "relative_distance_gap": 0.08878455361293795,
+    "foreground_fraction": 0.745
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 4298,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003624.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 910.0902301618013,
+    "squared_distance1": 738.3094694242175,
+    "relative_distance_gap": 0.1042106236616793,
+    "foreground_fraction": 0.6496875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 6170,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007500.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "squared_distance0": 988.309196041758,
+    "squared_distance1": 735.6314166463361,
+    "relative_distance_gap": 0.14656988618733696,
+    "foreground_fraction": 0.598125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 5932,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007018.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 901.3863532037443,
+    "squared_distance1": 733.2669334281267,
+    "relative_distance_gap": 0.10284714266351863,
+    "foreground_fraction": 0.61875
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 7694,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010607.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "squared_distance0": 766.8904212442518,
+    "squared_distance1": 724.9193302975084,
+    "relative_distance_gap": 0.028134345484313254,
+    "foreground_fraction": 0.0759375
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 7163,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009492.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      1
+    ],
+    "squared_distance0": 815.7447041571503,
+    "squared_distance1": 720.7621732092634,
+    "relative_distance_gap": 0.06181718568724388,
+    "foreground_fraction": 0.3628125
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 5092,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_005199.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 821.628894508867,
+    "squared_distance1": 717.8679887943589,
+    "relative_distance_gap": 0.06739923077458478,
+    "foreground_fraction": 0.820625
+  },
+  {
+    "experiment": "T02",
+    "region": "whole",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 8739,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012810.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 788.4740400148995,
+    "squared_distance1": 704.3277061676948,
+    "relative_distance_gap": 0.0563680569522272,
+    "foreground_fraction": 0.25515625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 2108,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_008139.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      4
+    ],
+    "squared_distance0": 29.3124523857862,
+    "squared_distance1": 192.66696508679763,
+    "relative_distance_gap": 0.7358993665310748,
+    "foreground_fraction": 0.3153125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 422,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_001630.jpg",
+    "country": "India",
+    "category_counts": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 33.35478678825399,
+    "squared_distance1": 235.70146965516707,
+    "relative_distance_gap": 0.752060872107852,
+    "foreground_fraction": 0.2659375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 2097,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_008105.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      4
+    ],
+    "squared_distance0": 33.73822781156653,
+    "squared_distance1": 201.24974974664627,
+    "relative_distance_gap": 0.7128514559583485,
+    "foreground_fraction": 0.3046875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 2050,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_007920.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 34.97014736173085,
+    "squared_distance1": 206.52206849819387,
+    "relative_distance_gap": 0.7103828192788213,
+    "foreground_fraction": 0.21375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 2552,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_009766.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 35.74833818381248,
+    "squared_distance1": 201.19810552217876,
+    "relative_distance_gap": 0.6982580736415706,
+    "foreground_fraction": 0.18359375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 748,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_002968.jpg",
+    "country": "India",
+    "category_counts": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 36.18545490209385,
+    "squared_distance1": 237.95533492913424,
+    "relative_distance_gap": 0.7360082392381591,
+    "foreground_fraction": 0.12546875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 346,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_001314.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      4
+    ],
+    "squared_distance0": 36.72586583280565,
+    "squared_distance1": 223.346032613489,
+    "relative_distance_gap": 0.7175714404192761,
+    "foreground_fraction": 0.48296875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 2348,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_008993.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 36.83250948297601,
+    "squared_distance1": 218.52519239700388,
+    "relative_distance_gap": 0.7115222355792693,
+    "foreground_fraction": 0.18
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 418,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_001605.jpg",
+    "country": "India",
+    "category_counts": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 36.92621221054511,
+    "squared_distance1": 179.6762323434243,
+    "relative_distance_gap": 0.6590415931215914,
+    "foreground_fraction": 0.25765625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 6,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_000043.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      6
+    ],
+    "squared_distance0": 36.94556137460245,
+    "squared_distance1": 189.7841533691411,
+    "relative_distance_gap": 0.6741004026193974,
+    "foreground_fraction": 0.24046875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 1739,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_006692.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 37.13193977068088,
+    "squared_distance1": 230.18905741210773,
+    "relative_distance_gap": 0.7221921198708471,
+    "foreground_fraction": 0.3234375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 2248,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_008636.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      3
+    ],
+    "squared_distance0": 37.14606361719217,
+    "squared_distance1": 241.76790393553372,
+    "relative_distance_gap": 0.7336378386272815,
+    "foreground_fraction": 0.5121875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 100,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_000472.jpg",
+    "country": "India",
+    "category_counts": [
+      1,
+      0,
+      1,
+      2
+    ],
+    "squared_distance0": 37.67491981565777,
+    "squared_distance1": 256.68858811668025,
+    "relative_distance_gap": 0.7440245220591835,
+    "foreground_fraction": 0.2546875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 1460,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_005619.jpg",
+    "country": "India",
+    "category_counts": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 37.9145277538085,
+    "squared_distance1": 230.5334173866297,
+    "relative_distance_gap": 0.7175278973808232,
+    "foreground_fraction": 0.2259375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 1731,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_006670.jpg",
+    "country": "India",
+    "category_counts": [
+      2,
+      0,
+      2,
+      1
+    ],
+    "squared_distance0": 38.287487998335536,
+    "squared_distance1": 225.60433773979614,
+    "relative_distance_gap": 0.7098243729888819,
+    "foreground_fraction": 0.0878125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 66,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_000323.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      3
+    ],
+    "squared_distance0": 38.36503173514126,
+    "squared_distance1": 190.01468548417654,
+    "relative_distance_gap": 0.6640241769079824,
+    "foreground_fraction": 0.25953125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 1909,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_007362.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      2,
+      5
+    ],
+    "squared_distance0": 38.54206011768477,
+    "squared_distance1": 209.66048077899939,
+    "relative_distance_gap": 0.689430575702864,
+    "foreground_fraction": 0.31421875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 1623,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_006229.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 38.64317818042618,
+    "squared_distance1": 222.6395110327909,
+    "relative_distance_gap": 0.7042040688054018,
+    "foreground_fraction": 0.2875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 2019,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_007761.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 39.65464446557269,
+    "squared_distance1": 263.82138417433436,
+    "relative_distance_gap": 0.7386637445910078,
+    "foreground_fraction": 0.23375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 1269,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_004827.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 39.75417607084063,
+    "squared_distance1": 195.20608240050916,
+    "relative_distance_gap": 0.6616093604128538,
+    "foreground_fraction": 0.23375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 3208,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001351.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 391.03695867329435,
+    "squared_distance1": 391.5148469930961,
+    "relative_distance_gap": 0.0006106794672779687,
+    "foreground_fraction": 0.01125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 2676,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000193.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "squared_distance0": 198.7159642728438,
+    "squared_distance1": 199.07130082039518,
+    "relative_distance_gap": 0.0008932828643171867,
+    "foreground_fraction": 0.0715625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 11617,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003410.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 173.26533914060496,
+    "squared_distance1": 173.5958520214793,
+    "relative_distance_gap": 0.000952867859811617,
+    "foreground_fraction": 0.063125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 10615,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002165.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 158.62836072999744,
+    "squared_distance1": 158.97627921371367,
+    "relative_distance_gap": 0.0010954452169775898,
+    "foreground_fraction": 0.1178125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 5933,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007019.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 319.9125585554684,
+    "squared_distance1": 320.72553904086647,
+    "relative_distance_gap": 0.00126901676383021,
+    "foreground_fraction": 0.0196875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 8015,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011304.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 342.9072447151016,
+    "squared_distance1": 343.8931585869298,
+    "relative_distance_gap": 0.001435517316367412,
+    "foreground_fraction": 0.0075
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 7826,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010900.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 166.1563532287691,
+    "squared_distance1": 166.6577532365359,
+    "relative_distance_gap": 0.0015065467419395223,
+    "foreground_fraction": 0.16015625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 8483,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012310.jpg",
+    "country": "Japan",
+    "category_counts": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 309.11941404561844,
+    "squared_distance1": 310.0697407185003,
+    "relative_distance_gap": 0.0015347921803377104,
+    "foreground_fraction": 0.0196875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 4848,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_004727.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 216.98916735037741,
+    "squared_distance1": 217.75711196917766,
+    "relative_distance_gap": 0.0017664202210130348,
+    "foreground_fraction": 0.01125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 12075,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003974.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 387.80349336407556,
+    "squared_distance1": 389.24234988661675,
+    "relative_distance_gap": 0.0018517009453674917,
+    "foreground_fraction": 0.04796875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 7411,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010045.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 209.11692874312357,
+    "squared_distance1": 209.92550526809032,
+    "relative_distance_gap": 0.00192958149184747,
+    "foreground_fraction": 0.089375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 5179,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_005386.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 705.3854085468745,
+    "squared_distance1": 708.6140677129848,
+    "relative_distance_gap": 0.0022833524483689286,
+    "foreground_fraction": 0.009375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 10831,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002432.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 251.7432981338105,
+    "squared_distance1": 252.9627033447039,
+    "relative_distance_gap": 0.002416070360410227,
+    "foreground_fraction": 0.0265625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 2489,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_009526.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 180.97992458519647,
+    "squared_distance1": 181.93274816607234,
+    "relative_distance_gap": 0.0026254899660914117,
+    "foreground_fraction": 0.0371875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 2744,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000337.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 147.52232132452835,
+    "squared_distance1": 148.35809888203352,
+    "relative_distance_gap": 0.0028247139737117084,
+    "foreground_fraction": 0.170625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 7490,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010191.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 246.69026414295845,
+    "squared_distance1": 248.14007704773837,
+    "relative_distance_gap": 0.002929919174501856,
+    "foreground_fraction": 0.0725
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 5919,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006990.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 306.35535110421597,
+    "squared_distance1": 308.1639927563651,
+    "relative_distance_gap": 0.0029431809921339775,
+    "foreground_fraction": 0.09203125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 12580,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_004606.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 898.3354106777467,
+    "squared_distance1": 903.9897908037112,
+    "relative_distance_gap": 0.003137269634423785,
+    "foreground_fraction": 0.0025
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 6037,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007230.jpg",
+    "country": "Japan",
+    "category_counts": [
+      2,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 180.51693422452848,
+    "squared_distance1": 181.66510867153795,
+    "relative_distance_gap": 0.003170158403847075,
+    "foreground_fraction": 0.03890625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 3424,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001784.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 156.7576963947002,
+    "squared_distance1": 157.78435436543913,
+    "relative_distance_gap": 0.0032639768458870956,
+    "foreground_fraction": 0.22875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 2057,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_007962.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 5412.452976596998,
+    "squared_distance1": 5461.7180456603355,
+    "relative_distance_gap": 0.00453046664085944,
+    "foreground_fraction": 0.00140625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 1220,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_004632.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "squared_distance0": 2223.901013255207,
+    "squared_distance1": 2253.7095472840847,
+    "relative_distance_gap": 0.006657241317853111,
+    "foreground_fraction": 0.00359375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 7104,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009389.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 2222.213064234494,
+    "squared_distance1": 2274.487119701482,
+    "relative_distance_gap": 0.01162498128154766,
+    "foreground_fraction": 0.001875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 2218,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_008524.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1482.3448167090714,
+    "squared_distance1": 1548.2650818235395,
+    "relative_distance_gap": 0.02175148479069707,
+    "foreground_fraction": 0.0028125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 813,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_003177.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1300.8918971682333,
+    "squared_distance1": 1322.0453145870727,
+    "relative_distance_gap": 0.008064782231170221,
+    "foreground_fraction": 0.00390625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 1558,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_005995.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1277.664714729114,
+    "squared_distance1": 1293.4454110346517,
+    "relative_distance_gap": 0.00613769754449937,
+    "foreground_fraction": 0.003125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 3879,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002785.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "squared_distance0": 1255.7363920972755,
+    "squared_distance1": 1275.102564616286,
+    "relative_distance_gap": 0.007652076189058869,
+    "foreground_fraction": 0.00515625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 2400,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_009165.jpg",
+    "country": "India",
+    "category_counts": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 1127.7092071865745,
+    "squared_distance1": 1192.181559942196,
+    "relative_distance_gap": 0.027791115715080004,
+    "foreground_fraction": 0.0046875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 1286,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_004908.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1101.338923026591,
+    "squared_distance1": 1139.5397042756308,
+    "relative_distance_gap": 0.017047233519750935,
+    "foreground_fraction": 0.00703125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 1153,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_004414.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1098.6256872910753,
+    "squared_distance1": 1163.6690383719865,
+    "relative_distance_gap": 0.02875105102048428,
+    "foreground_fraction": 0.001875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 2215,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_008512.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1069.2034592491182,
+    "squared_distance1": 1250.1840616832296,
+    "relative_distance_gap": 0.07802948011092206,
+    "foreground_fraction": 0.00234375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 2391,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_009138.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      3
+    ],
+    "squared_distance0": 1011.9014986140797,
+    "squared_distance1": 1125.2304817358538,
+    "relative_distance_gap": 0.05302853738739036,
+    "foreground_fraction": 0.0125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 2531,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_009688.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 957.9290587115926,
+    "squared_distance1": 992.2700375224712,
+    "relative_distance_gap": 0.01760896047854438,
+    "foreground_fraction": 0.00625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 2222,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_008535.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 925.9058872448272,
+    "squared_distance1": 999.3216494407728,
+    "relative_distance_gap": 0.038133550864504796,
+    "foreground_fraction": 0.003125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 12580,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_004606.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 898.3354106777467,
+    "squared_distance1": 903.9897908037112,
+    "relative_distance_gap": 0.003137269634423785,
+    "foreground_fraction": 0.0025
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 646,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_002523.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      3
+    ],
+    "squared_distance0": 881.3859411668448,
+    "squared_distance1": 938.7958379042301,
+    "relative_distance_gap": 0.03154074906006604,
+    "foreground_fraction": 0.009375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 1842,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_007123.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "squared_distance0": 864.6451731305048,
+    "squared_distance1": 1024.5880880587904,
+    "relative_distance_gap": 0.08466022603667248,
+    "foreground_fraction": 0.00921875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 1073,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_004110.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 860.399900031462,
+    "squared_distance1": 887.2034292051088,
+    "relative_distance_gap": 0.015337307228268857,
+    "foreground_fraction": 0.006875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 1094,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_004191.jpg",
+    "country": "India",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 857.2655965839748,
+    "squared_distance1": 904.7683355859908,
+    "relative_distance_gap": 0.026959037584205793,
+    "foreground_fraction": 0.0021875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 584,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_002209.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 831.0514036734257,
+    "squared_distance1": 897.5326074905487,
+    "relative_distance_gap": 0.03845992059845363,
+    "foreground_fraction": 0.0103125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 4847,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_004726.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 153.8404762933897,
+    "squared_distance1": 34.4068687135959,
+    "relative_distance_gap": 0.6344504225297934,
+    "foreground_fraction": 0.385
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 8499,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012339.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      2
+    ],
+    "squared_distance0": 136.79555438409443,
+    "squared_distance1": 35.709965797190605,
+    "relative_distance_gap": 0.5859846599730466,
+    "foreground_fraction": 0.463125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 8086,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011433.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 169.06953045468532,
+    "squared_distance1": 37.36810529665135,
+    "relative_distance_gap": 0.6379719699787407,
+    "foreground_fraction": 0.27046875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 6901,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_008995.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 170.83808476386557,
+    "squared_distance1": 39.95809409726634,
+    "relative_distance_gap": 0.6208840756682795,
+    "foreground_fraction": 0.33515625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 7061,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009305.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 172.56008799313457,
+    "squared_distance1": 41.50624679285201,
+    "relative_distance_gap": 0.6122113564998626,
+    "foreground_fraction": 0.38
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 5751,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006620.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 119.58088651615392,
+    "squared_distance1": 42.361982659369716,
+    "relative_distance_gap": 0.47682805825238045,
+    "foreground_fraction": 0.350625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 7458,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010139.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 183.9561089288187,
+    "squared_distance1": 42.95145753365576,
+    "relative_distance_gap": 0.6214189045938316,
+    "foreground_fraction": 0.2125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 5445,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_005970.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 249.73650172998495,
+    "squared_distance1": 43.41261714991417,
+    "relative_distance_gap": 0.7038188801945541,
+    "foreground_fraction": 0.3771875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 4439,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003893.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      3,
+      3,
+      1
+    ],
+    "squared_distance0": 179.7763596442249,
+    "squared_distance1": 44.296593434980636,
+    "relative_distance_gap": 0.6046234690420432,
+    "foreground_fraction": 0.14015625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 3616,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002214.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 141.3019517566056,
+    "squared_distance1": 45.296457364494145,
+    "relative_distance_gap": 0.5145032845901985,
+    "foreground_fraction": 0.34
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 6220,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007587.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 195.97594533303146,
+    "squared_distance1": 45.41809076389422,
+    "relative_distance_gap": 0.6237016332445121,
+    "foreground_fraction": 0.2953125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 5382,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_005842.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 148.65167558024194,
+    "squared_distance1": 45.715628761607746,
+    "relative_distance_gap": 0.5295954850389454,
+    "foreground_fraction": 0.37640625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 6494,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_008143.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      1
+    ],
+    "squared_distance0": 159.8655012367984,
+    "squared_distance1": 45.71956822525485,
+    "relative_distance_gap": 0.5552248191477375,
+    "foreground_fraction": 0.13578125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 3058,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000973.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 163.43038663769536,
+    "squared_distance1": 46.05010484068139,
+    "relative_distance_gap": 0.5603399198112456,
+    "foreground_fraction": 0.3875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 8104,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011481.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 221.38439636486885,
+    "squared_distance1": 46.50554122896411,
+    "relative_distance_gap": 0.6528011343264825,
+    "foreground_fraction": 0.27
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 3505,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001972.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "squared_distance0": 157.13563677189288,
+    "squared_distance1": 46.53697922706562,
+    "relative_distance_gap": 0.5430217361444055,
+    "foreground_fraction": 0.28828125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 5599,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006307.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 193.00176111227498,
+    "squared_distance1": 47.34242489634419,
+    "relative_distance_gap": 0.6060447670271798,
+    "foreground_fraction": 0.2228125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 2750,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000353.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      4,
+      1,
+      0
+    ],
+    "squared_distance0": 199.49608281758864,
+    "squared_distance1": 47.79051200254278,
+    "relative_distance_gap": 0.6134807708658521,
+    "foreground_fraction": 0.294375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 7263,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009717.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 131.91889951275152,
+    "squared_distance1": 48.33755053328465,
+    "relative_distance_gap": 0.4636802120430132,
+    "foreground_fraction": 0.33
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 7997,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011267.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 190.4693029188853,
+    "squared_distance1": 48.564534725985084,
+    "relative_distance_gap": 0.5936597495611745,
+    "foreground_fraction": 0.159375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 498,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_001914.jpg",
+    "country": "India",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 838.9350657255535,
+    "squared_distance1": 838.5791258162158,
+    "relative_distance_gap": 0.0002121829497076254,
+    "foreground_fraction": 0.004375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 8599,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012529.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 390.1617590034178,
+    "squared_distance1": 389.8339539827251,
+    "relative_distance_gap": 0.0004202651568913029,
+    "foreground_fraction": 0.0253125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 521,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_002014.jpg",
+    "country": "India",
+    "category_counts": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 217.60576510154925,
+    "squared_distance1": 217.36897977148325,
+    "relative_distance_gap": 0.0005443656967604304,
+    "foreground_fraction": 0.0346875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 8467,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012279.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 189.28851917287983,
+    "squared_distance1": 189.0129051564498,
+    "relative_distance_gap": 0.0007285566447936638,
+    "foreground_fraction": 0.015625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 8011,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011296.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      4,
+      0,
+      0
+    ],
+    "squared_distance0": 145.64496831951834,
+    "squared_distance1": 145.38542496394848,
+    "relative_distance_gap": 0.000891808421249881,
+    "foreground_fraction": 0.1246875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 1488,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_005760.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 301.10072845642856,
+    "squared_distance1": 300.53795195354365,
+    "relative_distance_gap": 0.0009354061186714435,
+    "foreground_fraction": 0.03515625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 2431,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_009287.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 760.6201762489419,
+    "squared_distance1": 758.9191147125913,
+    "relative_distance_gap": 0.0011194587375718405,
+    "foreground_fraction": 0.00421875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 3742,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002467.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 311.5549985561044,
+    "squared_distance1": 310.8468142127689,
+    "relative_distance_gap": 0.0011378250011596597,
+    "foreground_fraction": 0.0171875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 1584,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_006097.jpg",
+    "country": "India",
+    "category_counts": [
+      2,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 475.97471958503166,
+    "squared_distance1": 474.87791547149516,
+    "relative_distance_gap": 0.00115349537152127,
+    "foreground_fraction": 0.034375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 6726,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_008656.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 145.3428933217892,
+    "squared_distance1": 144.8843566487302,
+    "relative_distance_gap": 0.001579922881485381,
+    "foreground_fraction": 0.04921875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 9761,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_001087.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 183.74215863641666,
+    "squared_distance1": 183.11218396986703,
+    "relative_distance_gap": 0.0017172337720579515,
+    "foreground_fraction": 0.13125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 7040,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009271.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 336.04919879408226,
+    "squared_distance1": 334.8694336115587,
+    "relative_distance_gap": 0.0017584325811513242,
+    "foreground_fraction": 0.020625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 2382,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_009122.jpg",
+    "country": "India",
+    "category_counts": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 221.32707805238934,
+    "squared_distance1": 220.51683850603143,
+    "relative_distance_gap": 0.001833768704272237,
+    "foreground_fraction": 0.02859375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 11008,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002642.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 415.75700616263634,
+    "squared_distance1": 414.2213851540749,
+    "relative_distance_gap": 0.0018501939624299042,
+    "foreground_fraction": 0.04015625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 9605,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000895.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      2,
+      0,
+      0
+    ],
+    "squared_distance0": 154.4298637859352,
+    "squared_distance1": 153.78973285256538,
+    "relative_distance_gap": 0.00207686643014008,
+    "foreground_fraction": 0.23125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 107,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_000493.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 171.83735699968196,
+    "squared_distance1": 171.05414920756104,
+    "relative_distance_gap": 0.002284127130426934,
+    "foreground_fraction": 0.25390625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 9395,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000627.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 264.33314870485515,
+    "squared_distance1": 263.1204863264428,
+    "relative_distance_gap": 0.0022990881053277603,
+    "foreground_fraction": 0.045
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 28,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_000128.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1961.9618268997217,
+    "squared_distance1": 1952.6017092803913,
+    "relative_distance_gap": 0.0023911012128989746,
+    "foreground_fraction": 0.001875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 33,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_000155.jpg",
+    "country": "India",
+    "category_counts": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 276.8444262222961,
+    "squared_distance1": 275.51426465279565,
+    "relative_distance_gap": 0.0024081481679831675,
+    "foreground_fraction": 0.019375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 8580,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012491.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 169.34340767657434,
+    "squared_distance1": 168.5189053682497,
+    "relative_distance_gap": 0.0024403500375469608,
+    "foreground_fraction": 0.15859375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 10007,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_001400.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 6334.114814749035,
+    "squared_distance1": 5996.278504597093,
+    "relative_distance_gap": 0.027398664535857396,
+    "foreground_fraction": 0.00140625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 1121,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_004298.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 3971.388688458616,
+    "squared_distance1": 3689.720954969968,
+    "relative_distance_gap": 0.036765918593823055,
+    "foreground_fraction": 0.00234375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 9899,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_001264.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 4017.8479945599943,
+    "squared_distance1": 3631.803961537407,
+    "relative_distance_gap": 0.050465568268747,
+    "foreground_fraction": 0.0025
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 889,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_003475.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 3638.186740118943,
+    "squared_distance1": 3538.710252015968,
+    "relative_distance_gap": 0.013860654292793994,
+    "foreground_fraction": 0.001875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 1863,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_007185.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 3226.0723100744167,
+    "squared_distance1": 3115.1500626651155,
+    "relative_distance_gap": 0.017492250056731672,
+    "foreground_fraction": 0.00234375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 4222,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003471.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 3437.480844640982,
+    "squared_distance1": 2994.961523121517,
+    "relative_distance_gap": 0.06879491431392236,
+    "foreground_fraction": 0.003125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 2867,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000601.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 3458.1793308923093,
+    "squared_distance1": 2970.5695214338934,
+    "relative_distance_gap": 0.07584832144780042,
+    "foreground_fraction": 0.00125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 1774,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_006845.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 3021.248008654374,
+    "squared_distance1": 2961.9908201266408,
+    "relative_distance_gap": 0.009903864816943317,
+    "foreground_fraction": 0.001875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 2991,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000842.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 3083.603138536249,
+    "squared_distance1": 2832.6902907137055,
+    "relative_distance_gap": 0.04241048061984871,
+    "foreground_fraction": 0.001875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 5784,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006689.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 2908.4126036982584,
+    "squared_distance1": 2809.6000127962884,
+    "relative_distance_gap": 0.017280932647285325,
+    "foreground_fraction": 0.00140625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 4091,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003187.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 3297.073121848137,
+    "squared_distance1": 2774.48229225969,
+    "relative_distance_gap": 0.0860719855037736,
+    "foreground_fraction": 0.003125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 5481,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006035.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 2971.20064981912,
+    "squared_distance1": 2674.370625825058,
+    "relative_distance_gap": 0.05257750004408411,
+    "foreground_fraction": 0.00234375
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 8717,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012764.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 2771.262193493258,
+    "squared_distance1": 2445.82059781165,
+    "relative_distance_gap": 0.06237999447200802,
+    "foreground_fraction": 0.00125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 3564,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002093.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 2777.5494566212747,
+    "squared_distance1": 2445.397476496029,
+    "relative_distance_gap": 0.06359474533795455,
+    "foreground_fraction": 0.00125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 5825,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006784.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 2723.5190076905656,
+    "squared_distance1": 2423.483299120161,
+    "relative_distance_gap": 0.058293292033964085,
+    "foreground_fraction": 0.00328125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 5749,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006617.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 2827.8941023386365,
+    "squared_distance1": 2377.573521585232,
+    "relative_distance_gap": 0.08650915024113703,
+    "foreground_fraction": 0.0046875
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 3966,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002962.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 2439.417507362998,
+    "squared_distance1": 2314.2294422582,
+    "relative_distance_gap": 0.026335162546047723,
+    "foreground_fraction": 0.00140625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 10231,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_001689.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 2577.919575722106,
+    "squared_distance1": 2248.502882323284,
+    "relative_distance_gap": 0.06825276822788308,
+    "foreground_fraction": 0.00140625
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 1213,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_004606.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 2450.0738335035303,
+    "squared_distance1": 2203.013772789059,
+    "relative_distance_gap": 0.05309594007651181,
+    "foreground_fraction": 0.0028125
+  },
+  {
+    "experiment": "T02",
+    "region": "foreground",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 3065,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000994.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 2538.0393177377296,
+    "squared_distance1": 2170.956563782941,
+    "relative_distance_gap": 0.07795350923862923,
+    "foreground_fraction": 0.00375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 3506,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001975.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 42.40647895141567,
+    "squared_distance1": 320.949770316296,
+    "relative_distance_gap": 0.7665845624679394,
+    "foreground_fraction": 0.03125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 7935,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011136.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 45.41352299499006,
+    "squared_distance1": 321.9307503844697,
+    "relative_distance_gap": 0.7527468030074408,
+    "foreground_fraction": 0.0175
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 3943,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002918.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 46.28794613476985,
+    "squared_distance1": 355.6132596159043,
+    "relative_distance_gap": 0.7696551019382344,
+    "foreground_fraction": 0.0525
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 8292,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011881.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 47.11151646185149,
+    "squared_distance1": 286.4844305390032,
+    "relative_distance_gap": 0.7175534242223226,
+    "foreground_fraction": 0.0175
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 2705,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000264.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 47.9595112289167,
+    "squared_distance1": 305.3265015344874,
+    "relative_distance_gap": 0.7284947068593105,
+    "foreground_fraction": 0.0425
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 4165,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003340.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 49.41839755661005,
+    "squared_distance1": 316.6013180785683,
+    "relative_distance_gap": 0.7299686577218879,
+    "foreground_fraction": 0.09375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 6382,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007917.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      2,
+      0,
+      1
+    ],
+    "squared_distance0": 52.000183885203896,
+    "squared_distance1": 303.4472896609506,
+    "relative_distance_gap": 0.7074100239542047,
+    "foreground_fraction": 0.0240625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 6173,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007503.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 52.879324321568994,
+    "squared_distance1": 335.17153465422035,
+    "relative_distance_gap": 0.7274618875415597,
+    "foreground_fraction": 0.09078125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 3845,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002709.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 53.39224598650749,
+    "squared_distance1": 352.70758401528514,
+    "relative_distance_gap": 0.7370486661554535,
+    "foreground_fraction": 0.0596875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 3211,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001357.jpg",
+    "country": "Japan",
+    "category_counts": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 54.07394757842836,
+    "squared_distance1": 320.59582102307377,
+    "relative_distance_gap": 0.7113514240539578,
+    "foreground_fraction": 0.05390625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 5419,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_005917.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 54.28358527898395,
+    "squared_distance1": 372.48165570261403,
+    "relative_distance_gap": 0.745604467907804,
+    "foreground_fraction": 0.1071875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 5378,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_005836.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "squared_distance0": 54.31175563293528,
+    "squared_distance1": 312.3812626868861,
+    "relative_distance_gap": 0.7037753493001289,
+    "foreground_fraction": 0.104375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 6172,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007502.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      3,
+      2,
+      0
+    ],
+    "squared_distance0": 55.36568699932993,
+    "squared_distance1": 239.18746673838007,
+    "relative_distance_gap": 0.6240699765270123,
+    "foreground_fraction": 0.0825
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 6201,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007550.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      5
+    ],
+    "squared_distance0": 55.53670835818612,
+    "squared_distance1": 341.9764199232305,
+    "relative_distance_gap": 0.7205792493028341,
+    "foreground_fraction": 0.0165625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 2794,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000433.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "squared_distance0": 55.95151351101118,
+    "squared_distance1": 355.6195240845436,
+    "relative_distance_gap": 0.7281076246866819,
+    "foreground_fraction": 0.075
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 3679,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002333.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 56.051157501304075,
+    "squared_distance1": 294.37446051492856,
+    "relative_distance_gap": 0.6800966903127063,
+    "foreground_fraction": 0.0503125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 8732,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012795.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 56.36553997171627,
+    "squared_distance1": 334.65246652934957,
+    "relative_distance_gap": 0.7116984945215682,
+    "foreground_fraction": 0.0175
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 3574,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002110.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 56.77406754052056,
+    "squared_distance1": 370.41183289827285,
+    "relative_distance_gap": 0.7341950308649989,
+    "foreground_fraction": 0.07421875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 3831,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002678.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      3,
+      1,
+      0
+    ],
+    "squared_distance0": 56.96350619802876,
+    "squared_distance1": 412.5813509883043,
+    "relative_distance_gap": 0.7573671382991061,
+    "foreground_fraction": 0.04390625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "near_center",
+    "image_index": 7507,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010253.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      5
+    ],
+    "squared_distance0": 57.23761269561906,
+    "squared_distance1": 308.17376683490465,
+    "relative_distance_gap": 0.6867223304914187,
+    "foreground_fraction": 0.1303125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 7446,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010107.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "squared_distance0": 363.01986807619704,
+    "squared_distance1": 363.5286545528073,
+    "relative_distance_gap": 0.0007002787298627306,
+    "foreground_fraction": 0.316875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 10941,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002561.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 237.21563466367965,
+    "squared_distance1": 237.59531477607504,
+    "relative_distance_gap": 0.0007996448119896739,
+    "foreground_fraction": 0.0140625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 8165,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011620.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 279.0414970902241,
+    "squared_distance1": 279.4882962263632,
+    "relative_distance_gap": 0.0007999557794151158,
+    "foreground_fraction": 0.0065625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 1199,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_004554.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 183.7336181085149,
+    "squared_distance1": 184.0304753751923,
+    "relative_distance_gap": 0.0008071948075881753,
+    "foreground_fraction": 0.03265625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 9377,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000600.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 233.47329361493937,
+    "squared_distance1": 233.85942946353708,
+    "relative_distance_gap": 0.0008262546779393324,
+    "foreground_fraction": 0.00328125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 10547,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002079.jpg",
+    "country": "United_States",
+    "category_counts": [
+      3,
+      4,
+      0,
+      0
+    ],
+    "squared_distance0": 232.3931295600419,
+    "squared_distance1": 232.7830771813535,
+    "relative_distance_gap": 0.0008382793781376154,
+    "foreground_fraction": 0.19484375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 5637,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006386.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 482.952764300052,
+    "squared_distance1": 483.91379085387166,
+    "relative_distance_gap": 0.0009939598682950016,
+    "foreground_fraction": 0.17875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 11161,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002831.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 556.9966460429711,
+    "squared_distance1": 558.40368333375,
+    "relative_distance_gap": 0.001261463936957213,
+    "foreground_fraction": 0.0815625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 11437,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003172.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 394.9492181359457,
+    "squared_distance1": 395.9738246689722,
+    "relative_distance_gap": 0.001295456672235564,
+    "foreground_fraction": 0.04875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 7124,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009425.jpg",
+    "country": "Japan",
+    "category_counts": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 287.0720208805998,
+    "squared_distance1": 287.81751383042734,
+    "relative_distance_gap": 0.001296758602854534,
+    "foreground_fraction": 0.0184375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 4392,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003808.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 428.7472738498756,
+    "squared_distance1": 430.0142832515369,
+    "relative_distance_gap": 0.001475391383305287,
+    "foreground_fraction": 0.47625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 2925,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000721.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 438.8415183451386,
+    "squared_distance1": 440.1554625194498,
+    "relative_distance_gap": 0.001494822169945157,
+    "foreground_fraction": 0.16171875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 4619,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_004254.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 280.76924156256706,
+    "squared_distance1": 281.66548331575484,
+    "relative_distance_gap": 0.0015935035899173452,
+    "foreground_fraction": 0.015
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 9525,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000795.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "squared_distance0": 206.06933500253876,
+    "squared_distance1": 207.01061325341666,
+    "relative_distance_gap": 0.002278682988249672,
+    "foreground_fraction": 0.121875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 8610,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012546.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 148.17874451818017,
+    "squared_distance1": 148.94705728307596,
+    "relative_distance_gap": 0.0025858163789145164,
+    "foreground_fraction": 0.06328125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 10726,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002303.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "squared_distance0": 306.4174802371853,
+    "squared_distance1": 308.18204377112005,
+    "relative_distance_gap": 0.0028710785885849273,
+    "foreground_fraction": 0.0734375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 1298,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_004965.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 244.3057212219394,
+    "squared_distance1": 245.78053659358798,
+    "relative_distance_gap": 0.003009297543298433,
+    "foreground_fraction": 0.22859375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 4217,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003463.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      2,
+      1,
+      0
+    ],
+    "squared_distance0": 321.17053143112395,
+    "squared_distance1": 323.1130004448611,
+    "relative_distance_gap": 0.0030149288591641895,
+    "foreground_fraction": 0.266875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 11246,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002933.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 233.07189277529542,
+    "squared_distance1": 234.4979826606818,
+    "relative_distance_gap": 0.003050003775492685,
+    "foreground_fraction": 0.01796875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "ambiguous",
+    "image_index": 2485,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_009486.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 226.80901081747948,
+    "squared_distance1": 228.25090940887443,
+    "relative_distance_gap": 0.0031685906125895175,
+    "foreground_fraction": 0.175
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 7039,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009269.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 1280.4130928305458,
+    "squared_distance1": 1929.2042341549993,
+    "relative_distance_gap": 0.20213971798743824,
+    "foreground_fraction": 0.02125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 4890,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_004815.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      0,
+      3
+    ],
+    "squared_distance0": 1042.1259151062454,
+    "squared_distance1": 1063.8023393696228,
+    "relative_distance_gap": 0.010293049735814623,
+    "foreground_fraction": 0.2359375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 5932,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007018.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 1024.7810290277826,
+    "squared_distance1": 1223.3542782608317,
+    "relative_distance_gap": 0.08832797945446638,
+    "foreground_fraction": 0.61875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 4867,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_004765.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 982.8723970887522,
+    "squared_distance1": 1039.8212470026008,
+    "relative_distance_gap": 0.028154955685061975,
+    "foreground_fraction": 0.9
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 6170,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007500.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "squared_distance0": 934.627445371178,
+    "squared_distance1": 1017.8836407649198,
+    "relative_distance_gap": 0.042640574993354226,
+    "foreground_fraction": 0.598125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 8089,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011446.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 892.987347661182,
+    "squared_distance1": 1167.675998285161,
+    "relative_distance_gap": 0.13330108053037193,
+    "foreground_fraction": 0.58875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 3614,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002211.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 892.936977631954,
+    "squared_distance1": 1140.4778633875537,
+    "relative_distance_gap": 0.12173653932391303,
+    "foreground_fraction": 0.8375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 4727,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_004484.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 872.0707102754631,
+    "squared_distance1": 915.3936823589644,
+    "relative_distance_gap": 0.024237110547220702,
+    "foreground_fraction": 0.2478125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 4235,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003491.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 863.3882050064146,
+    "squared_distance1": 1407.8129423502137,
+    "relative_distance_gap": 0.23970784709114648,
+    "foreground_fraction": 0.29625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 8785,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012920.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 828.7562573202465,
+    "squared_distance1": 1653.4504344319969,
+    "relative_distance_gap": 0.33224234704225253,
+    "foreground_fraction": 0.8
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 5298,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_005666.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      3
+    ],
+    "squared_distance0": 822.2595444458868,
+    "squared_distance1": 1092.2755107586188,
+    "relative_distance_gap": 0.14103474657134943,
+    "foreground_fraction": 0.63609375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 4298,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003624.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 813.5856817612853,
+    "squared_distance1": 970.1217927975599,
+    "relative_distance_gap": 0.08775884682267751,
+    "foreground_fraction": 0.6496875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 3297,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001536.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 803.7029025230908,
+    "squared_distance1": 967.28576094269,
+    "relative_distance_gap": 0.09236810025619907,
+    "foreground_fraction": 0.5709375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 3834,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_002687.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 772.8537370274848,
+    "squared_distance1": 921.7885703732084,
+    "relative_distance_gap": 0.08788570466776875,
+    "foreground_fraction": 0.7875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 7694,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010607.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "squared_distance0": 767.0900532754539,
+    "squared_distance1": 804.3856124274265,
+    "relative_distance_gap": 0.023732826391104994,
+    "foreground_fraction": 0.0759375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 4029,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003076.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 764.7948055924686,
+    "squared_distance1": 1026.4376887697947,
+    "relative_distance_gap": 0.1460686337484512,
+    "foreground_fraction": 0.73390625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 8228,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011742.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 758.9991112300353,
+    "squared_distance1": 1041.352915217673,
+    "relative_distance_gap": 0.15683255265624502,
+    "foreground_fraction": 0.3825
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 3236,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001420.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 741.7726739803604,
+    "squared_distance1": 766.6734535213297,
+    "relative_distance_gap": 0.01650756966853722,
+    "foreground_fraction": 0.04375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 4081,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003167.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 741.5540102119803,
+    "squared_distance1": 917.4438567071496,
+    "relative_distance_gap": 0.10602174360947704,
+    "foreground_fraction": 0.1965625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 0,
+    "selection": "far_from_centers",
+    "image_index": 3387,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001710.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      2,
+      2
+    ],
+    "squared_distance0": 727.7260958915142,
+    "squared_distance1": 843.4810599289683,
+    "relative_distance_gap": 0.07367263037763279,
+    "foreground_fraction": 0.23984375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 9406,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000644.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 352.56318581033383,
+    "squared_distance1": 52.45503453591495,
+    "relative_distance_gap": 0.7409744455887871,
+    "foreground_fraction": 0.06453125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 1917,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_007390.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 295.7050157005983,
+    "squared_distance1": 55.747162273981914,
+    "relative_distance_gap": 0.6827610368201276,
+    "foreground_fraction": 0.00875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 9090,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000239.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 324.7576709323408,
+    "squared_distance1": 56.98980382677286,
+    "relative_distance_gap": 0.7014266886101396,
+    "foreground_fraction": 0.05609375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 11882,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003737.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 319.5256813945649,
+    "squared_distance1": 58.785120701385004,
+    "relative_distance_gap": 0.6892231446963786,
+    "foreground_fraction": 0.04609375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 2486,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_009505.jpg",
+    "country": "India",
+    "category_counts": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 324.10907277242643,
+    "squared_distance1": 59.37442963256893,
+    "relative_distance_gap": 0.6903416743604066,
+    "foreground_fraction": 0.0584375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 10042,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_001440.jpg",
+    "country": "United_States",
+    "category_counts": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 406.53032425634933,
+    "squared_distance1": 59.913459126412846,
+    "relative_distance_gap": 0.7431053376168676,
+    "foreground_fraction": 0.019375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 10087,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_001499.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 304.71328047171517,
+    "squared_distance1": 59.95371329664359,
+    "relative_distance_gap": 0.6711865108651595,
+    "foreground_fraction": 0.0121875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 9415,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000654.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 283.821308411318,
+    "squared_distance1": 60.02839391564343,
+    "relative_distance_gap": 0.650845159909062,
+    "foreground_fraction": 0.03984375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 1574,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_006060.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 373.134821163819,
+    "squared_distance1": 60.1934838208237,
+    "relative_distance_gap": 0.7221806970446716,
+    "foreground_fraction": 0.1509375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 1489,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_005761.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 443.162861508196,
+    "squared_distance1": 60.35713152882685,
+    "relative_distance_gap": 0.760259245458049,
+    "foreground_fraction": 0.1175
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 12315,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_004286.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "squared_distance0": 312.16657460730477,
+    "squared_distance1": 60.95667154814592,
+    "relative_distance_gap": 0.6732625363001363,
+    "foreground_fraction": 0.04359375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 1363,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_005266.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 433.74267141681304,
+    "squared_distance1": 61.41655188196446,
+    "relative_distance_gap": 0.7519321099471639,
+    "foreground_fraction": 0.0121875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 2147,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_008271.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 412.4572414242954,
+    "squared_distance1": 61.74556574585438,
+    "relative_distance_gap": 0.7395816101792948,
+    "foreground_fraction": 0.150625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 12077,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003976.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 425.2562588857734,
+    "squared_distance1": 61.82539790338478,
+    "relative_distance_gap": 0.7461394941006905,
+    "foreground_fraction": 0.1003125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 11350,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003064.jpg",
+    "country": "United_States",
+    "category_counts": [
+      3,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 310.07091280126815,
+    "squared_distance1": 62.05048361721566,
+    "relative_distance_gap": 0.6665040805800141,
+    "foreground_fraction": 0.02203125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 11599,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003387.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 320.44589660214325,
+    "squared_distance1": 62.14487611775134,
+    "relative_distance_gap": 0.6751365660182854,
+    "foreground_fraction": 0.158125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 9982,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_001372.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 229.20798699142824,
+    "squared_distance1": 62.786699503923515,
+    "relative_distance_gap": 0.5699462873279169,
+    "foreground_fraction": 0.03796875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 9338,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000550.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 313.1385607028072,
+    "squared_distance1": 62.80781470276273,
+    "relative_distance_gap": 0.665868225834039,
+    "foreground_fraction": 0.06703125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 12624,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_004664.jpg",
+    "country": "United_States",
+    "category_counts": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 343.2843221913737,
+    "squared_distance1": 63.032371668471,
+    "relative_distance_gap": 0.6897377212356751,
+    "foreground_fraction": 0.07234375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "near_center",
+    "image_index": 11098,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_002750.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 309.36243915051404,
+    "squared_distance1": 63.121015043454264,
+    "relative_distance_gap": 0.661080167010133,
+    "foreground_fraction": 0.0225
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 12061,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003956.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      2,
+      0,
+      0
+    ],
+    "squared_distance0": 217.87383278580907,
+    "squared_distance1": 217.71415032333556,
+    "relative_distance_gap": 0.0003665906054931287,
+    "foreground_fraction": 0.125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 8102,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011475.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 307.469386246303,
+    "squared_distance1": 307.121249263227,
+    "relative_distance_gap": 0.0005664534455318139,
+    "foreground_fraction": 0.3534375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 2848,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000557.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 216.0299710907974,
+    "squared_distance1": 215.76992074302885,
+    "relative_distance_gap": 0.000602247366631191,
+    "foreground_fraction": 0.315
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 528,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_002026.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 188.69482828000443,
+    "squared_distance1": 188.4220498351998,
+    "relative_distance_gap": 0.000723326004839537,
+    "foreground_fraction": 0.0725
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 6296,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007746.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 290.55789558303906,
+    "squared_distance1": 290.10835623178014,
+    "relative_distance_gap": 0.0007741785403472756,
+    "foreground_fraction": 0.006875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 2262,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_008673.jpg",
+    "country": "India",
+    "category_counts": [
+      0,
+      0,
+      0,
+      5
+    ],
+    "squared_distance0": 256.9500981030937,
+    "squared_distance1": 256.54511720223996,
+    "relative_distance_gap": 0.0007886751205907935,
+    "foreground_fraction": 0.03625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 11927,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003793.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "squared_distance0": 402.8508626690742,
+    "squared_distance1": 402.1288075599359,
+    "relative_distance_gap": 0.0008969855213025157,
+    "foreground_fraction": 0.1653125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 5064,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_005151.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 300.02924263486517,
+    "squared_distance1": 299.4777896610129,
+    "relative_distance_gap": 0.0009198440454325326,
+    "foreground_fraction": 0.00828125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 11573,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003354.jpg",
+    "country": "United_States",
+    "category_counts": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 215.88864214036988,
+    "squared_distance1": 215.40701999830807,
+    "relative_distance_gap": 0.001116686728713143,
+    "foreground_fraction": 0.0571875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 6277,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007699.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "squared_distance0": 575.4027878305358,
+    "squared_distance1": 573.7267383994687,
+    "relative_distance_gap": 0.0014585383046990202,
+    "foreground_fraction": 0.35359375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 7036,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009255.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 273.18570271783443,
+    "squared_distance1": 272.3538901862318,
+    "relative_distance_gap": 0.0015247519014607942,
+    "foreground_fraction": 0.03390625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 11863,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003707.jpg",
+    "country": "United_States",
+    "category_counts": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "squared_distance0": 214.97070751835122,
+    "squared_distance1": 214.25976636585116,
+    "relative_distance_gap": 0.0016563156526762652,
+    "foreground_fraction": 0.025
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 8073,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011406.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "squared_distance0": 284.30885499379565,
+    "squared_distance1": 283.2449022464762,
+    "relative_distance_gap": 0.001874629026319727,
+    "foreground_fraction": 0.126875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 6445,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_008031.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 191.36859236428666,
+    "squared_distance1": 190.6437679381236,
+    "relative_distance_gap": 0.001897384748465376,
+    "foreground_fraction": 0.00328125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 6508,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_008169.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 387.896799712398,
+    "squared_distance1": 386.1883132371662,
+    "relative_distance_gap": 0.0022071041629024286,
+    "foreground_fraction": 0.271875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 2974,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000809.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      6
+    ],
+    "squared_distance0": 596.0466226241688,
+    "squared_distance1": 593.3500664947896,
+    "relative_distance_gap": 0.0022671629693005093,
+    "foreground_fraction": 0.33453125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 11956,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003827.jpg",
+    "country": "United_States",
+    "category_counts": [
+      2,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 256.2208487857408,
+    "squared_distance1": 254.93597997315362,
+    "relative_distance_gap": 0.002513648923965096,
+    "foreground_fraction": 0.26234375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 8673,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012673.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 503.5211199599942,
+    "squared_distance1": 500.7111985875564,
+    "relative_distance_gap": 0.002798079010743147,
+    "foreground_fraction": 0.04375
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 5635,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006384.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "squared_distance0": 231.04001908282345,
+    "squared_distance1": 229.68426947785633,
+    "relative_distance_gap": 0.00294264843123971,
+    "foreground_fraction": 0.00671875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "ambiguous",
+    "image_index": 4840,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_004715.jpg",
+    "country": "Japan",
+    "category_counts": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "squared_distance0": 330.3347642612997,
+    "squared_distance1": 328.3719939322691,
+    "relative_distance_gap": 0.0029797330976431566,
+    "foreground_fraction": 0.0896875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 7990,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011248.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1892.3835818251239,
+    "squared_distance1": 1732.043940702563,
+    "relative_distance_gap": 0.044238611512015955,
+    "foreground_fraction": 0.16453125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 4614,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_004234.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1899.738752897622,
+    "squared_distance1": 1537.7459996391974,
+    "relative_distance_gap": 0.10530744987051317,
+    "foreground_fraction": 0.0075
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 7928,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_011125.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "squared_distance0": 1677.323684969722,
+    "squared_distance1": 1410.3822616579007,
+    "relative_distance_gap": 0.08645299388154934,
+    "foreground_fraction": 0.5615625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 8359,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012015.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1611.792157937135,
+    "squared_distance1": 1403.57491721144,
+    "relative_distance_gap": 0.06905203762478426,
+    "foreground_fraction": 0.255
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 5757,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006638.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1809.9144995528522,
+    "squared_distance1": 1395.2035751335468,
+    "relative_distance_gap": 0.12939021738220435,
+    "foreground_fraction": 0.0065625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 8857,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_013062.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "squared_distance0": 1793.0471954888667,
+    "squared_distance1": 1360.5570955186968,
+    "relative_distance_gap": 0.13714152444661695,
+    "foreground_fraction": 0.0675
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 5509,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006097.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1733.2871586632168,
+    "squared_distance1": 1345.001920196649,
+    "relative_distance_gap": 0.12613670403248173,
+    "foreground_fraction": 0.00625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 4053,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_003122.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1685.6128519061465,
+    "squared_distance1": 1304.427356962651,
+    "relative_distance_gap": 0.12748507321502106,
+    "foreground_fraction": 0.0171875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 3128,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001131.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "squared_distance0": 1615.9131811773627,
+    "squared_distance1": 1253.114174988506,
+    "relative_distance_gap": 0.12645365873182077,
+    "foreground_fraction": 0.06171875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 5380,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_005838.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1674.8364663561638,
+    "squared_distance1": 1243.4283624031289,
+    "relative_distance_gap": 0.14783034757556568,
+    "foreground_fraction": 0.0140625
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 3182,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_001273.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1769.4765741145684,
+    "squared_distance1": 1238.3803529894105,
+    "relative_distance_gap": 0.17656964210611817,
+    "foreground_fraction": 0.0075
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 6275,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007696.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "squared_distance0": 1702.6834469208916,
+    "squared_distance1": 1229.7762670017269,
+    "relative_distance_gap": 0.16126638591961362,
+    "foreground_fraction": 0.34546875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 7019,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009219.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "squared_distance0": 1506.2753057833734,
+    "squared_distance1": 1227.0610670317494,
+    "relative_distance_gap": 0.10215143716982596,
+    "foreground_fraction": 0.3696875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 7806,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010851.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1550.676959278069,
+    "squared_distance1": 1174.4989690622958,
+    "relative_distance_gap": 0.13803805703100644,
+    "foreground_fraction": 0.02125
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 2994,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_000851.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1393.3949369718434,
+    "squared_distance1": 1173.5194786667535,
+    "relative_distance_gap": 0.08565749483719712,
+    "foreground_fraction": 0.0875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 5897,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_006946.jpg",
+    "country": "Japan",
+    "category_counts": [
+      2,
+      0,
+      1,
+      5
+    ],
+    "squared_distance0": 1187.839219702725,
+    "squared_distance1": 1162.8663671307368,
+    "relative_distance_gap": 0.010623556055621597,
+    "foreground_fraction": 0.22296875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 6386,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_007926.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1476.9950693019698,
+    "squared_distance1": 1159.077727784625,
+    "relative_distance_gap": 0.12060264112156127,
+    "foreground_fraction": 0.01875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 7220,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_009637.jpg",
+    "country": "Japan",
+    "category_counts": [
+      1,
+      0,
+      1,
+      4
+    ],
+    "squared_distance0": 1790.6948718524575,
+    "squared_distance1": 1157.6877828770191,
+    "relative_distance_gap": 0.2146963820859673,
+    "foreground_fraction": 0.1871875
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 7417,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_010052.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "squared_distance0": 1453.9178570724555,
+    "squared_distance1": 1152.1081944168777,
+    "relative_distance_gap": 0.11581222009775947,
+    "foreground_fraction": 0.035
+  },
+  {
+    "experiment": "T02",
+    "region": "background",
+    "cluster": 1,
+    "selection": "far_from_centers",
+    "image_index": 8733,
+    "image": "/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/Japan/JPEGImages/Japan_012796.jpg",
+    "country": "Japan",
+    "category_counts": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "squared_distance0": 1369.1163451096975,
+    "squared_distance1": 1151.3355507807828,
+    "relative_distance_gap": 0.08640545557881887,
+    "foreground_fraction": 0.0153125
+  }
+]

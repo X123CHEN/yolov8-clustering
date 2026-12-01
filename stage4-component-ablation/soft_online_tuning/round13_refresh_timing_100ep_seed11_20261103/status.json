@@ -1,0 +1,27 @@
+{
+  "complete": true,
+  "jobs": {
+    "T31_soft_online_student_target050_warm23": {
+      "gpu": 0,
+      "screen": "unified_gpu0_20261103",
+      "phase": "complete",
+      "predecessor": null,
+      "worker_pid": 810421,
+      "updated_at": "2026-11-04T02:14:38.562792+08:00",
+      "epochs_completed": 100,
+      "child_pid": 926661,
+      "selected_epoch": 26
+    },
+    "T32_soft_online_ema_target050_warm23": {
+      "gpu": 1,
+      "screen": "unified_gpu1_20261103",
+      "phase": "complete",
+      "predecessor": null,
+      "worker_pid": 810422,
+      "updated_at": "2026-11-04T01:56:39.511720+08:00",
+      "epochs_completed": 100,
+      "child_pid": 923603,
+      "selected_epoch": 28
+    }
+  }
+}

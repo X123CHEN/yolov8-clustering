@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "jobs": {
+    "J09_student_r050_adv15": {
+      "gpu": 4,
+      "phase": "complete",
+      "worker_pid": 798759,
+      "updated_at": "2026-11-17T22:10:20.528128+08:00",
+      "epochs_completed": 100,
+      "child_pid": 1019836,
+      "selected_epoch": 29
+    },
+    "J10_student_r050_adv25": {
+      "gpu": 5,
+      "phase": "complete",
+      "worker_pid": 798793,
+      "updated_at": "2026-11-17T22:10:13.389543+08:00",
+      "epochs_completed": 100,
+      "child_pid": 1019539,
+      "selected_epoch": 25
+    },
+    "J11_ema_r050_adv15": {
+      "gpu": 6,
+      "phase": "complete",
+      "worker_pid": 798832,
+      "updated_at": "2026-11-17T22:23:36.896023+08:00",
+      "epochs_completed": 100,
+      "child_pid": 1021244,
+      "selected_epoch": 29
+    },
+    "J12_ema_r050_adv25": {
+      "gpu": 7,
+      "phase": "complete",
+      "worker_pid": 798837,
+      "updated_at": "2026-11-17T22:14:04.825162+08:00",
+      "epochs_completed": 100,
+      "child_pid": 1020467,
+      "selected_epoch": 25
+    }
+  }
+}

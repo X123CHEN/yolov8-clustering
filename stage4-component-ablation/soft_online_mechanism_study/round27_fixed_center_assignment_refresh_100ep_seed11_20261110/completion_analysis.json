@@ -1,0 +1,27 @@
+{
+  "complete": true,
+  "epochs": 100,
+  "selected_epoch": 26,
+  "selected_center_refreshes": [
+    25
+  ],
+  "selected_assignment_only_updates": [],
+  "selected_weight_exposed_to_assignment_only_updates": false,
+  "formal_AP_is_post_intervention_effect": false,
+  "images": 9433,
+  "direct_control": "C08",
+  "ap_delta_percentage_points": {
+    "all7": -0.11975862451829578,
+    "source3": -0.38738260793422796,
+    "target4": 0.08095936304364781
+  },
+  "source_paired_probe_bootstrap": 200,
+  "unseen_ap_used_for_training_decision": false,
+  "success": false,
+  "next_source_audits": [
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round28_matched028_source_audit_20261110",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round29_assignment_semantic_trajectory_20261110"
+  ],
+  "formal_exposure_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round28_matched028_source_audit_20261110/formal_exposure_verification.json",
+  "next_detection_mechanism": "not preset; matched exposed source representations needed; no assignment/center schedule grid"
+}

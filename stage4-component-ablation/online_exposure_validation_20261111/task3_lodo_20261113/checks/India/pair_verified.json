@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "same_physical_gpu": 0,
+  "compared_fields": [
+    "model",
+    "ema",
+    "ema_updates",
+    "optimizer",
+    "discriminators",
+    "critic_optimizers",
+    "torch_rng",
+    "cuda_rng",
+    "numpy_rng",
+    "python_rng",
+    "loader_generator_rng",
+    "global_step"
+  ],
+  "source_only": true
+}

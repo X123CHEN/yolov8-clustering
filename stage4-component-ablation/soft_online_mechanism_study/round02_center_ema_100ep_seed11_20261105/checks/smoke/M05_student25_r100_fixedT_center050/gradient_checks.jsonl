@@ -1,0 +1,2 @@
+{"detection": 2.1635172367095947, "fab": 0.02095744013786316, "domain": 0.0, "epoch": 1, "step": 0, "grl_coeff": 0.0, "domain_det_ratio": 0.0}
+{"detection": 3.451232671737671, "fab": 0.02491278015077114, "domain": 3.6283657323110674e-07, "epoch": 1, "step": 1, "grl_coeff": 4.708097924965848e-05, "domain_det_ratio": 1.051324578033799e-07, "domain_det_cosine": 0.00028547795955091715}

@@ -1,0 +1,5 @@
+{
+  "masked_mean_std_matches_explicit": true,
+  "sample_correction": 1,
+  "insufficient_region_marked_nan": true
+}

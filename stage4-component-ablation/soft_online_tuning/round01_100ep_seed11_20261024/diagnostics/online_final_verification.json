@@ -1,0 +1,26 @@
+{
+  "T03_hard_online_interval10": {
+    "all7_voc_map50": 0.3991736631351551,
+    "selected_epoch": 32,
+    "last_refresh_at_selected_epoch": 30,
+    "complete_100_epochs": true,
+    "standard_9433_image_evaluation": true,
+    "source_loss_selects_ema": true,
+    "assignment_mode": "hard",
+    "selected_cached_soft_entropy": 0.2537590563297272,
+    "selected_supervision_entropy": 0.0,
+    "selected_cached_temperature": 111.03002952565828
+  },
+  "T04_soft_online_dynamic_tau": {
+    "all7_voc_map50": 0.3956062276259113,
+    "selected_epoch": 29,
+    "last_refresh_at_selected_epoch": 25,
+    "complete_100_epochs": true,
+    "standard_9433_image_evaluation": true,
+    "source_loss_selects_ema": true,
+    "assignment_mode": "soft",
+    "selected_cached_soft_entropy": 0.3809083104133606,
+    "selected_supervision_entropy": 0.3809083104133606,
+    "selected_cached_temperature": 215.07499519290133
+  }
+}

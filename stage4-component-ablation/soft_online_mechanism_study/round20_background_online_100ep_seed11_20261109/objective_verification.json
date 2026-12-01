@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "box_union_clipping_and_degenerate_handling": true,
+  "class_id_does_not_affect_geometry": true,
+  "masked_statistics_match_explicit": true,
+  "full_region_matches_original_statistics": true,
+  "std_correction": 1
+}

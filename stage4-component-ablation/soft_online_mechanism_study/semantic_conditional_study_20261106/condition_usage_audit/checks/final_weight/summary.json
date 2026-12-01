@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "smoke_check": true,
+  "checkpoint": "model_validation/checks/final_weight/C01_online_class_conditional/training_state.pt",
+  "checkpoint_epoch": 1,
+  "source_only": true,
+  "summary_csv": "condition_usage_audit/checks/final_weight/summary.csv",
+  "report": "condition_usage_audit/checks/final_weight/诊断结果.md"
+}

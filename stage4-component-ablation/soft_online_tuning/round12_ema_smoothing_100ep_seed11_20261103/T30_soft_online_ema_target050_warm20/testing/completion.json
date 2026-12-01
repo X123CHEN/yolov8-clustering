@@ -1,0 +1,6 @@
+{
+  "experiment": "T30_soft_online_ema_target050_warm20",
+  "domains_completed": 7,
+  "images": 9433,
+  "smoke_test": false
+}

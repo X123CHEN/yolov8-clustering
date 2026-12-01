@@ -1,0 +1,8 @@
+{
+  "returncode": 0,
+  "stdout": "Queued message 01a1b391-081d-7ce1-85a7-7f471f7518b3 for thread 01a1a5e5-e65f-7770-97c1-ea9bfc15230b.\n",
+  "stderr": "",
+  "thread": "01a1a5e5-e65f-7770-97c1-ea9bfc15230b",
+  "policy": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/自动接续执行约定.md",
+  "message": "潜在域研究后台通知。批次目录：/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106。先读项目AGENTS.md、本目录自动接续执行约定.md、实验计划.md和decision_report.md。C01接续链中断：final_verification exited 1; see logs/final_verification.log。保留现有训练/评估产物，检查日志并修复实际问题，按最新授权自动接续，勿重复已有实验。用户已授权完成后自主分析并接续有证据支持的下一项验证，无需逐项确认。最新授权GPU为[0, 1, 4, 5]，每次启动前检查进程/用户/显存，仅用空闲卡，不抢占。保留旧实验与当前C01的复现能力；每项实验记录假设、对照、单项改动、配置/源码/命令、GPU检查、日志、权重及结果。保持100轮seed11、源验证检测loss选检测EMA、标准单视图七域；未见域AP不用于训练决策或调参，不按中途AP切换。依据源训练/源验证诊断选择下一项机制；只并行独立且有依据的任务，不为占卡扩网格；FAB保持原实现。"
+}

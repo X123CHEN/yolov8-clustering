@@ -1,0 +1,52 @@
+{
+  "controller": {
+    "pid": 3188303,
+    "command": [
+      "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+      "-u",
+      "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/worker.py"
+    ],
+    "started": "2026-11-10T23:38:10.378260",
+    "duplicate_jobs": [],
+    "source_only": true,
+    "new_detection_training_jobs": 0
+  },
+  "launches": [
+    {
+      "pid": 3188309,
+      "gpu": 1,
+      "command": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "-u",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/parameter_feedback.py",
+        "--case",
+        "C08"
+      ]
+    },
+    {
+      "pid": 3188314,
+      "gpu": 4,
+      "command": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "-u",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/parameter_feedback.py",
+        "--case",
+        "C10"
+      ]
+    }
+  ],
+  "status_at_startup_check": {
+    "phase": "complete",
+    "complete": true,
+    "finished": "2026-11-10T23:38:59.757255"
+  },
+  "configuration": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/diagnosis_config.json",
+  "source_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/source_snapshot",
+  "GPU_checks": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/GPU_checks.jsonl",
+  "logs": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/logs",
+  "optimizer_steps": 0,
+  "new_detection_training_jobs": 0,
+  "source_only": true,
+  "initial_path_issue_resolved_using_saved_train_val_paths": true,
+  "recovery_record": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/recovery_record.json"
+}

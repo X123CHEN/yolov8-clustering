@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "jobs": {
+    "E_original_D": {
+      "gpu": 0,
+      "phase": "complete",
+      "screen": "s3orig_E_gpu0_20261017_165229",
+      "worker_pid": 3498491,
+      "updated_at": "2026-10-18T08:56:22.985596+08:00",
+      "selected_epoch": 26
+    },
+    "F_original_D_center_teacher_EMA": {
+      "gpu": 1,
+      "phase": "complete",
+      "screen": "s3orig_F_gpu1_20261017_165229",
+      "worker_pid": 3498493,
+      "updated_at": "2026-10-18T10:32:18.227969+08:00",
+      "selected_epoch": 26
+    }
+  }
+}

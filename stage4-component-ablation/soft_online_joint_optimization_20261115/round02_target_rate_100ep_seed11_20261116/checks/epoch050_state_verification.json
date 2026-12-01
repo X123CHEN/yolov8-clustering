@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "epoch": 50,
+  "results": [
+    {
+      "experiment": "J05_student_r025_soft_centers",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_steps": 53100,
+      "best_epoch": 28,
+      "best_val_loss": 4.6113685788820735,
+      "epoch50_val_loss": 4.7156082074246815
+    },
+    {
+      "experiment": "J06_student_r075_soft_centers",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_steps": 53100,
+      "best_epoch": 30,
+      "best_val_loss": 4.610128255944756,
+      "epoch50_val_loss": 4.734513900986868
+    },
+    {
+      "experiment": "J07_ema_r025_soft_centers",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_steps": 53100,
+      "best_epoch": 28,
+      "best_val_loss": 4.61181648232829,
+      "epoch50_val_loss": 4.733119855574028
+    },
+    {
+      "experiment": "J08_ema_r075_soft_centers",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_steps": 53100,
+      "best_epoch": 28,
+      "best_val_loss": 4.610911592766268,
+      "epoch50_val_loss": 4.722354675058145
+    }
+  ],
+  "target_cache_audit": "epoch050_audit.json"
+}

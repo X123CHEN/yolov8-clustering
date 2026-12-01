@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "fold": "United_States",
+  "method": "Fixed",
+  "completed_epochs_audited": 50,
+  "full_epoch_states": 50,
+  "global_steps": 37100,
+  "exposure": {
+    "epoch": 50,
+    "center_version": 0,
+    "target_version": 0,
+    "center_refits_exposed": 0,
+    "target_updates_exposed": 0,
+    "assignment_only_updates_exposed": 0,
+    "mature_start": null,
+    "mature_eligible": false,
+    "first_global_step": 36358,
+    "supervision": "soft_q",
+    "domain_weight": 0.029158658325890714,
+    "FAB_initial_group_preserved": true,
+    "source_val_loss": 5.162360520671598,
+    "source_val_map50": 0.43888305081491297,
+    "optimizer_steps": 742,
+    "last_global_step": 37100,
+    "complete_epoch": true,
+    "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/epochs/epoch_050.pt",
+    "bytes": 176258938
+  },
+  "source_loss": 5.162360520671598,
+  "prefix_best_epoch": 29,
+  "prefix_best_loss": 5.013108545927692,
+  "heldout_excluded": true,
+  "new_GPU_jobs": 0,
+  "training_countries": [
+    "India",
+    "Japan"
+  ],
+  "training_images": 8898,
+  "internal_validation_images": 1112,
+  "source_path_coverage_exact": true,
+  "time_matched_B_start": 55,
+  "paired_prefix_epochs": 25,
+  "paired_prefix_max_absolute_differences": {
+    "train_loss": 0.0,
+    "val_loss": 0.0,
+    "map_50": 0.0,
+    "loss_yolo": 0.0,
+    "loss_triplet": 0.0,
+    "loss_generator": 0.0
+  },
+  "decision": "continue original100; Fixed B matches actual Online window; select after100 only"
+}

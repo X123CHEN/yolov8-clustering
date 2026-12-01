@@ -1,0 +1,27 @@
+{
+  "recorded_at": "2026-10-31T19:42:24.030851+08:00",
+  "selected_system_gpus": [
+    2,
+    3
+  ],
+  "gpus": [
+    {
+      "index": "2",
+      "uuid": "GPU-10b5553d-40da-8475-6c6d-a89c1119cd0c",
+      "pci.bus_id": "00000000:07:00.0",
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "memory.used [MiB]": "1 MiB",
+      "utilization.gpu [%]": "1 %",
+      "driver_version": "550.144.03"
+    },
+    {
+      "index": "3",
+      "uuid": "GPU-a287e17e-812e-3ea5-f2f8-d659a042f5f6",
+      "pci.bus_id": "00000000:08:00.0",
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "memory.used [MiB]": "1 MiB",
+      "utilization.gpu [%]": "0 %",
+      "driver_version": "550.144.03"
+    }
+  ]
+}

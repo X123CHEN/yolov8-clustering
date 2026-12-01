@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "boundary_unit": {
+    "epoch24_detached": true,
+    "epoch25_connected": true,
+    "early_head_gradient_positive": true,
+    "early_student_and_target_gradients_absent": true,
+    "late_student_gradient_positive": true,
+    "grl_sign": true,
+    "empty_roi_zero": true
+  },
+  "pretrain_three_steps_all_states_bitwise_equal_C05": true,
+  "zero_warmup_three_steps_all_states_bitwise_equal_C05_active": true,
+  "schedule_verified": true,
+  "changed_source_files": [
+    "component_config.py",
+    "new_experiments/component_ablation/training.py",
+    "new_experiments/component_ablation/class_conditional.py"
+  ],
+  "torch": "2.1.1+cu121",
+  "numpy": "1.26.4",
+  "python": "3.10.20"
+}

@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "source_only": true,
+  "experiment": "T02",
+  "common_valid_images": 12742,
+  "models_optimized": false,
+  "probe_regularization_C": 1,
+  "K": 2,
+  "bootstrap_repeats": 200,
+  "conditional_permutations": 200,
+  "unseen_ap_read": false,
+  "cluster_bootstrap_refit": false,
+  "report_pending": "combined source report",
+  "representative_sheets": 18
+}

@@ -1,0 +1,2 @@
+epoch,train_loss,val_loss,map_50,train_time_s,val_time_s,epoch_time_s,steps,images_per_step,train_images_per_s,loss_yolo,loss_triplet,loss_critic,loss_generator,peak_mem_GB
+1,2196.2403564453125,2726.839120718149,0.0,5.30971622467041,1.0112271308898926,6.944993734359741,3,12,6.780023352798788,2195.5310872395835,2.364213784535726,0.0,0.0,5.797244071960449

@@ -1,0 +1,28 @@
+{
+  "complete": true,
+  "source_only": true,
+  "prefix_epochs": 50,
+  "roi_input_detached_epochs": [
+    1,
+    25
+  ],
+  "roi_feedback_active_epochs": [
+    26,
+    50
+  ],
+  "head_optimizer_steps_at025": 26550,
+  "image_head_optimizer_steps_at025": 26550,
+  "detection_fab_image_adversary_active": true,
+  "fixed_weights_verified": true,
+  "unseen_ap_read": false,
+  "training_modified": false,
+  "new_gpu_jobs": 0,
+  "decision": "continue unchanged to100",
+  "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05/节点结论.md",
+  "command": [
+    "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/audit_epoch050.py",
+    "--experiment",
+    "C05"
+  ]
+}

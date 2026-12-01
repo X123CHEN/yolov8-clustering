@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "j10_j12_t08_best_tensors_identical": true,
+  "comparisons": [
+    {
+      "experiment": "J09_student_r050_adv15",
+      "matched_soft_fixed": "T07_soft_fixed_adv15",
+      "matched_soft_fixed_ap50": 0.4060602222764443,
+      "delta_pp": -0.04692329381329463
+    },
+    {
+      "experiment": "J10_student_r050_adv25",
+      "matched_soft_fixed": "T08_soft_fixed_adv25",
+      "matched_soft_fixed_ap50": 0.40394666806776414,
+      "delta_pp": 0.0
+    },
+    {
+      "experiment": "J11_ema_r050_adv15",
+      "matched_soft_fixed": "T07_soft_fixed_adv15",
+      "matched_soft_fixed_ap50": 0.4060602222764443,
+      "delta_pp": -0.04754406023298463
+    },
+    {
+      "experiment": "J12_ema_r050_adv25",
+      "matched_soft_fixed": "T08_soft_fixed_adv25",
+      "matched_soft_fixed_ap50": 0.40394666806776414,
+      "delta_pp": 0.0
+    }
+  ]
+}

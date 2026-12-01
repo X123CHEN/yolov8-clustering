@@ -1,0 +1,9 @@
+cluster,rank,country,image_path,distance
+0,1,India,/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/India/JPEGImages/India_008271.jpg,51.326016125240045
+0,2,United_States,/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003770.jpg,64.76947575516776
+0,3,United_States,/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_004607.jpg,64.83529452011973
+0,4,United_States,/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_004437.jpg,66.57726189908824
+1,1,United_States,/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_004539.jpg,74.11045534613828
+1,2,United_States,/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_003514.jpg,74.17964688030659
+1,3,United_States,/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_000245.jpg,79.01588881797275
+1,4,United_States,/data4/czh/code/yolov8-pytorch-master/datasets/RDD2022/United_States/JPEGImages/United_States_004659.jpg,82.51510761982479

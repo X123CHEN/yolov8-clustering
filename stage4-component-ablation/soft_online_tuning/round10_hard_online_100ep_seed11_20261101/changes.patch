@@ -1,0 +1,129 @@
+--- round09/component_config.py
++++ round10/component_config.py
+@@ -175,7 +175,20 @@
+     EXPERIMENTS[name] = dict(EXPERIMENTS['T15_soft_online_dynamic_warm25'], title=title, gpu=gpu,
+         change_summary=change, hypothesis=hypothesis, **overrides)
+ 
++for name, base, title, gpu in (
++    ('T23_hard_online_student_warm20', 'T13_soft_online_adv2_warm20_interval10_dynamic_tau', 'Hard Online Student首次20轮', 0),
++    ('T24_hard_online_student_warm25', 'T15_soft_online_dynamic_warm25', 'Hard Online Student首次25轮', 1),
++    ('T25_hard_online_ema_warm20', 'T16_soft_online_dynamic_ema', 'Hard Online EMA首次20轮', 2),
++    ('T26_hard_online_ema_warm25', 'T17_soft_online_dynamic_ema_warm25', 'Hard Online EMA首次25轮', 3),
++):
++    EXPERIMENTS[name] = dict(EXPERIMENTS[base], title=title, gpu=gpu, soft_assignment=False,
++        temperature_mode='fixed', reference_experiment='C_hard_online',
++        change_summary=f'相对{base.split("_")[0]}关闭Soft，Hard缓存温度固定且不参与监督；2倍权重，Fixed对照T05',
++        hypothesis='与T05检验Online单组件增量，与配对Soft Online及T02组成共同配方四格消融；Hard标签不受温度及软目标更新率影响。')
++
+ EXPERIMENT_GROUPS = {
++    'soft_online_tuning_hard_online': ['T23_hard_online_student_warm20', 'T24_hard_online_student_warm25',
++                                      'T25_hard_online_ema_warm20', 'T26_hard_online_ema_warm25'],
+     'soft_online_tuning_target_strength': ['T19_soft_online_dynamic_target050', 'T20_soft_online_dynamic_target075',
+                                           'T21_soft_online_dynamic_adv15', 'T22_soft_online_dynamic_adv25'],
+     'hard': ['00_detector_only', '01_country_multi_unique',
+@@ -195,6 +208,7 @@
+ 
+ # Each GPU executes its experiments sequentially, including evaluation.
+ RUN_QUEUES = {
++    'soft_online_tuning_hard_online': [[name] for name in EXPERIMENT_GROUPS['soft_online_tuning_hard_online']],
+     'soft_online_tuning_target_strength': [[name] for name in EXPERIMENT_GROUPS['soft_online_tuning_target_strength']],
+     'hard': [[name] for name in EXPERIMENT_GROUPS['hard']],
+     'soft_online': [['B_soft_fixed', 'A_hard_fixed'], ['C_hard_online', 'D_soft_online']],
+--- round09/new_experiments/component_ablation/workflow.py
++++ round10/new_experiments/component_ablation/workflow.py
+@@ -293,7 +293,9 @@
+         prepare(suite, args.experiment_group)
+     elif args.action == 'verify':
+         group = read_json(suite / 'run_manifest.json')['experiment_group']
+-        if group == 'soft_online_tuning_target_strength':
++        if group == 'soft_online_tuning_hard_online':
++            from new_experiments.component_ablation.verify_hard_online import verify
++        elif group == 'soft_online_tuning_target_strength':
+             from new_experiments.component_ablation.verify_target_strength import verify
+         elif group == 'soft_online_tuning_ema_schedule':
+             from new_experiments.component_ablation.verify_ema_schedule import verify
+--- round09/new_experiments/component_ablation/tuning.py
++++ round10/new_experiments/component_ablation/tuning.py
+@@ -55,6 +55,9 @@
+     if manifest['experiment_group'] == 'soft_online_tuning_feature_stability':
+         method_description = ('本批以T13为直接对照，固定2倍对抗权重、动态温度与完整软目标替换；'
+                               'T15仅推迟首次重聚类至25轮，T16仅使用已有检测EMA提取聚类特征。')
++    if manifest['experiment_group'] == 'soft_online_tuning_hard_online':
++        method_description = ('本批关闭Soft，保持2倍对抗权重；T23–T26分别为Student/EMA特征与20/25轮首次更新的四种组合，间隔10轮。'
++                              '复用T05 Hard Fixed和T02 Soft Fixed，分别配对T13/T15/T16/T17验证组件增量。')
+     if manifest['experiment_group'] == 'soft_online_tuning_target_strength':
+         method_description = ('本批以T15为直接对照，保留Student特征、25/10日程和动态温度；'
+                               'T19/T20只改目标更新率0.5/0.75，T21/T22只改对抗权重1.5倍/2.5倍。')
+@@ -152,7 +155,7 @@
+     overview = ['# Soft/Online 调参总览', '',
+         '目标：至少一个保留组件核心思想的方案七域等权VOC AP50≥41%；T01–T10使用GPU4/5，T11–T18使用GPU2/3，T19起使用GPU0/1/2/3。', '',
+         'T01–T10中，T02 Soft Fixed（对抗权重0.029158658325890714、温度系数0.5）的七域VOC最高为40.9583%，同参数启用原Online的T10降至39.6944%。',
+-        'T11–T18中Online最高仍为T15的40.7186%；T17/T18为40.6568%/40.6078%。下一批以T15为对照，四卡分别检验目标更新率0.5/0.75和对抗权重1.5倍/2.5倍。', '',
++        'T19更新率0.5将Online最高提升至40.8567%，仍未达41%；T22选权25轮尚未受Online影响。下一批T23–T26关闭Soft，检验Student/EMA × 首次20/25轮的Hard Online单组件效果。', '',
+         '| 批次/实验 | 状态 | 完成轮数 | 七域VOC/% | 修改 |', '|---|---|---:|---:|---|']
+     for row in all_rows:
+         value = float(row['all7_voc_map50'])*100 if row['all7_voc_map50'] else None
+--- round09/new_experiments/component_ablation/verify_hard_online.py
++++ round10/new_experiments/component_ablation/verify_hard_online.py
+@@ -0,0 +1,61 @@
++"""Verify paired Hard Online configurations and unchanged training code."""
++import filecmp
++import numpy as np
++import torch
++from component_config import resolve
++from new_experiments.component_ablation.workflow import atomic_json, read_json
++
++
++def verify(suite):
++    previous = suite.parent / 'round09_target_strength_100ep_seed11_20261101'
++    assert read_json(previous / 'verification.json')['passed']
++    assert read_json(previous / 'diagnostics/final_verification.json')['standard_protocol_matches']
++    changed = {'component_config.py', 'new_experiments/component_ablation/workflow.py',
++               'new_experiments/component_ablation/tuning.py'}
++    unchanged = []
++    for old in (previous / 'source_snapshot').rglob('*.py'):
++        relative = str(old.relative_to(previous / 'source_snapshot'))
++        if relative not in changed:
++            assert filecmp.cmp(old, suite / 'source_snapshot' / relative, shallow=False), relative
++            unchanged.append(relative)
++    from new_experiments.component_ablation.latent_domain import refresh_due, DomainTargetCache
++    from new_experiments.component_ablation.evaluation import verify_standard_confidence
++    pairs = [
++        ('T23_hard_online_student_warm20', 'T13_soft_online_adv2_warm20_interval10_dynamic_tau', 0, 'student', 20),
++        ('T24_hard_online_student_warm25', 'T15_soft_online_dynamic_warm25', 1, 'student', 25),
++        ('T25_hard_online_ema_warm20', 'T16_soft_online_dynamic_ema', 2, 'ema', 20),
++        ('T26_hard_online_ema_warm25', 'T17_soft_online_dynamic_ema_warm25', 3, 'ema', 25)]
++    metadata = {'experiment','title','gpu','change_summary','hypothesis','reference_experiment'}
++    schedules = {}
++    for name, soft, gpu, feature, warmup in pairs:
++        c, baseline = resolve(name), resolve(soft)
++        assert c == read_json(suite / 'configs' / f'{name}.json')
++        assert {k for k in c if c[k] != baseline[k]} - metadata == {'soft_assignment', 'temperature_mode'}
++        assert c['temperature_mode'] == 'fixed'
++        assert not c['soft_assignment'] and c['online_clustering'] and c['gpu'] == gpu
++        assert c['adversarial_weight'] == .029158658325890714 and c['online_feature_model'] == feature
++        assert (c['epochs'],c['seed'],c['batch_size'],c['num_workers']) == (100,11,12,8)
++        assert c['online_warmup_epochs']==warmup and c['online_refresh_interval']==10
++        schedule = [e for e in range(100) if refresh_due(e,warmup,10,0)]
++        assert schedule == list(range(warmup,100,10))
++        schedules[name] = schedule
++    # Hard targets must remain integer assignments even when the cached soft probabilities change.
++    path = suite.parent / 'round07_feature_stability_100ep_seed11_20261030/T15_soft_online_dynamic_warm25/domain_cache/epoch_025.npz'
++    with np.load(path) as data:
++        cache = DomainTargetCache.__new__(DomainTargetCache)
++        cache.mode, cache.hard, cache.soft = 'hard', data['hard'].copy(), data['soft'].copy()
++    indices = torch.tensor([0,1,10,100,1000,12741])
++    original, _ = cache.batch(indices,torch.device('cpu'))
++    cache.soft[:] = .5
++    perturbed, _ = cache.batch(indices,torch.device('cpu'))
++    assert original.dtype == torch.long and original.ndim==1
++    assert torch.equal(original,perturbed) and np.array_equal(original.numpy(),cache.hard[indices.numpy()])
++    training = (suite / 'source_snapshot/new_experiments/component_ablation/training.py').read_text()
++    assert 'domain_loss = soft_domain_loss if soft else hard_domain_loss' in training
++    verify_standard_confidence()
++    atomic_json(suite / 'verification.json',dict(passed=True,
++        scope='paired_soft_switch_configuration_unchanged_training_and_hard_target_selection',
++        unchanged_python_sources=unchanged,training_algorithm_unchanged=True,standard_decoder_unchanged=True,
++        hard_targets_ignore_soft_probabilities=True,gpu_training_smoke_repeated=False,
++        paired_soft_experiments={name:soft for name,soft,*_ in pairs},refresh_epochs_after_completed_training=schedules))
++    print('HARD_ONLINE_VERIFICATION_PASSED',flush=True)

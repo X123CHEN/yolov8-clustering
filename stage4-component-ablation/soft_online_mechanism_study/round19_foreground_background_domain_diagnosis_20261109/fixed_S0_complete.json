@@ -1,0 +1,7 @@
+{
+  "complete": true,
+  "source_only": true,
+  "refit_scaler": false,
+  "temperature_changed": false,
+  "scope": "frozen selected EMA descriptors; not an epoch025 training outcome"
+}

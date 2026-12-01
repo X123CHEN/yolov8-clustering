@@ -1,0 +1,25 @@
+{
+  "recorded_at": "2026-11-04T10:50:33.686321+08:00",
+  "gpus": "0, GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6, 6819 MiB, 66 %\n1, GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c, 6819 MiB, 70 %\n2, GPU-10b5553d-40da-8475-6c6d-a89c1119cd0c, 1519 MiB, 32 %\n3, GPU-a287e17e-812e-3ea5-f2f8-d659a042f5f6, 5035 MiB, 65 %\n4, GPU-f637ace8-f70c-f0f7-f2bd-099a1b675a89, 2251 MiB, 43 %\n5, GPU-fc3f624b-2372-0a08-ab7a-1a3e80dfc70d, 2251 MiB, 42 %\n6, GPU-be27f98f-bb91-b712-0823-5e26c700058b, 6819 MiB, 72 %\n7, GPU-1985fe5f-c6aa-6fd4-4e20-f725dd2a3b5c, 1 MiB, 0 %\n",
+  "compute_processes": "1000520, GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6, 6814 MiB\n1000521, GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c, 6814 MiB\n989866, GPU-10b5553d-40da-8475-6c6d-a89c1119cd0c, 1516 MiB\n996061, GPU-a287e17e-812e-3ea5-f2f8-d659a042f5f6, 5032 MiB\n995018, GPU-f637ace8-f70c-f0f7-f2bd-099a1b675a89, 2248 MiB\n995020, GPU-fc3f624b-2372-0a08-ab7a-1a3e80dfc70d, 2248 MiB\n1000522, GPU-be27f98f-bb91-b712-0823-5e26c700058b, 6814 MiB\n",
+  "jobs": {
+    "T35_soft_fixed_adv2_tau0375": {
+      "worker_pid": 1000512,
+      "training_pid": 1000520,
+      "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+      "CUDA_VISIBLE_DEVICES": "0"
+    },
+    "T36_soft_online_target050_tau0375": {
+      "worker_pid": 1000518,
+      "training_pid": 1000521,
+      "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+      "CUDA_VISIBLE_DEVICES": "1"
+    },
+    "T37_soft_online_target050_tau0625": {
+      "worker_pid": 1000519,
+      "training_pid": 1000522,
+      "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+      "CUDA_VISIBLE_DEVICES": "6"
+    }
+  }
+}

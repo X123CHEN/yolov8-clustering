@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "epochs": 100,
+  "selected_epoch": 28,
+  "selected_ema_verified": true,
+  "images": 9433,
+  "domains": 7,
+  "source_probes_complete": true,
+  "initial_targets_and_FAB_groups_preserved": true,
+  "S0_T0_preserved": true,
+  "direct_control": "C08",
+  "single_change": "one detached image-head pre-step per batch after first background refresh; original BN running update once",
+  "success": false
+}

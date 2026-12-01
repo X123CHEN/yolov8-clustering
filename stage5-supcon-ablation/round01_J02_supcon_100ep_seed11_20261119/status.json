@@ -1,0 +1,14 @@
+{
+  "experiment": "S01_J02_supcon_T007",
+  "controller_pid": 1668351,
+  "gpu": 4,
+  "gpu_uuid": "GPU-fc3f624b-2372-0a08-ab7a-1a3e80dfc70d",
+  "started_at": "2026-11-19T22:09:32.060563+08:00",
+  "phase": "complete",
+  "updated_at": "2026-11-20T08:04:14.182110+08:00",
+  "child_pid": 1777650,
+  "epochs_completed": 100,
+  "training_seconds": 34871.24571908009,
+  "testing_seconds": 799.0156891199294,
+  "completed_at": "2026-11-20T08:04:14.182057+08:00"
+}

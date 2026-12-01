@@ -1,0 +1,344 @@
+{
+  "deterministic_original_vs_A": {
+    "left": "original_det",
+    "right": "stage3_det",
+    "steps": 200,
+    "sections": {
+      "model": {
+        "tensors": 355,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "ema": {
+        "tensors": 355,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "optimizer": {
+        "tensors": 183,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "discriminators": {
+        "tensors": 26,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "critic_optimizers": {
+        "tensors": 42,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "torch_rng": {
+        "tensors": 1,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "cuda_rng": {
+        "tensors": 1,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "numpy_rng": {
+        "tensors": 0,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "python_rng": {
+        "tensors": 0,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      }
+    },
+    "best_val_loss": [
+      16.976838918832634,
+      16.976838918832634
+    ],
+    "all_sections_exact": true
+  },
+  "production_original_repeat": {
+    "left": "original_prod1",
+    "right": "original_prod2",
+    "steps": 200,
+    "sections": {
+      "model": {
+        "tensors": 355,
+        "differing_tensors": 295,
+        "max_abs": 0.0008716583251953125,
+        "different_scalars": 0,
+        "first_differences": [
+          "state.backbone.stem.conv.weight",
+          "state.backbone.stem.bn.weight",
+          "state.backbone.stem.bn.bias",
+          "state.backbone.stem.bn.running_mean",
+          "state.backbone.stem.bn.running_var",
+          "state.backbone.dark2.0.conv.weight",
+          "state.backbone.dark2.0.bn.weight",
+          "state.backbone.dark2.0.bn.bias"
+        ],
+        "equal": false
+      },
+      "ema": {
+        "tensors": 355,
+        "differing_tensors": 295,
+        "max_abs": 0.0008673667907714844,
+        "different_scalars": 0,
+        "first_differences": [
+          "state.backbone.stem.conv.weight",
+          "state.backbone.stem.bn.weight",
+          "state.backbone.stem.bn.bias",
+          "state.backbone.stem.bn.running_mean",
+          "state.backbone.stem.bn.running_var",
+          "state.backbone.dark2.0.conv.weight",
+          "state.backbone.dark2.0.bn.weight",
+          "state.backbone.dark2.0.bn.bias"
+        ],
+        "equal": false
+      },
+      "optimizer": {
+        "tensors": 183,
+        "differing_tensors": 183,
+        "max_abs": 0.006022587418556213,
+        "different_scalars": 0,
+        "first_differences": [
+          "state.state.0.momentum_buffer",
+          "state.state.1.momentum_buffer",
+          "state.state.2.momentum_buffer",
+          "state.state.3.momentum_buffer",
+          "state.state.4.momentum_buffer",
+          "state.state.5.momentum_buffer",
+          "state.state.6.momentum_buffer",
+          "state.state.7.momentum_buffer"
+        ],
+        "equal": false
+      },
+      "discriminators": {
+        "tensors": 26,
+        "differing_tensors": 22,
+        "max_abs": 0.0008786991238594055,
+        "different_scalars": 0,
+        "first_differences": [
+          "state.0.fea_project.0.weight",
+          "state.0.fea_project.0.bias",
+          "state.0.fea_project.1.weight",
+          "state.0.fea_project.1.bias",
+          "state.0.fea_project.1.running_mean",
+          "state.0.fea_project.1.running_var",
+          "state.0.model.0.weight",
+          "state.0.model.1.weight"
+        ],
+        "equal": false
+      },
+      "critic_optimizers": {
+        "tensors": 42,
+        "differing_tensors": 28,
+        "max_abs": 1.8778533558361232e-05,
+        "different_scalars": 0,
+        "first_differences": [
+          "state.0.state.0.exp_avg",
+          "state.0.state.0.exp_avg_sq",
+          "state.0.state.1.exp_avg",
+          "state.0.state.1.exp_avg_sq",
+          "state.0.state.2.exp_avg",
+          "state.0.state.2.exp_avg_sq",
+          "state.0.state.3.exp_avg",
+          "state.0.state.3.exp_avg_sq"
+        ],
+        "equal": false
+      },
+      "torch_rng": {
+        "tensors": 1,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "cuda_rng": {
+        "tensors": 1,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "numpy_rng": {
+        "tensors": 0,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "python_rng": {
+        "tensors": 0,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      }
+    },
+    "best_val_loss": [
+      16.962456409747784,
+      16.980677091158352
+    ],
+    "all_sections_exact": false
+  },
+  "production_original_vs_A": {
+    "left": "original_prod1",
+    "right": "stage3_prod",
+    "steps": 200,
+    "sections": {
+      "model": {
+        "tensors": 355,
+        "differing_tensors": 297,
+        "max_abs": 0.0016603469848632812,
+        "different_scalars": 0,
+        "first_differences": [
+          "state.backbone.stem.conv.weight",
+          "state.backbone.stem.bn.weight",
+          "state.backbone.stem.bn.bias",
+          "state.backbone.stem.bn.running_mean",
+          "state.backbone.stem.bn.running_var",
+          "state.backbone.dark2.0.conv.weight",
+          "state.backbone.dark2.0.bn.weight",
+          "state.backbone.dark2.0.bn.bias"
+        ],
+        "equal": false
+      },
+      "ema": {
+        "tensors": 355,
+        "differing_tensors": 297,
+        "max_abs": 0.00165557861328125,
+        "different_scalars": 0,
+        "first_differences": [
+          "state.backbone.stem.conv.weight",
+          "state.backbone.stem.bn.weight",
+          "state.backbone.stem.bn.bias",
+          "state.backbone.stem.bn.running_mean",
+          "state.backbone.stem.bn.running_var",
+          "state.backbone.dark2.0.conv.weight",
+          "state.backbone.dark2.0.bn.weight",
+          "state.backbone.dark2.0.bn.bias"
+        ],
+        "equal": false
+      },
+      "optimizer": {
+        "tensors": 183,
+        "differing_tensors": 183,
+        "max_abs": 0.02315199002623558,
+        "different_scalars": 0,
+        "first_differences": [
+          "state.state.0.momentum_buffer",
+          "state.state.1.momentum_buffer",
+          "state.state.2.momentum_buffer",
+          "state.state.3.momentum_buffer",
+          "state.state.4.momentum_buffer",
+          "state.state.5.momentum_buffer",
+          "state.state.6.momentum_buffer",
+          "state.state.7.momentum_buffer"
+        ],
+        "equal": false
+      },
+      "discriminators": {
+        "tensors": 26,
+        "differing_tensors": 22,
+        "max_abs": 0.0009064823389053345,
+        "different_scalars": 0,
+        "first_differences": [
+          "state.0.fea_project.0.weight",
+          "state.0.fea_project.0.bias",
+          "state.0.fea_project.1.weight",
+          "state.0.fea_project.1.bias",
+          "state.0.fea_project.1.running_mean",
+          "state.0.fea_project.1.running_var",
+          "state.0.model.0.weight",
+          "state.0.model.1.weight"
+        ],
+        "equal": false
+      },
+      "critic_optimizers": {
+        "tensors": 42,
+        "differing_tensors": 28,
+        "max_abs": 3.067433135583997e-05,
+        "different_scalars": 0,
+        "first_differences": [
+          "state.0.state.0.exp_avg",
+          "state.0.state.0.exp_avg_sq",
+          "state.0.state.1.exp_avg",
+          "state.0.state.1.exp_avg_sq",
+          "state.0.state.2.exp_avg",
+          "state.0.state.2.exp_avg_sq",
+          "state.0.state.3.exp_avg",
+          "state.0.state.3.exp_avg_sq"
+        ],
+        "equal": false
+      },
+      "torch_rng": {
+        "tensors": 1,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "cuda_rng": {
+        "tensors": 1,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "numpy_rng": {
+        "tensors": 0,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "python_rng": {
+        "tensors": 0,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      }
+    },
+    "best_val_loss": [
+      16.962456409747784,
+      17.03384414085975
+    ],
+    "all_sections_exact": false
+  }
+}

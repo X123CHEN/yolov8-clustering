@@ -1,0 +1,8 @@
+{
+  "images": 1592,
+  "loss": 4.614053381747337,
+  "historical_loss": 4.614181240000318,
+  "difference": -0.00012785825298067266,
+  "mode": "detection EMA eval; gradients measured, never applied",
+  "deterministic_box_order_seed": "11+source validation row; no historical loader replay"
+}

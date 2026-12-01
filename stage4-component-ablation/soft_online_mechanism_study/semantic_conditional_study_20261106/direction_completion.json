@@ -1,0 +1,9 @@
+{
+  "experiments": [
+    "T02",
+    "M04"
+  ],
+  "bootstrap": 200,
+  "seed": 11,
+  "scope": "descriptive source-held-out ROI shifts, not adversarial gradient directions or causality"
+}

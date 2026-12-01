@@ -1,0 +1,56 @@
+{
+  "source": "Successful host /proc inspection in the fifth-batch completion turn; all five launch manifests inspected before final documentation.",
+  "active_experiment_processes": [],
+  "scope": [
+    {
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_joint_optimization_20261115/round01_soft_centers_100ep_seed11_20261115",
+      "controller_pid": 306556,
+      "worker_pids": {
+        "J01_student_r100_soft_centers": 306780,
+        "J02_student_r050_soft_centers": 306820,
+        "J03_ema_r100_soft_centers": 306863,
+        "J04_ema_r050_soft_centers": 306867
+      }
+    },
+    {
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_joint_optimization_20261115/round02_target_rate_100ep_seed11_20261116",
+      "controller_pid": 606750,
+      "worker_pids": {
+        "J05_student_r025_soft_centers": 606966,
+        "J06_student_r075_soft_centers": 607002,
+        "J07_ema_r025_soft_centers": 607048,
+        "J08_ema_r075_soft_centers": 607056
+      }
+    },
+    {
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_joint_optimization_20261115/round03_adversarial_strength_100ep_seed11_20261117",
+      "controller_pid": 798582,
+      "worker_pids": {
+        "J09_student_r050_adv15": 798759,
+        "J10_student_r050_adv25": 798793,
+        "J11_ema_r050_adv15": 798832,
+        "J12_ema_r050_adv25": 798837
+      }
+    },
+    {
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_joint_optimization_20261115/round04_refresh_timing_100ep_seed11_20261117",
+      "controller_pid": 1022517,
+      "worker_pids": {
+        "J13_student_r050_warm20": 1022705,
+        "J14_student_r050_warm23": 1022739,
+        "J15_ema_r050_warm20": 1022771,
+        "J16_ema_r050_warm23": 1022776
+      }
+    },
+    {
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_joint_optimization_20261115/round05_center_entropy_100ep_seed11_20261118",
+      "controller_pid": 1266821,
+      "worker_pids": {
+        "J17_student_centerT075": 1266828,
+        "J18_student_centerT125": 1266830,
+        "J19_ema_centerT075": 1266832,
+        "J20_ema_centerT125": 1266835
+      }
+    }
+  ]
+}

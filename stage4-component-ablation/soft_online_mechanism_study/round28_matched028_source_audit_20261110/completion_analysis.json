@@ -1,0 +1,63 @@
+{
+  "complete": true,
+  "source_only": true,
+  "completed": "2026-11-10T22:45:25.065126",
+  "facts": {
+    "matched_epoch": 28,
+    "images_per_model": 12742,
+    "ROI_probe_test_instances": 5447,
+    "source_paired_images": 2549,
+    "category_differences": [
+      {
+        "layer": 2,
+        "delta": -0.0010025527955279667,
+        "ci_low": -0.002388523895655447,
+        "ci_high": 0.0005281505835586149
+      },
+      {
+        "layer": 3,
+        "delta": 0.0020776584805325404,
+        "ci_low": -0.0005288330985756393,
+        "ci_high": 0.004640030826596848
+      }
+    ],
+    "clear_category_preservation_gain": false,
+    "source_validation_windows": [
+      {
+        "start_epoch": "1",
+        "end_epoch": "26",
+        "median_val_loss_delta": "0.0",
+        "epochs_lower_C10": "0",
+        "epochs": "26"
+      },
+      {
+        "start_epoch": "27",
+        "end_epoch": "35",
+        "median_val_loss_delta": "0.002299835334471645",
+        "epochs_lower_C10": "0",
+        "epochs": "9"
+      },
+      {
+        "start_epoch": "36",
+        "end_epoch": "50",
+        "median_val_loss_delta": "-0.0020144788464113716",
+        "epochs_lower_C10": "10",
+        "epochs": "15"
+      },
+      {
+        "start_epoch": "51",
+        "end_epoch": "100",
+        "median_val_loss_delta": "0.017812074129305966",
+        "epochs_lower_C10": "5",
+        "epochs": "50"
+      }
+    ],
+    "formal_C10_selected_epoch": 26,
+    "formal_selected_weight_exposed_to_assignment_only_updates": false,
+    "unseen_AP_read": false
+  },
+  "decision": "close assignment frequency/grid extension; perform backbone weight/BN running-stat forward decomposition",
+  "next_batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round30_backbone_BN_style_drift_20261110",
+  "new_detection_training_started": false,
+  "formal_model_selection_changed": false
+}

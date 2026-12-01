@@ -1,0 +1,84 @@
+--- C01/component_config.py
++++ C05/component_config.py
+@@ -489,3 +489,5 @@
+ RUN_QUEUES['soft_online_mechanism_fixed_temperature'] = [['M02_ema25_r050_fixedT'], ['M04_student25_r100_fixedT'], ['M03_ema20_r050_fixedT'], ['M01_student25_r050_fixedT']]
+ 
+ EXPERIMENTS.update({'C01_online_class_conditional': {'epochs': 100, 'seed': 11, 'batch_size': 12, 'num_workers': 8, 'nominal_lr': 0.01, 'min_lr_ratio': 0.01, 'momentum': 0.937, 'weight_decay': 0.0005, 'critic_lr': 1e-05, 'critic_betas': [0.9, 0.999], 'gradient_clip': 2.0, 'detection_weight': 1.0, 'fab_weight': 0.3, 'soft_assignment': True, 'online_clustering': True, 'temperature_multiplier': 0.5, 'temperature_mode': 'fixed', 'gradient_probe_steps': [0, 265, 531, 796], 'online_warmup_epochs': 25, 'online_refresh_interval': 10, 'online_target_update_rate': 1.0, 'online_feature_model': 'student', 'title': 'M04加共享类别条件ROI域对抗', 'gpu': 5, 'domain_partition': 'latent', 'adversary': 'kway', 'fab': True, 'adversarial_weight': 0.029158658325890714, 'reference_experiment': 'M04_student25_r100_fixedT', 'change_summary': '仅增加共享类别条件ROI域对抗；原图像域对抗、FAB及刷新配置保留', 'hypothesis': '同类别域偏移具有类别依赖，条件ROI约束可能改善边缘对齐', 'primary_metric': 'all7_voc_map50', 'experiment': 'C01_online_class_conditional', 'conditional_enabled': True, 'conditional_adversarial_weight': 0.22017749279966878}, 'check_conditional_zero': {'epochs': 100, 'seed': 11, 'batch_size': 12, 'num_workers': 8, 'nominal_lr': 0.01, 'min_lr_ratio': 0.01, 'momentum': 0.937, 'weight_decay': 0.0005, 'critic_lr': 1e-05, 'critic_betas': [0.9, 0.999], 'gradient_clip': 2.0, 'detection_weight': 1.0, 'fab_weight': 0.3, 'soft_assignment': True, 'online_clustering': True, 'temperature_multiplier': 0.5, 'temperature_mode': 'fixed', 'gradient_probe_steps': [0, 265, 531, 796], 'online_warmup_epochs': 25, 'online_refresh_interval': 10, 'online_target_update_rate': 1.0, 'online_feature_model': 'student', 'title': 'M04加共享类别条件ROI域对抗', 'gpu': 5, 'domain_partition': 'latent', 'adversary': 'kway', 'fab': True, 'adversarial_weight': 0.029158658325890714, 'reference_experiment': 'M04_student25_r100_fixedT', 'change_summary': '仅增加共享类别条件ROI域对抗；原图像域对抗、FAB及刷新配置保留', 'hypothesis': '同类别域偏移具有类别依赖，条件ROI约束可能改善边缘对齐', 'primary_metric': 'all7_voc_map50', 'experiment': 'check_conditional_zero', 'conditional_enabled': True, 'conditional_adversarial_weight': 0.0}, 'check_m04_baseline': {'epochs': 100, 'seed': 11, 'batch_size': 12, 'num_workers': 8, 'nominal_lr': 0.01, 'min_lr_ratio': 0.01, 'momentum': 0.937, 'weight_decay': 0.0005, 'critic_lr': 1e-05, 'critic_betas': [0.9, 0.999], 'gradient_clip': 2.0, 'detection_weight': 1.0, 'fab_weight': 0.3, 'soft_assignment': True, 'online_clustering': True, 'temperature_multiplier': 0.5, 'temperature_mode': 'fixed', 'gradient_probe_steps': [0, 265, 531, 796], 'online_warmup_epochs': 25, 'online_refresh_interval': 10, 'online_target_update_rate': 1.0, 'online_feature_model': 'student', 'title': 'T15配方固定实际温度', 'gpu': 5, 'domain_partition': 'latent', 'adversary': 'kway', 'fab': True, 'adversarial_weight': 0.029158658325890714, 'reference_experiment': 'T15_soft_online_dynamic_warm25', 'change_summary': '仅temperature_mode: source_margin -> fixed；实际温度固定初始T0', 'hypothesis': '隔离刷新时温度重标定对软目标、对抗梯度及检测结果的作用', 'primary_metric': 'all7_voc_map50', 'experiment': 'check_m04_baseline', 'conditional_enabled': False, 'conditional_adversarial_weight': 0.0}})
++
++EXPERIMENTS.update({'C05_online_roi_grl_warm25': {'epochs': 100, 'seed': 11, 'batch_size': 12, 'num_workers': 8, 'nominal_lr': 0.01, 'min_lr_ratio': 0.01, 'momentum': 0.937, 'weight_decay': 0.0005, 'critic_lr': 1e-05, 'critic_betas': [0.9, 0.999], 'gradient_clip': 2.0, 'detection_weight': 1.0, 'fab_weight': 0.3, 'soft_assignment': True, 'online_clustering': True, 'temperature_multiplier': 0.5, 'temperature_mode': 'fixed', 'gradient_probe_steps': [0, 265, 531, 796], 'online_warmup_epochs': 25, 'online_refresh_interval': 10, 'online_target_update_rate': 1.0, 'online_feature_model': 'student', 'title': 'ROI头先训练25轮，再向Student启用条件对抗', 'gpu': 4, 'domain_partition': 'latent', 'adversary': 'kway', 'fab': True, 'adversarial_weight': 0.029158658325890714, 'reference_experiment': 'C01_online_class_conditional', 'change_summary': '仅延迟ROI到Student的对抗反馈；头从首轮按原损失训练，图像对抗与Online保持', 'hypothesis': '源冻结特征诊断显示ROI头适应不足，检验前期头预训练/延迟特征对抗是否有利于同步', 'primary_metric': 'all7_voc_map50', 'experiment': 'C05_online_roi_grl_warm25', 'conditional_enabled': True, 'conditional_adversarial_weight': 0.22017749279966878, 'conditional_feature_warmup_epochs': 25}, 'check_C05_roi_grl_active': {'epochs': 100, 'seed': 11, 'batch_size': 12, 'num_workers': 8, 'nominal_lr': 0.01, 'min_lr_ratio': 0.01, 'momentum': 0.937, 'weight_decay': 0.0005, 'critic_lr': 1e-05, 'critic_betas': [0.9, 0.999], 'gradient_clip': 2.0, 'detection_weight': 1.0, 'fab_weight': 0.3, 'soft_assignment': True, 'online_clustering': True, 'temperature_multiplier': 0.5, 'temperature_mode': 'fixed', 'gradient_probe_steps': [0, 265, 531, 796], 'online_warmup_epochs': 25, 'online_refresh_interval': 10, 'online_target_update_rate': 1.0, 'online_feature_model': 'student', 'title': 'C05短检查：直接启用ROI特征对抗，与C01非零三步匹配', 'gpu': 4, 'domain_partition': 'latent', 'adversary': 'kway', 'fab': True, 'adversarial_weight': 0.029158658325890714, 'reference_experiment': 'C01_online_class_conditional', 'change_summary': '仅延迟ROI到Student的对抗反馈；头从首轮按原损失训练，图像对抗与Online保持', 'hypothesis': '源冻结特征诊断显示ROI头适应不足，检验前期头预训练/延迟特征对抗是否有利于同步', 'primary_metric': 'all7_voc_map50', 'experiment': 'check_C05_roi_grl_active', 'conditional_enabled': True, 'conditional_adversarial_weight': 0.22017749279966878, 'conditional_feature_warmup_epochs': 0}})
+--- C01/new_experiments/component_ablation/training.py
++++ C05/new_experiments/component_ablation/training.py
+@@ -31,7 +31,7 @@
+     IndexedDomainDataset, indexed_domain_collate, DomainTargetCache,
+     soft_domain_loss, refresh_due)
+ 
+-from new_experiments.component_ablation.class_conditional import ConditionalROIDiscriminator, conditional_roi_loss, mined_records
++from new_experiments.component_ablation.class_conditional import ConditionalROIDiscriminator, conditional_roi_loss, mined_records, roi_feature_input
+ from component_config import DEFAULT_EXPERIMENT, EVALUATION, EXPERIMENTS, resolve
+ 
+ 
+@@ -133,6 +133,7 @@
+         critic_opts.append(torch.optim.Adam(discriminator.parameters(), lr=components['critic_lr'], betas=tuple(components['critic_betas'])))
+     conditional_enabled = components.get('conditional_enabled', False)
+     conditional_weight = components.get('conditional_adversarial_weight', 0.)
++    conditional_roi_warmup = components.get('conditional_feature_warmup_epochs', 0)
+     conditional_head, conditional_optimizer = None, None
+     if conditional_enabled:
+         with torch.random.fork_rng(devices=[0]):
+@@ -225,6 +226,8 @@
+                   conditional_feature='feat3 GT ROI channel mean', conditional_head='concat GT onehot; 516-128-2 LeakyReLU shared MLP',
+                   conditional_reduction='mean ROI CE per image, mean across batch images, empty image contributes zero',
+                   conditional_head_parameters=sum(p.numel() for p in conditional_head.parameters()) if conditional_head is not None else 0,
++                  conditional_feature_warmup_epochs=conditional_roi_warmup,
++                  conditional_warmup_rule='head trains throughout; detach Student ROI input for first fixed 25 epochs',
+                   refresh_snapshots='full Student/EMA/discriminators/optimizers/RNG/cache before and after refresh')
+     config['trainable_parameters'] += config['conditional_head_parameters']
+     config['total_training_parameters'] += config['conditional_head_parameters']
+@@ -364,7 +367,8 @@
+             conditional = outputs[5].sum() * 0
+             conditional_stats = dict(rois=0, class_counts=[0]*4)
+             if conditional_enabled and conditional_weight > 0:
+-                conditional, conditional_stats = conditional_roi_loss(conditional_head, outputs[5], targets, adv_targets, grl_coeff)
++                roi_input = roi_feature_input(outputs[5], epoch, conditional_roi_warmup)
++                conditional, conditional_stats = conditional_roi_loss(conditional_head, roi_input, targets, adv_targets, grl_coeff)
+             total = components['detection_weight'] * detection + domain_weight * adversarial + triplet_weight * triplet
+             if conditional_enabled and conditional_weight > 0:
+                 total = total + conditional_weight * conditional
+@@ -383,11 +387,13 @@
+                 norms = {}
+                 gradients = {}
+                 for key, value in [('detection', detection), ('fab', triplet_weight * triplet), ('domain', domain_weight * adversarial), ('conditional', conditional_weight * conditional)]:
+-                    gradient = torch.autograd.grad(value, outputs[5], retain_graph=True, allow_unused=True)[0]
++                    gradient = torch.autograd.grad(value, outputs[5], retain_graph=True, allow_unused=True)[0] if value.requires_grad else None
+                     norms[key] = float(gradient.norm()) if gradient is not None else 0.
+                     gradients[key] = gradient
+                 norms.update(epoch=epoch + 1, step=global_step, grl_coeff=grl_coeff,
+-                             domain_det_ratio=norms['domain'] / max(norms['detection'], 1e-12))
++                             domain_det_ratio=norms['domain'] / max(norms['detection'], 1e-12),
++                             conditional_input_detached=epoch < conditional_roi_warmup,
++                             conditional_grl_coeff=0. if epoch < conditional_roi_warmup else grl_coeff)
+                 if norms['domain'] > 0 and norms['detection'] > 0:
+                     norms['domain_det_cosine'] = float((gradients['domain'] * gradients['detection']).sum() /
+                         (norms['domain'] * norms['detection']))
+@@ -494,7 +500,9 @@
+             samples.append(dict(image_id=Path(path).stem, path=path, country=country, domain_id=owners[path]))
+         audit['label_samples'] = samples
+         audit.update(conditional_loss=conditional_loss_sum/images_seen, conditional_weight=conditional_weight,
+-                     conditional_rois=conditional_rois, conditional_class_counts=conditional_class_counts)
++                     conditional_rois=conditional_rois, conditional_class_counts=conditional_class_counts,
++                     conditional_input_detached=epoch < conditional_roi_warmup,
++                     conditional_feature_warmup_epochs=conditional_roi_warmup)
+         if kway:
+             recalls = confusion.diag().float() / confusion.sum(1).clamp_min(1)
+             audit.update(domain_confusion=confusion.cpu().tolist(), per_domain_recall=recalls.cpu().tolist(),
+--- C01/new_experiments/component_ablation/class_conditional.py
++++ C05/new_experiments/component_ablation/class_conditional.py
+@@ -60,3 +60,8 @@
+         for a in torch.where(valid)[0].tolist():
+             rows.append(dict(pool=name,anchor=int(ids[a]),positive=int(ids[p[a]]),negative=int(ids[n[a]])))
+     return rows
++
++
++def roi_feature_input(feature,completed_epochs,warmup_epochs):
++    """Train the head throughout; connect Student features after the fixed warmup."""
++    return feature.detach() if completed_epochs < warmup_epochs else feature

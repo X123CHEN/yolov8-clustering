@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "experiments": [
+    "M01",
+    "M04"
+  ],
+  "checkpoints_per_experiment": 2,
+  "source_images": 12742,
+  "fit_uses_source_only": true,
+  "new_detector_training": false
+}

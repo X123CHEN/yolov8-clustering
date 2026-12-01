@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-03T22:49:39.420864+08:00",
+  "jobs": {
+    "T33_soft_online_student_target050_adv15": {
+      "phase": "training",
+      "gpu": 6,
+      "training_pid": 885171,
+      "actual_config_matches_plan": true,
+      "first_training_batch": {
+        "epoch": 1,
+        "step": 1,
+        "detection": 1880.397705078125,
+        "adversarial": 0.6787640452384949,
+        "triplet": 2.2701950073242188,
+        "critic": 0.6787640452384949,
+        "valid_triplet_anchors": 140,
+        "gradient_norm": 10481.0166015625,
+        "grl_coeff": 0.0,
+        "alpha_domain": 0.021868993744418037,
+        "domain_valid_samples": 12,
+        "domain_supervision_ratio": 1.0,
+        "total": 1881.0936279296875
+      },
+      "direct_control": "round09_target_strength_100ep_seed11_20261101/T19_soft_online_dynamic_target050",
+      "actual_differences": {
+        "experiment": [
+          "T19_soft_online_dynamic_target050",
+          "T33_soft_online_student_target050_adv15"
+        ],
+        "alpha_domain": [
+          0.029158658325890714,
+          0.021868993744418037
+        ],
+        "cuda_visible_devices": [
+          "0",
+          "6"
+        ],
+        "adversarial_weight": [
+          0.029158658325890714,
+          0.021868993744418037
+        ]
+      }
+    },
+    "T34_soft_online_ema_target050_adv15": {
+      "phase": "training",
+      "gpu": 7,
+      "training_pid": 885174,
+      "actual_config_matches_plan": true,
+      "first_training_batch": {
+        "epoch": 1,
+        "step": 1,
+        "detection": 1880.397705078125,
+        "adversarial": 0.6787640452384949,
+        "triplet": 2.2701950073242188,
+        "critic": 0.6787640452384949,
+        "valid_triplet_anchors": 140,
+        "gradient_norm": 10481.0166015625,
+        "grl_coeff": 0.0,
+        "alpha_domain": 0.021868993744418037,
+        "domain_valid_samples": 12,
+        "domain_supervision_ratio": 1.0,
+        "total": 1881.0936279296875
+      },
+      "direct_control": "round12_ema_smoothing_100ep_seed11_20261103/T30_soft_online_ema_target050_warm20",
+      "actual_differences": {
+        "experiment": [
+          "T30_soft_online_ema_target050_warm20",
+          "T34_soft_online_ema_target050_adv15"
+        ],
+        "alpha_domain": [
+          0.029158658325890714,
+          0.021868993744418037
+        ],
+        "cuda_visible_devices": [
+          "1",
+          "7"
+        ],
+        "adversarial_weight": [
+          0.029158658325890714,
+          0.021868993744418037
+        ]
+      }
+    }
+  },
+  "hardware_record": "hardware.json",
+  "milestone_notification_screen": "round14_milestone_notices"
+}

@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "smoke_completion": {
+    "epochs_completed": 1,
+    "smoke_test": true,
+    "best_val_loss": 2744.579627403846
+  },
+  "full_source_refresh_center_formula": true,
+  "center_replay": {
+    "disabled": {
+      "passed": true,
+      "center_rate": 1.0,
+      "target_rate": 1.0,
+      "images": 12742,
+      "temperature": 111.03002952565828,
+      "max_center_formula_error": 0.0,
+      "state_restore": true
+    },
+    "center050": {
+      "passed": true,
+      "center_rate": 0.5,
+      "target_rate": 1.0,
+      "images": 12742,
+      "temperature": 111.03002952565828,
+      "max_center_formula_error": 0.0,
+      "state_restore": true,
+      "kmeans_label_permutation_invariant": true
+    }
+  },
+  "only_algorithm_change": "center_update_rate: 1 -> 0.5",
+  "center_rate": 0.5,
+  "target_rate": 1.0,
+  "temperature": 111.03002952565828
+}

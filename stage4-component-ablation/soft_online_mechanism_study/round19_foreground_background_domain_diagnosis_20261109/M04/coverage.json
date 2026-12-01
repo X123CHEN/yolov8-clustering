@@ -1,0 +1,23 @@
+{
+  "source_images": 12742,
+  "common_valid": 12742,
+  "excluded_indices": [],
+  "category_prevalence_full": [
+    0.49317218646994193,
+    0.28896562549050386,
+    0.45110657667556114,
+    0.19164966253335425
+  ],
+  "category_prevalence_valid": [
+    0.49317218646994193,
+    0.28896562549050386,
+    0.45110657667556114,
+    0.19164966253335425
+  ],
+  "split_counts": {
+    "train": 7644,
+    "validation": 2549,
+    "test": 2549
+  },
+  "mask_scope": "GT bounding-box union, includes non-disease pixels inside boxes; background means outside boxes"
+}

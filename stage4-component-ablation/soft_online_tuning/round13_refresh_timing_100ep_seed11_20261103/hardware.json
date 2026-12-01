@@ -1,0 +1,35 @@
+{
+  "recorded_at": "2026-11-03T14:21:29.198166+08:00",
+  "gpus": [
+    {
+      "index": "0",
+      "uuid": "GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6",
+      "pci.bus_id": "00000000:03:00.0",
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "memory.used [MiB]": "6819 MiB",
+      "utilization.gpu [%]": "73 %"
+    },
+    {
+      "index": "1",
+      "uuid": "GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c",
+      "pci.bus_id": "00000000:04:00.0",
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "memory.used [MiB]": "6819 MiB",
+      "utilization.gpu [%]": "71 %"
+    }
+  ],
+  "assignments": {
+    "T31_soft_online_student_target050_warm23": {
+      "gpu": 0,
+      "worker_pid": 810421,
+      "training_pid": 810423,
+      "CUDA_VISIBLE_DEVICES": "0"
+    },
+    "T32_soft_online_ema_target050_warm23": {
+      "gpu": 1,
+      "worker_pid": 810422,
+      "training_pid": 810424,
+      "CUDA_VISIBLE_DEVICES": "1"
+    }
+  }
+}

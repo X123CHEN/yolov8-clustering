@@ -1,0 +1,24 @@
+{
+  "gpu": 0,
+  "pid": 2140336,
+  "command": [
+    "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+    "condition_usage_audit/source_sensitivity.py",
+    "--smoke-check",
+    "--checkpoint",
+    "model_validation/checks/final_weight/C01_online_class_conditional/training_state.pt",
+    "--output",
+    "condition_usage_audit/checks/final_weight"
+  ],
+  "log": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/logs/condition_usage_smoke.log",
+  "prelaunch": {
+    "gpu": [
+      "0",
+      "GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6",
+      "1",
+      "0"
+    ],
+    "applications": [],
+    "owners": []
+  }
+}

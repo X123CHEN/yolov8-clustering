@@ -1,0 +1,118 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-03T08:22:22.946339+08:00",
+  "scope": "first_50_epochs_and_refreshes_through_completed_epoch_50",
+  "jobs": {
+    "T29_soft_online_ema_target050_warm25": {
+      "checked_epochs": 50,
+      "actual_config_matches_plan": true,
+      "source_images_per_epoch": 12742,
+      "steps_per_epoch": 1062,
+      "alpha_domain": 0.029158658325890714,
+      "feature_model": "ema",
+      "feature_evidence": "actual run_config and frozen training call path; no per-refresh model identity field",
+      "refreshes": [
+        {
+          "epoch": 25,
+          "temperature": 178.41817943953748,
+          "raw_l1": 0.12478210777044296,
+          "actual_l1": 0.06239105388522148,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5702,
+            7040
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 35,
+          "temperature": 169.84897029452605,
+          "raw_l1": 0.06036338955163956,
+          "actual_l1": 0.03018169477581978,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5718,
+            7024
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 45,
+          "temperature": 166.6159503379213,
+          "raw_l1": 0.03416011109948158,
+          "actual_l1": 0.01708005554974079,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5670,
+            7072
+          ],
+          "cache_formula_exact": true
+        }
+      ],
+      "all_losses_finite": true,
+      "schedule_and_target_caches_verified": true
+    },
+    "T30_soft_online_ema_target050_warm20": {
+      "checked_epochs": 50,
+      "actual_config_matches_plan": true,
+      "source_images_per_epoch": 12742,
+      "steps_per_epoch": 1062,
+      "alpha_domain": 0.029158658325890714,
+      "feature_model": "ema",
+      "feature_evidence": "actual run_config and frozen training call path; no per-refresh model identity field",
+      "refreshes": [
+        {
+          "epoch": 20,
+          "temperature": 183.6185835832708,
+          "raw_l1": 0.12357791513204575,
+          "actual_l1": 0.06178895756602287,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5725,
+            7017
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 30,
+          "temperature": 173.12924965970757,
+          "raw_l1": 0.0626460611820221,
+          "actual_l1": 0.03132302314043045,
+          "ratio": 0.4999998810686505,
+          "cluster_sizes": [
+            5730,
+            7012
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 40,
+          "temperature": 167.01535039321266,
+          "raw_l1": 0.0316457636654377,
+          "actual_l1": 0.01582288183271885,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5702,
+            7040
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 50,
+          "temperature": 161.18604207510182,
+          "raw_l1": 0.024843452498316765,
+          "actual_l1": 0.012421726249158382,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5655,
+            7087
+          ],
+          "cache_formula_exact": true
+        }
+      ],
+      "all_losses_finite": true,
+      "schedule_and_target_caches_verified": true
+    }
+  },
+  "decision": "Continue unchanged full 100 epochs and automatic seven-domain evaluation; await completion notice."
+}

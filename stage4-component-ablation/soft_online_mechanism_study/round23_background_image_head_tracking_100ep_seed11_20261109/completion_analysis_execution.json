@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/analyze_completed.py"
+  ],
+  "paired_control_probes": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/results/probes/C08",
+  "epochs": 100,
+  "selected_epoch": 28,
+  "images": 9433,
+  "direct_control": "C08",
+  "source_followups": [
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round24_image_head_BN_decomposition_20261110",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round25_augmentation_target_consistency_20261110",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round26_augmented_target_gradient_diagnosis_20261110"
+  ],
+  "model_training_changed": false
+}

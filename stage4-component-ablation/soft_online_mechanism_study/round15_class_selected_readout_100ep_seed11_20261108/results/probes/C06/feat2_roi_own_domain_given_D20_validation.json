@@ -1,0 +1,34 @@
+{
+  "probe": "feat2_roi_own_domain_given_D20",
+  "split": "validation",
+  "macro_f1": 0.9030028062885671,
+  "balanced_accuracy": 0.9043159229130049,
+  "macro_f1_ci_low": 0.8836733755967123,
+  "macro_f1_ci_high": 0.9180973457358146,
+  "balanced_accuracy_ci_low": 0.8828423310266137,
+  "balanced_accuracy_ci_high": 0.9194976065890894,
+  "confusion_matrix": [
+    [
+      885,
+      71
+    ],
+    [
+      63,
+      475
+    ]
+  ],
+  "samples": 1494,
+  "images": 1190,
+  "true_class_counts": [
+    956,
+    538
+  ],
+  "C": 1.0,
+  "class_weight": "balanced",
+  "max_iter": 1000,
+  "iterations": [
+    95
+  ],
+  "converged": true,
+  "checkpoint_scope": "features from detector trained on source training set; held-out probe images only"
+}

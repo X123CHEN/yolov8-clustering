@@ -1,0 +1,78 @@
+{
+  "experiment": "00_detector_only",
+  "domain": "Japan",
+  "images": 1,
+  "voc": {
+    "map50": 0.003395585738539898,
+    "per_class": {
+      "D00": {
+        "ap50": 0.003395585738539898,
+        "precision": 0.002911208151382824,
+        "recall": 1.0,
+        "f1": 0.005805515239477504,
+        "gt_objects": 2,
+        "true_positive": 2,
+        "false_positive": 685,
+        "false_negative": 0
+      },
+      "D10": {
+        "ap50": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "gt_objects": 0,
+        "true_positive": 0,
+        "false_positive": 6,
+        "false_negative": 0
+      },
+      "D20": {
+        "ap50": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "gt_objects": 0,
+        "true_positive": 0,
+        "false_positive": 143,
+        "false_negative": 0
+      },
+      "D40": {
+        "ap50": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "gt_objects": 0,
+        "true_positive": 0,
+        "false_positive": 207,
+        "false_negative": 0
+      }
+    },
+    "precision_macro": 0.002911208151382824,
+    "recall_macro": 1.0,
+    "f1_macro": 0.005805515239477504
+  },
+  "coco": {
+    "map50_95": 0.0,
+    "map50": 0.0,
+    "map75": 0.0,
+    "per_class": {
+      "D00": {
+        "ap50_95": 0.0,
+        "ap50": 0.0
+      },
+      "D10": {
+        "ap50_95": null,
+        "ap50": null
+      },
+      "D20": {
+        "ap50_95": null,
+        "ap50": null
+      },
+      "D40": {
+        "ap50_95": null,
+        "ap50": null
+      }
+    },
+    "max_detections": 100
+  },
+  "elapsed_s": 1.104062795639038
+}

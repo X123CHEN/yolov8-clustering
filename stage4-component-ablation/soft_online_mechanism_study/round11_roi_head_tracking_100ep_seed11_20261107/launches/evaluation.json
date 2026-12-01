@@ -1,0 +1,15 @@
+{
+  "pid": 2457197,
+  "gpu": 5,
+  "command": [
+    "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+    "-m",
+    "new_experiments.component_ablation.evaluate",
+    "--weights",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/C04_online_roi_head_prestep/best_epoch_weights.pth",
+    "--output",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/C04_online_roi_head_prestep/testing",
+    "--experiment",
+    "C04_online_roi_head_prestep"
+  ]
+}

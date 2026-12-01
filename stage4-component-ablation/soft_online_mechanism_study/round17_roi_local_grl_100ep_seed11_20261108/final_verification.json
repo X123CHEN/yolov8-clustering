@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "epochs": 100,
+  "images": 9433,
+  "domains": 7,
+  "selected_epoch": 28,
+  "selected_ema_matches_paired_state": true,
+  "source_probes_complete": true,
+  "paired_head_tracking_audit_complete": true,
+  "selected_model_saw_roi_feature_adversary": true,
+  "direct_control": "C05",
+  "single_change": "ROI DANN clock starts at activation; image DANN remains global",
+  "success": false
+}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "verified_from_completed_per_experiment_audits": true,
+  "reproductions": 12,
+  "complete_epoch_states": 1200,
+  "historical_mature_recoveries": 6,
+  "summary_rows": 168,
+  "independent_new_seeds": 0,
+  "representative_pair": [
+    "T02",
+    "M04"
+  ],
+  "matching_windows": [
+    30,
+    50,
+    55
+  ],
+  "new_GPU_jobs_by_verification": 0
+}

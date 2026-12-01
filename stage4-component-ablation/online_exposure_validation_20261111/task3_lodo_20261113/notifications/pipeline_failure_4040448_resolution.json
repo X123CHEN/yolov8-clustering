@@ -1,0 +1,11 @@
+{
+  "resolved": true,
+  "phase": "six_locked_training_jobs",
+  "preflight_passed": true,
+  "controller_pid": 4041572,
+  "completed_checks_reused": true,
+  "formal_jobs_started": 4,
+  "delayed_notification_handled": true,
+  "controller_and_four_training_processes_confirmed_alive": true,
+  "new_GPU_jobs_by_delayed_event": 0
+}

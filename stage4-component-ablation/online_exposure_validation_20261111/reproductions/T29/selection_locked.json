@@ -1,0 +1,44 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "experiment": "T29",
+      "protocol": "A",
+      "start_epoch": 1,
+      "selected_epoch": 28,
+      "source_val_loss": 4.6123928778135594,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/T29_soft_online_ema_target050_warm25/epochs/epoch_028.pt",
+      "center_refits_exposed": 1,
+      "target_updates_exposed": 1,
+      "target_version": 25,
+      "new_test_metrics_used_for_selection": false
+    },
+    {
+      "experiment": "T29",
+      "protocol": "B",
+      "start_epoch": 55,
+      "selected_epoch": 55,
+      "source_val_loss": 4.783999254955119,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/T29_soft_online_ema_target050_warm25/epochs/epoch_055.pt",
+      "center_refits_exposed": 3,
+      "target_updates_exposed": 3,
+      "target_version": 45,
+      "new_test_metrics_used_for_selection": false
+    },
+    {
+      "experiment": "T29",
+      "protocol": "epoch100",
+      "start_epoch": 100,
+      "selected_epoch": 100,
+      "source_val_loss": 5.289312699332309,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/T29_soft_online_ema_target050_warm25/epochs/epoch_100.pt",
+      "center_refits_exposed": 8,
+      "target_updates_exposed": 8,
+      "target_version": 95,
+      "new_test_metrics_used_for_selection": false
+    }
+  ],
+  "complete_epoch_states": 100,
+  "source_only_selection": true,
+  "FAB_preserved": true
+}

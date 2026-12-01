@@ -1,0 +1,12 @@
+{
+  "controller_pid": 3312058,
+  "controller_running": true,
+  "active_jobs": {
+    "GPU0": "M02 training",
+    "GPU1": "M01 training",
+    "GPU4": "M05 training",
+    "GPU5": "T29 training"
+  },
+  "queue_changed": false,
+  "new_GPU_jobs_by_audit": 0
+}

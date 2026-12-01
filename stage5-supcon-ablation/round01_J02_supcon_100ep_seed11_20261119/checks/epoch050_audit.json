@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "epoch": 50,
+  "student_steps": 53100,
+  "critic_steps": 53100,
+  "align_type": "supcon",
+  "loss_supcon": 2.4225074441443057,
+  "refresh_epochs": [
+    25,
+    35,
+    45
+  ],
+  "temperature": 111.03002952565828,
+  "target_rate": 0.5,
+  "max_target_equation_error": 0.0,
+  "selected_epoch": 26,
+  "selected_online_epochs": 1
+}

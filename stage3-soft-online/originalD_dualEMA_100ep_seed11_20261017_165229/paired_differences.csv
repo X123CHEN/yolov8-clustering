@@ -1,0 +1,2 @@
+comparison,left,right,all_voc_map50_pp,target_voc_map50_pp,all_coco_map50_pp,target_coco_map50_pp,target_coco_map50_95_pp
+F minus E: joint center and teacher EMA,F_original_D_center_teacher_EMA,E_original_D,-0.1346832270471443,0.3657938550417905,-0.1964298484202931,0.2254834067721312,0.24127358155641987

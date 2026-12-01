@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "epochs": 100,
+  "images": 9433,
+  "domains": 7,
+  "selected_epoch": 26,
+  "selected_ema_matches_paired_state": true,
+  "source_probes_complete": true,
+  "paired_head_tracking_audit_complete": true,
+  "single_change": "one extra detached-feature ROI head step before main backward",
+  "success": false
+}

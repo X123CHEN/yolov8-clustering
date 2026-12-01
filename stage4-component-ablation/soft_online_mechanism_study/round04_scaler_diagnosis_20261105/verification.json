@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "source_images": 12742,
+  "checkpoints": 4,
+  "arms": 8,
+  "feature_sources_correct": true,
+  "distance_target_and_pair_metrics_recomputed": true,
+  "new_gpu_extraction": false
+}

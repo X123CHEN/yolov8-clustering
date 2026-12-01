@@ -1,0 +1,118 @@
+{
+  "assignment_mode": {
+    "stage2": null,
+    "stage3_A": "hard"
+  },
+  "center_update": {
+    "stage2": null,
+    "stage3_A": "fixed"
+  },
+  "cuda_visible_devices": {
+    "stage2": "3",
+    "stage3_A": "0"
+  },
+  "experiment": {
+    "stage2": "04_latent_kway_unique",
+    "stage3_A": "A_hard_fixed"
+  },
+  "kmeans": {
+    "stage2": null,
+    "stage3_A": {
+      "K": 2,
+      "init": "k-means++",
+      "n_init": 10,
+      "random_state": 2,
+      "max_iter": 300,
+      "tol": 0.0001,
+      "algorithm": "lloyd"
+    }
+  },
+  "label_audit": {
+    "stage2": {
+      "images": 12742,
+      "validation_images": 1592,
+      "coverage": 1.0,
+      "cluster_counts": [
+        5913,
+        6829
+      ],
+      "country_cluster": {
+        "India:1": 2272,
+        "India:0": 306,
+        "Japan:0": 5055,
+        "Japan:1": 1265,
+        "United_States:1": 3292,
+        "United_States:0": 552
+      },
+      "artifact": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/latent_domain_analysis/results/final_cluster_labels.csv",
+      "identical_unique_protocol": true
+    },
+    "stage3_A": {
+      "images": 12742,
+      "validation_images": 1592,
+      "coverage": 1.0,
+      "cluster_counts": [
+        5913,
+        6829
+      ],
+      "country_cluster": {
+        "India:1": 2272,
+        "India:0": 306,
+        "Japan:0": 5055,
+        "Japan:1": 1265,
+        "United_States:1": 3292,
+        "United_States:0": 552
+      },
+      "artifact": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/results/final_cluster_labels.csv",
+      "identical_unique_protocol": true
+    }
+  },
+  "online_student": {
+    "stage2": null,
+    "stage3_A": "current_non_ema_student"
+  },
+  "refresh_interval": {
+    "stage2": null,
+    "stage3_A": 5
+  },
+  "scaler": {
+    "stage2": null,
+    "stage3_A": "fixed_stage0"
+  },
+  "smoke_refresh": {
+    "stage2": null,
+    "stage3_A": false
+  },
+  "source_features": {
+    "stage2": null,
+    "stage3_A": "fixed_stage0_until_refresh"
+  },
+  "style_preprocessing": {
+    "stage2": null,
+    "stage3_A": "RGB; BICUBIC direct resize640; float32 /255; no augmentation; std correction=1"
+  },
+  "temperature": {
+    "stage2": null,
+    "stage3_A": 111.03002952565828
+  },
+  "temperature_multiplier": {
+    "stage2": null,
+    "stage3_A": 0.5
+  },
+  "train_txt": {
+    "stage2": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/latent_domain_analysis/domain_splits/combined_train.txt",
+    "stage3_A": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/combined_train.txt"
+  },
+  "triplet_grouping": {
+    "stage2": null,
+    "stage3_A": "fixed_stage2"
+  },
+  "val_txt": {
+    "stage2": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/latent_domain_analysis/domain_splits/combined_val.txt",
+    "stage3_A": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/combined_val.txt"
+  },
+  "warmup_epochs": {
+    "stage2": null,
+    "stage3_A": 10
+  }
+}

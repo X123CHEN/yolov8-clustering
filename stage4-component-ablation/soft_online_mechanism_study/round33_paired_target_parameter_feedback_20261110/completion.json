@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "source_only": true,
+  "cases": [
+    "C08",
+    "C10"
+  ],
+  "q28_directional_clue": false,
+  "q25_directional_clue": false,
+  "new_validation_passes": 0,
+  "new_full_source_feature_extractions": 0,
+  "optimizer_updates": 0,
+  "new_detection_training_jobs": 0,
+  "unseen_used": false
+}

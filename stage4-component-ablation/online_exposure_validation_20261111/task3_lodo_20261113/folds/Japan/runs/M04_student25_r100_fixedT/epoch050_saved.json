@@ -1,0 +1,21 @@
+{
+  "epoch": 50,
+  "center_version": 45,
+  "target_version": 45,
+  "center_refits_exposed": 3,
+  "target_updates_exposed": 3,
+  "assignment_only_updates_exposed": 0,
+  "mature_start": 55,
+  "mature_eligible": false,
+  "first_global_step": 26264,
+  "supervision": "soft_q",
+  "domain_weight": 0.029158658325890714,
+  "FAB_initial_group_preserved": true,
+  "source_val_loss": 4.6142792880089205,
+  "source_val_map50": 0.5101839798823452,
+  "optimizer_steps": 536,
+  "last_global_step": 26800,
+  "complete_epoch": true,
+  "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/M04_student25_r100_fixedT/epochs/epoch_050.pt",
+  "bytes": 176212730
+}

@@ -1,0 +1,14 @@
+{
+  "experiments": [
+    "T02",
+    "M04",
+    "T05",
+    "T25"
+  ],
+  "all_complete": true,
+  "source_only": true,
+  "matched_images": 12742,
+  "matched_rois": 27475,
+  "probe_hyperparameter_search": false,
+  "full_summary": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/results/probe_summary.csv"
+}

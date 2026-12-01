@@ -1,0 +1,6 @@
+{
+  "experiment": "T13_soft_online_adv2_warm20_interval10_dynamic_tau",
+  "domains_completed": 7,
+  "images": 9433,
+  "smoke_test": false
+}

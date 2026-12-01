@@ -1,0 +1,19 @@
+{
+  "mode": "background_milestone_and_completion_notifications",
+  "model_polling": false,
+  "interval_seconds": 300,
+  "milestones_epochs": [
+    50,
+    100
+  ],
+  "completion_trigger": "all four training/evaluation workers exited",
+  "thread": "01a16422-7b17-7f12-adcd-bac772234c72",
+  "screen": "round10_milestone_notices",
+  "allowed_system_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "after_completion": "report results and discuss further experiments"
+}

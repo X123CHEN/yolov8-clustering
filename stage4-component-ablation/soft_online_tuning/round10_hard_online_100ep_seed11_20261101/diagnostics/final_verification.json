@@ -1,0 +1,157 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-02T10:59:48.768080+08:00",
+  "standard_protocol_matches": true,
+  "matched_common_training_keys": [
+    "epochs",
+    "seed",
+    "num_workers",
+    "total_batch_size",
+    "train_rows",
+    "train_appearances",
+    "unique_train_images",
+    "validation_images",
+    "steps_per_epoch",
+    "train_txt",
+    "val_txt",
+    "initial_weights",
+    "optimizer",
+    "momentum",
+    "weight_decay",
+    "nominal_lr",
+    "fitted_lr",
+    "min_lr",
+    "scheduler",
+    "critic_optimizer",
+    "critic_lr",
+    "critic_betas",
+    "input_shape",
+    "phi",
+    "fp16",
+    "mosaic",
+    "mixup",
+    "fft",
+    "mixstyle",
+    "detection_weight",
+    "adversarial_weight",
+    "triplet_weight",
+    "triplet_features",
+    "best_criterion",
+    "smoke_steps",
+    "grl_schedule",
+    "scheduler_epochs",
+    "data_protocol",
+    "deterministic_algorithms",
+    "cudnn_benchmark",
+    "cudnn_deterministic",
+    "train_order"
+  ],
+  "paired_baselines_verified": [
+    "T05",
+    "T02",
+    "T13",
+    "T15",
+    "T16",
+    "T17"
+  ],
+  "runs": {
+    "T23_hard_online_student_warm20": {
+      "epochs_completed": 100,
+      "images_tested": 9433,
+      "selected_epoch": 26,
+      "source_loss_selects_ema": true,
+      "updates_before_selected": [
+        20
+      ],
+      "selected_checkpoint_has_online_effect": true,
+      "all7_voc_map50": 0.4033358082706072,
+      "goal_reached": false,
+      "feature_model": "student",
+      "refresh_epochs": [
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90
+      ],
+      "all_saved_hard_labels_match_argmin": true
+    },
+    "T24_hard_online_student_warm25": {
+      "epochs_completed": 100,
+      "images_tested": 9433,
+      "selected_epoch": 29,
+      "source_loss_selects_ema": true,
+      "updates_before_selected": [
+        25
+      ],
+      "selected_checkpoint_has_online_effect": true,
+      "all7_voc_map50": 0.40342149418339895,
+      "goal_reached": false,
+      "feature_model": "student",
+      "refresh_epochs": [
+        25,
+        35,
+        45,
+        55,
+        65,
+        75,
+        85,
+        95
+      ],
+      "all_saved_hard_labels_match_argmin": true
+    },
+    "T25_hard_online_ema_warm20": {
+      "epochs_completed": 100,
+      "images_tested": 9433,
+      "selected_epoch": 29,
+      "source_loss_selects_ema": true,
+      "updates_before_selected": [
+        20
+      ],
+      "selected_checkpoint_has_online_effect": true,
+      "all7_voc_map50": 0.4059259789161818,
+      "goal_reached": false,
+      "feature_model": "ema",
+      "refresh_epochs": [
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90
+      ],
+      "all_saved_hard_labels_match_argmin": true
+    },
+    "T26_hard_online_ema_warm25": {
+      "epochs_completed": 100,
+      "images_tested": 9433,
+      "selected_epoch": 29,
+      "source_loss_selects_ema": true,
+      "updates_before_selected": [
+        25
+      ],
+      "selected_checkpoint_has_online_effect": true,
+      "all7_voc_map50": 0.402343566406539,
+      "goal_reached": false,
+      "feature_model": "ema",
+      "refresh_epochs": [
+        25,
+        35,
+        45,
+        55,
+        65,
+        75,
+        85,
+        95
+      ],
+      "all_saved_hard_labels_match_argmin": true
+    }
+  },
+  "all_selected_checkpoints_have_one_online_refresh": true,
+  "goal_reached": false
+}

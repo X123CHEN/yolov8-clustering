@@ -1,0 +1,20 @@
+{
+  "pid": 3318731,
+  "gpu": 5,
+  "command": [
+    "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/sources/C08/train_components.py",
+    "--experiment",
+    "C08_online_background_style",
+    "--results_path",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/checks/C08/preserved",
+    "--smoke_steps",
+    "3",
+    "--smoke_epochs",
+    "2",
+    "--num_workers",
+    "0"
+  ],
+  "cwd": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111",
+  "started": "2026-11-11T16:02:24.379740"
+}

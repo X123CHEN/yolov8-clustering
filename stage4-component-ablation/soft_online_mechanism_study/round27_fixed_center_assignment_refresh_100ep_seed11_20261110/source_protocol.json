@@ -1,0 +1,13 @@
+{
+  "image_index_source": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/image_index.json",
+  "image_split_source": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/image_split.json",
+  "images": 12742,
+  "probe_split_counts": {
+    "train": 7644,
+    "validation": 2549,
+    "test": 2549
+  },
+  "seed": 11,
+  "same_protocol_as_direct_control": true,
+  "features": "Student background feat1, current unaugmented source image; same mask/std/S0/T0"
+}

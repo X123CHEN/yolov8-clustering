@@ -1,0 +1,1218 @@
+{
+  "L": {
+    "run": "stage1-latent-domain/comparison_20261005_100ep/latent_unique",
+    "testing": "stage1-latent-domain/test_comparison_standard_conf_20261006_201514/latent_unique",
+    "completion": {
+      "epochs_completed": 100,
+      "smoke_test": false,
+      "best_val_loss": 4.605195848786052
+    },
+    "test_completion": {
+      "experiment": "latent_unique",
+      "domains_completed": 7,
+      "images": 9433,
+      "smoke_test": false
+    },
+    "epoch_records": 100,
+    "audit_records": 100,
+    "epoch_sequence_complete": true,
+    "audit_sequence_complete": true,
+    "total_steps": 106200,
+    "total_image_appearances": 1274200,
+    "every_epoch_full_budget": true,
+    "best_matches_csv": true,
+    "first_val_loss": 7.0393509541324635,
+    "first_batch": {
+      "epoch": 1,
+      "step": 1,
+      "detection": 1880.3978271484375,
+      "adversarial": 1.0041152238845825,
+      "triplet": 2.2701950073242188,
+      "critic": 0.5897268503904343,
+      "valid_triplet_anchors": 140,
+      "gradient_norm": 10481.017578125
+    },
+    "discriminator_updates": [
+      106127,
+      106189
+    ],
+    "resume_arguments_in_training_starts": 0,
+    "training_starts": [],
+    "cluster_cache_files": [],
+    "all_refresh_epochs_zero": true,
+    "all_refresh_times_zero": true,
+    "summary_matches_domain_metrics": true
+  },
+  "M2": {
+    "run": "stage2-k-way/kway_comparison_100ep_seed11_20261015/02_latent_multi_unique",
+    "testing": "stage2-k-way/kway_comparison_100ep_seed11_20261015/02_latent_multi_unique/testing",
+    "completion": {
+      "epochs_completed": 100,
+      "smoke_test": false,
+      "best_val_loss": 4.596484810862709
+    },
+    "test_completion": {
+      "experiment": "02_latent_multi_unique",
+      "domains_completed": 7,
+      "images": 9433,
+      "smoke_test": false
+    },
+    "epoch_records": 100,
+    "audit_records": 100,
+    "epoch_sequence_complete": true,
+    "audit_sequence_complete": true,
+    "total_steps": 106200,
+    "total_image_appearances": 1274200,
+    "every_epoch_full_budget": true,
+    "best_matches_csv": true,
+    "first_val_loss": 7.062773529608645,
+    "first_batch": {
+      "epoch": 1,
+      "step": 1,
+      "detection": 1880.4002685546875,
+      "adversarial": 1.0041152238845825,
+      "triplet": 2.2701950073242188,
+      "critic": 0.589726726214091,
+      "valid_triplet_anchors": 140,
+      "gradient_norm": 10481.03125,
+      "grl_coeff": 0.0,
+      "alpha_domain": 0.7,
+      "domain_valid_samples": 12,
+      "domain_supervision_ratio": 1.0
+    },
+    "discriminator_updates": [
+      106127,
+      106189
+    ],
+    "resume_arguments_in_training_starts": 0,
+    "training_starts": [
+      "START 2026-10-15T15:08:30.932496+08:00 ['/data4/czh/anaconda3/envs/yolo_dg/bin/python', '-u', '/data4/czh/yolov8-cluster/yolov8-hard-clustering/kway_comparison_100ep_seed11_20261015_150504/source_snapshot/run_experiment.py', 'new_experiments.kway_domain.training', '--experiment', '02_latent_multi_unique', '--results_path', '/data4/czh/yolov8-cluster/yolov8-hard-clustering/kway_comparison_100ep_seed11_20261015_150504', '--epochs', '100', '--seed', '11', '--batch_size', '12', '--num_workers', '8', '--alpha_domain', '0.7']"
+    ],
+    "cluster_cache_files": [],
+    "all_refresh_epochs_zero": true,
+    "all_refresh_times_zero": true,
+    "summary_matches_domain_metrics": true
+  },
+  "K": {
+    "run": "stage2-k-way/kway_comparison_100ep_seed11_20261015/04_latent_kway_unique",
+    "testing": "stage2-k-way/kway_comparison_100ep_seed11_20261015/04_latent_kway_unique/testing",
+    "completion": {
+      "epochs_completed": 100,
+      "smoke_test": false,
+      "best_val_loss": 4.610206776527903
+    },
+    "test_completion": {
+      "experiment": "04_latent_kway_unique",
+      "domains_completed": 7,
+      "images": 9433,
+      "smoke_test": false
+    },
+    "epoch_records": 100,
+    "audit_records": 100,
+    "epoch_sequence_complete": true,
+    "audit_sequence_complete": true,
+    "total_steps": 106200,
+    "total_image_appearances": 1274200,
+    "every_epoch_full_budget": true,
+    "best_matches_csv": true,
+    "first_val_loss": 6.940484675929774,
+    "first_batch": {
+      "epoch": 1,
+      "step": 1,
+      "detection": 1880.3978271484375,
+      "adversarial": 0.7253680229187012,
+      "triplet": 2.2701950073242188,
+      "critic": 0.7253680229187012,
+      "valid_triplet_anchors": 140,
+      "gradient_norm": 10481.017578125,
+      "grl_coeff": 0.0,
+      "alpha_domain": 0.014579329162945357,
+      "domain_valid_samples": 12,
+      "domain_supervision_ratio": 1.0
+    },
+    "discriminator_updates": [
+      106200
+    ],
+    "resume_arguments_in_training_starts": 0,
+    "training_starts": [
+      "START 2026-10-15T15:08:31.385912+08:00 ['/data4/czh/anaconda3/envs/yolo_dg/bin/python', '-u', '/data4/czh/yolov8-cluster/yolov8-hard-clustering/kway_comparison_100ep_seed11_20261015_150504/source_snapshot/run_experiment.py', 'new_experiments.kway_domain.training', '--experiment', '04_latent_kway_unique', '--results_path', '/data4/czh/yolov8-cluster/yolov8-hard-clustering/kway_comparison_100ep_seed11_20261015_150504', '--epochs', '100', '--seed', '11', '--batch_size', '12', '--num_workers', '8', '--alpha_domain', '0.014579329162945357']"
+    ],
+    "cluster_cache_files": [],
+    "all_refresh_epochs_zero": true,
+    "all_refresh_times_zero": true,
+    "summary_matches_domain_metrics": true
+  },
+  "A": {
+    "run": "stage3-soft-online/soft_online_100ep_seed11_20261016_175055/A_hard_fixed",
+    "testing": "stage3-soft-online/soft_online_100ep_seed11_20261016_175055/A_hard_fixed/testing",
+    "completion": {
+      "epochs_completed": 100,
+      "smoke_test": false,
+      "best_val_loss": 4.619939925682605
+    },
+    "test_completion": {
+      "experiment": "A_hard_fixed",
+      "domains_completed": 7,
+      "images": 9433,
+      "smoke_test": false
+    },
+    "epoch_records": 100,
+    "audit_records": 100,
+    "epoch_sequence_complete": true,
+    "audit_sequence_complete": true,
+    "total_steps": 106200,
+    "total_image_appearances": 1274200,
+    "every_epoch_full_budget": true,
+    "best_matches_csv": true,
+    "first_val_loss": 6.937504600639918,
+    "first_batch": {
+      "epoch": 1,
+      "step": 1,
+      "detection": 1880.3978271484375,
+      "adversarial": 0.7253680229187012,
+      "triplet": 2.2701950073242188,
+      "critic": 0.7253680229187012,
+      "valid_triplet_anchors": 140,
+      "gradient_norm": 10481.017578125,
+      "grl_coeff": 0.0,
+      "alpha_domain": 0.014579329162945357,
+      "domain_valid_samples": 12,
+      "domain_supervision_ratio": 1.0
+    },
+    "discriminator_updates": [
+      106200
+    ],
+    "resume_arguments_in_training_starts": 0,
+    "training_starts": [
+      "START 2026-10-16T17:59:50.764939+08:00 ['/data4/czh/anaconda3/envs/yolo_dg/bin/python', '-u', '/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055/source_snapshot/run_stage3.py', 'new_experiments.stage3_soft_online.training', '--experiment', 'A_hard_fixed', '--results_path', '/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055', '--epochs', '100', '--seed', '11', '--batch_size', '12', '--num_workers', '8', '--alpha_domain', '0.014579329162945357']"
+    ],
+    "cluster_cache_files": [
+      "epoch_000.npz"
+    ],
+    "all_refresh_epochs_zero": true,
+    "all_refresh_times_zero": true,
+    "summary_matches_domain_metrics": true
+  },
+  "B": {
+    "run": "stage3-soft-online/soft_online_100ep_seed11_20261016_175055/B_soft_fixed",
+    "testing": "stage3-soft-online/soft_online_100ep_seed11_20261016_175055/B_soft_fixed/testing",
+    "completion": {
+      "epochs_completed": 100,
+      "smoke_test": false,
+      "best_val_loss": 4.609882794432903
+    },
+    "test_completion": {
+      "experiment": "B_soft_fixed",
+      "domains_completed": 7,
+      "images": 9433,
+      "smoke_test": false
+    },
+    "epoch_records": 100,
+    "audit_records": 100,
+    "epoch_sequence_complete": true,
+    "audit_sequence_complete": true,
+    "total_steps": 106200,
+    "total_image_appearances": 1274200,
+    "every_epoch_full_budget": true,
+    "best_matches_csv": true,
+    "first_val_loss": 6.944477991842145,
+    "first_batch": {
+      "epoch": 1,
+      "step": 1,
+      "detection": 1880.4002685546875,
+      "adversarial": 0.6787640452384949,
+      "triplet": 2.2701950073242188,
+      "critic": 0.6787640452384949,
+      "valid_triplet_anchors": 140,
+      "gradient_norm": 10481.0322265625,
+      "grl_coeff": 0.0,
+      "alpha_domain": 0.014579329162945357,
+      "domain_valid_samples": 12,
+      "domain_supervision_ratio": 1.0
+    },
+    "discriminator_updates": [
+      106200
+    ],
+    "resume_arguments_in_training_starts": 0,
+    "training_starts": [
+      "START 2026-10-16T18:02:03.717842+08:00 ['/data4/czh/anaconda3/envs/yolo_dg/bin/python', '-u', '/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055/source_snapshot/run_stage3.py', 'new_experiments.stage3_soft_online.training', '--experiment', 'B_soft_fixed', '--results_path', '/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055', '--epochs', '100', '--seed', '11', '--batch_size', '12', '--num_workers', '8', '--alpha_domain', '0.014579329162945357']"
+    ],
+    "cluster_cache_files": [
+      "epoch_000.npz"
+    ],
+    "all_refresh_epochs_zero": true,
+    "all_refresh_times_zero": true,
+    "summary_matches_domain_metrics": true
+  },
+  "config_comparison": {
+    "L_vs_K": {
+      "identical_fields": [
+        "adversarial_feature",
+        "best_criterion",
+        "critic_betas",
+        "critic_lr",
+        "critic_optimizer",
+        "detection_weight",
+        "domains",
+        "epochs",
+        "fft",
+        "fitted_lr",
+        "fp16",
+        "freeze_train",
+        "initial_sha256",
+        "initial_weights",
+        "input_shape",
+        "min_lr",
+        "mixstyle",
+        "mixup",
+        "momentum",
+        "mosaic",
+        "nominal_lr",
+        "num_workers",
+        "optimizer",
+        "paired_domains_per_row",
+        "phi",
+        "routing",
+        "scheduler",
+        "seed",
+        "smoke_steps",
+        "steps_per_epoch",
+        "total_batch_size",
+        "train_appearances",
+        "train_order_sha256",
+        "train_rows",
+        "train_sha256",
+        "train_txt",
+        "triplet_features",
+        "triplet_inter_margin",
+        "triplet_intra_margin",
+        "triplet_intra_weight",
+        "triplet_mining",
+        "triplet_reduction",
+        "triplet_weight",
+        "unique_train_images",
+        "val_loss_reduction",
+        "val_sha256",
+        "val_txt",
+        "validation_images",
+        "validation_order_sha256",
+        "weight_decay"
+      ],
+      "changed_fields": {
+        "adversarial_weight": [
+          0.7,
+          0.014579329162945357
+        ],
+        "cuda_visible_devices": [
+          "5",
+          "3"
+        ],
+        "discriminators": [
+          2,
+          1
+        ],
+        "experiment": [
+          "latent_unique",
+          "04_latent_kway_unique"
+        ],
+        "experts": [
+          [
+            {
+              "domain": 0,
+              "name": "Cluster_0",
+              "path": "/data4/czh/yolov8-cluster/yolov8-pretrain/results/expert_pretrain_20261004_200ep/Cluster_0/best_epoch_weights.pth",
+              "sha256": "dfc0f9bc7f01d89e3637a5811b583b2c286f49d0b8461392722f7ad88ab79938",
+              "best": {
+                "epoch": 39,
+                "val_loss": 5.05672731890588,
+                "criterion": "minimum val_loss",
+                "validation_images": 738,
+                "weights": "best_epoch_weights.pth"
+              }
+            },
+            {
+              "domain": 1,
+              "name": "Cluster_1",
+              "path": "/data4/czh/yolov8-cluster/yolov8-pretrain/results/expert_pretrain_20261004_200ep/Cluster_1/best_epoch_weights.pth",
+              "sha256": "b3e51e674813fd6e8a1b7694279a0f0f51925d3b4be3da68566b3f05b020e288",
+              "best": {
+                "epoch": 52,
+                "val_loss": 4.793834502021379,
+                "criterion": "minimum val_loss",
+                "validation_images": 854,
+                "weights": "best_epoch_weights.pth"
+              }
+            }
+          ],
+          []
+        ]
+      },
+      "only_left": [
+        "cluster1_expert_training",
+        "student_initial_sha256"
+      ],
+      "only_right": [
+        "alpha_domain",
+        "architecture",
+        "balanced_accuracy_reference",
+        "data_protocol",
+        "domain_counts",
+        "domain_loss",
+        "expert_parameters",
+        "grl_schedule",
+        "head_parameters",
+        "label_audit",
+        "majority_accuracy_reference",
+        "prior_entropy",
+        "scheduler_epochs",
+        "student_parameters",
+        "total_training_parameters",
+        "trainable_parameters",
+        "update_order"
+      ]
+    },
+    "K_vs_B": {
+      "identical_fields": [
+        "adversarial_feature",
+        "adversarial_weight",
+        "alpha_domain",
+        "architecture",
+        "balanced_accuracy_reference",
+        "best_criterion",
+        "critic_betas",
+        "critic_lr",
+        "critic_optimizer",
+        "data_protocol",
+        "detection_weight",
+        "discriminators",
+        "domain_counts",
+        "domains",
+        "epochs",
+        "expert_parameters",
+        "experts",
+        "fft",
+        "fitted_lr",
+        "fp16",
+        "freeze_train",
+        "grl_schedule",
+        "head_parameters",
+        "initial_sha256",
+        "initial_weights",
+        "input_shape",
+        "majority_accuracy_reference",
+        "min_lr",
+        "mixstyle",
+        "mixup",
+        "momentum",
+        "mosaic",
+        "nominal_lr",
+        "num_workers",
+        "optimizer",
+        "paired_domains_per_row",
+        "phi",
+        "prior_entropy",
+        "routing",
+        "scheduler",
+        "scheduler_epochs",
+        "seed",
+        "smoke_steps",
+        "steps_per_epoch",
+        "student_parameters",
+        "total_batch_size",
+        "total_training_parameters",
+        "train_appearances",
+        "train_order_sha256",
+        "train_rows",
+        "train_sha256",
+        "trainable_parameters",
+        "triplet_features",
+        "triplet_inter_margin",
+        "triplet_intra_margin",
+        "triplet_intra_weight",
+        "triplet_mining",
+        "triplet_reduction",
+        "triplet_weight",
+        "unique_train_images",
+        "update_order",
+        "val_loss_reduction",
+        "val_sha256",
+        "validation_images",
+        "validation_order_sha256",
+        "weight_decay"
+      ],
+      "changed_fields": {
+        "cuda_visible_devices": [
+          "3",
+          "1"
+        ],
+        "domain_loss": [
+          "hard_ce_mean",
+          "soft_ce_mean"
+        ],
+        "experiment": [
+          "04_latent_kway_unique",
+          "B_soft_fixed"
+        ],
+        "label_audit": [
+          {
+            "images": 12742,
+            "validation_images": 1592,
+            "coverage": 1.0,
+            "cluster_counts": [
+              5913,
+              6829
+            ],
+            "country_cluster": {
+              "India:1": 2272,
+              "India:0": 306,
+              "Japan:0": 5055,
+              "Japan:1": 1265,
+              "United_States:1": 3292,
+              "United_States:0": 552
+            },
+            "artifact": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/latent_domain_analysis/results/final_cluster_labels.csv",
+            "identical_unique_protocol": true
+          },
+          {
+            "images": 12742,
+            "validation_images": 1592,
+            "coverage": 1.0,
+            "cluster_counts": [
+              5913,
+              6829
+            ],
+            "country_cluster": {
+              "India:1": 2272,
+              "India:0": 306,
+              "Japan:0": 5055,
+              "Japan:1": 1265,
+              "United_States:1": 3292,
+              "United_States:0": 552
+            },
+            "artifact": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/results/final_cluster_labels.csv",
+            "identical_unique_protocol": true
+          }
+        ],
+        "train_txt": [
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/latent_domain_analysis/domain_splits/combined_train.txt",
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/combined_train.txt"
+        ],
+        "val_txt": [
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/latent_domain_analysis/domain_splits/combined_val.txt",
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/combined_val.txt"
+        ]
+      },
+      "only_left": [],
+      "only_right": [
+        "assignment_mode",
+        "center_update",
+        "kmeans",
+        "online_student",
+        "refresh_interval",
+        "scaler",
+        "smoke_refresh",
+        "source_features",
+        "style_preprocessing",
+        "temperature",
+        "temperature_multiplier",
+        "triplet_grouping",
+        "warmup_epochs"
+      ]
+    },
+    "L_vs_M2": {
+      "identical_fields": [
+        "adversarial_feature",
+        "adversarial_weight",
+        "best_criterion",
+        "critic_betas",
+        "critic_lr",
+        "critic_optimizer",
+        "detection_weight",
+        "discriminators",
+        "domains",
+        "epochs",
+        "experts",
+        "fft",
+        "fitted_lr",
+        "fp16",
+        "freeze_train",
+        "initial_sha256",
+        "initial_weights",
+        "input_shape",
+        "min_lr",
+        "mixstyle",
+        "mixup",
+        "momentum",
+        "mosaic",
+        "nominal_lr",
+        "num_workers",
+        "optimizer",
+        "paired_domains_per_row",
+        "phi",
+        "routing",
+        "scheduler",
+        "seed",
+        "smoke_steps",
+        "steps_per_epoch",
+        "total_batch_size",
+        "train_appearances",
+        "train_order_sha256",
+        "train_rows",
+        "train_sha256",
+        "train_txt",
+        "triplet_features",
+        "triplet_inter_margin",
+        "triplet_intra_margin",
+        "triplet_intra_weight",
+        "triplet_mining",
+        "triplet_reduction",
+        "triplet_weight",
+        "unique_train_images",
+        "val_loss_reduction",
+        "val_sha256",
+        "val_txt",
+        "validation_images",
+        "validation_order_sha256",
+        "weight_decay"
+      ],
+      "changed_fields": {
+        "cuda_visible_devices": [
+          "5",
+          "1"
+        ],
+        "experiment": [
+          "latent_unique",
+          "02_latent_multi_unique"
+        ]
+      },
+      "only_left": [
+        "cluster1_expert_training",
+        "student_initial_sha256"
+      ],
+      "only_right": [
+        "alpha_domain",
+        "architecture",
+        "balanced_accuracy_reference",
+        "data_protocol",
+        "domain_counts",
+        "domain_loss",
+        "expert_parameters",
+        "grl_schedule",
+        "head_parameters",
+        "label_audit",
+        "majority_accuracy_reference",
+        "prior_entropy",
+        "scheduler_epochs",
+        "student_parameters",
+        "total_training_parameters",
+        "trainable_parameters",
+        "update_order"
+      ]
+    },
+    "K_vs_A": {
+      "identical_fields": [
+        "adversarial_feature",
+        "adversarial_weight",
+        "alpha_domain",
+        "architecture",
+        "balanced_accuracy_reference",
+        "best_criterion",
+        "critic_betas",
+        "critic_lr",
+        "critic_optimizer",
+        "data_protocol",
+        "detection_weight",
+        "discriminators",
+        "domain_counts",
+        "domain_loss",
+        "domains",
+        "epochs",
+        "expert_parameters",
+        "experts",
+        "fft",
+        "fitted_lr",
+        "fp16",
+        "freeze_train",
+        "grl_schedule",
+        "head_parameters",
+        "initial_sha256",
+        "initial_weights",
+        "input_shape",
+        "majority_accuracy_reference",
+        "min_lr",
+        "mixstyle",
+        "mixup",
+        "momentum",
+        "mosaic",
+        "nominal_lr",
+        "num_workers",
+        "optimizer",
+        "paired_domains_per_row",
+        "phi",
+        "prior_entropy",
+        "routing",
+        "scheduler",
+        "scheduler_epochs",
+        "seed",
+        "smoke_steps",
+        "steps_per_epoch",
+        "student_parameters",
+        "total_batch_size",
+        "total_training_parameters",
+        "train_appearances",
+        "train_order_sha256",
+        "train_rows",
+        "train_sha256",
+        "trainable_parameters",
+        "triplet_features",
+        "triplet_inter_margin",
+        "triplet_intra_margin",
+        "triplet_intra_weight",
+        "triplet_mining",
+        "triplet_reduction",
+        "triplet_weight",
+        "unique_train_images",
+        "update_order",
+        "val_loss_reduction",
+        "val_sha256",
+        "validation_images",
+        "validation_order_sha256",
+        "weight_decay"
+      ],
+      "changed_fields": {
+        "cuda_visible_devices": [
+          "3",
+          "0"
+        ],
+        "experiment": [
+          "04_latent_kway_unique",
+          "A_hard_fixed"
+        ],
+        "label_audit": [
+          {
+            "images": 12742,
+            "validation_images": 1592,
+            "coverage": 1.0,
+            "cluster_counts": [
+              5913,
+              6829
+            ],
+            "country_cluster": {
+              "India:1": 2272,
+              "India:0": 306,
+              "Japan:0": 5055,
+              "Japan:1": 1265,
+              "United_States:1": 3292,
+              "United_States:0": 552
+            },
+            "artifact": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/latent_domain_analysis/results/final_cluster_labels.csv",
+            "identical_unique_protocol": true
+          },
+          {
+            "images": 12742,
+            "validation_images": 1592,
+            "coverage": 1.0,
+            "cluster_counts": [
+              5913,
+              6829
+            ],
+            "country_cluster": {
+              "India:1": 2272,
+              "India:0": 306,
+              "Japan:0": 5055,
+              "Japan:1": 1265,
+              "United_States:1": 3292,
+              "United_States:0": 552
+            },
+            "artifact": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/results/final_cluster_labels.csv",
+            "identical_unique_protocol": true
+          }
+        ],
+        "train_txt": [
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/latent_domain_analysis/domain_splits/combined_train.txt",
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/combined_train.txt"
+        ],
+        "val_txt": [
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/latent_domain_analysis/domain_splits/combined_val.txt",
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/combined_val.txt"
+        ]
+      },
+      "only_left": [],
+      "only_right": [
+        "assignment_mode",
+        "center_update",
+        "kmeans",
+        "online_student",
+        "refresh_interval",
+        "scaler",
+        "smoke_refresh",
+        "source_features",
+        "style_preprocessing",
+        "temperature",
+        "temperature_multiplier",
+        "triplet_grouping",
+        "warmup_epochs"
+      ]
+    },
+    "A_vs_B": {
+      "identical_fields": [
+        "adversarial_feature",
+        "adversarial_weight",
+        "alpha_domain",
+        "architecture",
+        "balanced_accuracy_reference",
+        "best_criterion",
+        "center_update",
+        "critic_betas",
+        "critic_lr",
+        "critic_optimizer",
+        "data_protocol",
+        "detection_weight",
+        "discriminators",
+        "domain_counts",
+        "domains",
+        "epochs",
+        "expert_parameters",
+        "experts",
+        "fft",
+        "fitted_lr",
+        "fp16",
+        "freeze_train",
+        "grl_schedule",
+        "head_parameters",
+        "initial_sha256",
+        "initial_weights",
+        "input_shape",
+        "kmeans",
+        "label_audit",
+        "majority_accuracy_reference",
+        "min_lr",
+        "mixstyle",
+        "mixup",
+        "momentum",
+        "mosaic",
+        "nominal_lr",
+        "num_workers",
+        "online_student",
+        "optimizer",
+        "paired_domains_per_row",
+        "phi",
+        "prior_entropy",
+        "refresh_interval",
+        "routing",
+        "scaler",
+        "scheduler",
+        "scheduler_epochs",
+        "seed",
+        "smoke_refresh",
+        "smoke_steps",
+        "source_features",
+        "steps_per_epoch",
+        "student_parameters",
+        "style_preprocessing",
+        "temperature",
+        "temperature_multiplier",
+        "total_batch_size",
+        "total_training_parameters",
+        "train_appearances",
+        "train_order_sha256",
+        "train_rows",
+        "train_sha256",
+        "train_txt",
+        "trainable_parameters",
+        "triplet_features",
+        "triplet_grouping",
+        "triplet_inter_margin",
+        "triplet_intra_margin",
+        "triplet_intra_weight",
+        "triplet_mining",
+        "triplet_reduction",
+        "triplet_weight",
+        "unique_train_images",
+        "update_order",
+        "val_loss_reduction",
+        "val_sha256",
+        "val_txt",
+        "validation_images",
+        "validation_order_sha256",
+        "warmup_epochs",
+        "weight_decay"
+      ],
+      "changed_fields": {
+        "assignment_mode": [
+          "hard",
+          "soft"
+        ],
+        "cuda_visible_devices": [
+          "0",
+          "1"
+        ],
+        "domain_loss": [
+          "hard_ce_mean",
+          "soft_ce_mean"
+        ],
+        "experiment": [
+          "A_hard_fixed",
+          "B_soft_fixed"
+        ]
+      },
+      "only_left": [],
+      "only_right": []
+    }
+  },
+  "evaluation_comparison": {
+    "L_vs_K": {
+      "identical_fields": [
+        "classes",
+        "confidence",
+        "confidence_mode",
+        "coordinates",
+        "decoder_sha256",
+        "domains",
+        "input_shape",
+        "letterbox",
+        "nms_iou",
+        "phi",
+        "score_threshold",
+        "smoke_limit",
+        "strict_load",
+        "test_list_sha256",
+        "tta"
+      ],
+      "changed_fields": {
+        "experiment": [
+          "latent_unique",
+          "04_latent_kway_unique"
+        ],
+        "gpu": [
+          "5",
+          "3"
+        ],
+        "weights": [
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/results/comparison_20261005_100ep/latent_unique/best_epoch_weights.pth",
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/kway_comparison_100ep_seed11_20261015_150504/04_latent_kway_unique/best_epoch_weights.pth"
+        ],
+        "weights_sha256": [
+          "2c0511eb0903ae893b6cc6b3614d62fbb32189d6d9e7713464a03e8b6d66afb7",
+          "431047cc5a5cc90df9ed5bc4f5b239662a417e832f2bf79842d694fdf76f5c65"
+        ]
+      }
+    },
+    "K_vs_B": {
+      "identical_fields": [
+        "classes",
+        "confidence",
+        "confidence_mode",
+        "coordinates",
+        "decoder_sha256",
+        "domains",
+        "input_shape",
+        "letterbox",
+        "nms_iou",
+        "phi",
+        "score_threshold",
+        "seed",
+        "smoke_limit",
+        "strict_load",
+        "test_list_sha256",
+        "tta"
+      ],
+      "changed_fields": {
+        "decoder_path": [
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/kway_comparison_100ep_seed11_20261015_150504/source_snapshot/standard_utils_bbox.py",
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055/source_snapshot/standard_utils_bbox.py"
+        ],
+        "experiment": [
+          "04_latent_kway_unique",
+          "B_soft_fixed"
+        ],
+        "gpu": [
+          "3",
+          "1"
+        ],
+        "weights": [
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/kway_comparison_100ep_seed11_20261015_150504/04_latent_kway_unique/best_epoch_weights.pth",
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055/B_soft_fixed/best_epoch_weights.pth"
+        ],
+        "weights_sha256": [
+          "431047cc5a5cc90df9ed5bc4f5b239662a417e832f2bf79842d694fdf76f5c65",
+          "844a34ae7ddaf95e1008d06f91d406892dd2c44ec9b794bb96d667a63402aa6e"
+        ]
+      }
+    }
+  },
+  "source_comparison": {
+    "S1_vs_S2": {
+      "common_files": 7,
+      "identical": [
+        "nets/backbone.py",
+        "nets/yolo.py",
+        "nets/yolo_training.py",
+        "utils/callbacks.py",
+        "utils/comparison_training.py",
+        "utils/dataloader.py"
+      ],
+      "changed": [
+        "nets/maddg.py"
+      ]
+    },
+    "S2_vs_S3": {
+      "common_files": 54,
+      "identical": [
+        "nets/__init__.py",
+        "nets/backbone.py",
+        "nets/evaluate_maddg.py",
+        "nets/losses.py",
+        "nets/maddg.py",
+        "nets/wrq_zengjia.py",
+        "nets/yolo.py",
+        "nets/yolo_fenkai.py",
+        "nets/yolo_training.py",
+        "nets/yolo_yuan.py",
+        "new_experiments/kway_domain/check_smoke.py",
+        "new_experiments/kway_domain/cluster_index.py",
+        "new_experiments/kway_domain/discriminator.py",
+        "new_experiments/kway_domain/evaluation.py",
+        "new_experiments/kway_domain/launch.py",
+        "new_experiments/kway_domain/report.py",
+        "new_experiments/kway_domain/training.py",
+        "new_experiments/kway_domain/verify.py",
+        "new_experiments/kway_domain/worker.py",
+        "run_experiment.py",
+        "run_smoke.py",
+        "standard_utils_bbox.py",
+        "utils/__init__.py",
+        "utils/callbacks.py",
+        "utils/callbacks_fenkai.py",
+        "utils/comparison_evaluation.py",
+        "utils/comparison_training.py",
+        "utils/dataloader.py",
+        "utils/latent_ablation_training.py",
+        "utils/latent_adversarial.py",
+        "utils/latent_membership.py",
+        "utils/latent_structure.py",
+        "utils/latent_v2.py",
+        "utils/latent_validation.py",
+        "utils/metrics_summary.py",
+        "utils/online_latent_centers.py",
+        "utils/saver.py",
+        "utils/style_adv_trainer.py",
+        "utils/style_assignment.py",
+        "utils/style_cache.py",
+        "utils/style_router.py",
+        "utils/summarize_comparison_tests.py",
+        "utils/summarize_latent_ablation.py",
+        "utils/summarize_latent_training.py",
+        "utils/utils.py",
+        "utils/utils_bbox.py",
+        "utils/utils_bbox_fenkai.py",
+        "utils/utils_fit.py",
+        "utils/utils_fit_fenkai.py",
+        "utils/utils_fit_woIndia.py",
+        "utils/utils_fit_woJapan.py",
+        "utils/utils_fit_woUS.py",
+        "utils/utils_map.py",
+        "yolo.py"
+      ],
+      "changed": []
+    },
+    "S1_standard_vs_S2_decoder_identical": true,
+    "S1_standard_vs_S2_evaluator_identical": true
+  },
+  "shared_training_definitions": {
+    "prepare_data": true,
+    "DomainDataset": true,
+    "domain_collate": true,
+    "pooled_objects": true,
+    "mined_triplet": true,
+    "domain_triplet": true
+  },
+  "input_dependent_audits": {
+    "all_five_valid_anchor_sequences_equal": true,
+    "K_A_B_label_samples_equal": true
+  },
+  "stage2_parity_scope": {
+    "recorded": {
+      "country": {
+        "model": {
+          "tensors": 355,
+          "different_tensors": 0,
+          "max_abs_difference": 0
+        },
+        "ema": {
+          "tensors": 355,
+          "different_tensors": 0,
+          "max_abs_difference": 0
+        },
+        "discriminators": {
+          "tensors": 78,
+          "different_tensors": 0,
+          "max_abs_difference": 0
+        },
+        "loss_differences": {
+          "train_loss": 0.0,
+          "val_loss": 0.0,
+          "loss_yolo": 0.0,
+          "loss_triplet": 0.0,
+          "loss_critic": 0.0,
+          "loss_generator": 0.0
+        }
+      },
+      "latent": {
+        "model": {
+          "tensors": 355,
+          "different_tensors": 0,
+          "max_abs_difference": 0
+        },
+        "ema": {
+          "tensors": 355,
+          "different_tensors": 0,
+          "max_abs_difference": 0
+        },
+        "discriminators": {
+          "tensors": 52,
+          "different_tensors": 0,
+          "max_abs_difference": 0
+        },
+        "loss_differences": {
+          "train_loss": 0.0,
+          "val_loss": 0.0,
+          "loss_yolo": 0.0,
+          "loss_triplet": 0.0,
+          "loss_critic": 0.0,
+          "loss_generator": 0.0
+        }
+      }
+    },
+    "checked_old_vs_100ep_sources": {
+      "new_experiments/kway_domain/training.py": true,
+      "utils/comparison_training.py": true,
+      "nets/yolo.py": true,
+      "nets/backbone.py": true,
+      "nets/yolo_training.py": true,
+      "nets/maddg.py": true,
+      "utils/dataloader.py": true,
+      "utils/callbacks.py": true
+    }
+  },
+  "recorded_200_step_replays": {
+    "deterministic_original_vs_A": {
+      "steps": 200,
+      "all_sections_exact": true,
+      "model": {
+        "tensors": 355,
+        "differing_tensors": 0,
+        "max_abs": 0.0,
+        "different_scalars": 0,
+        "first_differences": [],
+        "equal": true
+      },
+      "best_val_loss": [
+        16.976838918832634,
+        16.976838918832634
+      ]
+    },
+    "production_original_repeat": {
+      "steps": 200,
+      "all_sections_exact": false,
+      "model": {
+        "tensors": 355,
+        "differing_tensors": 295,
+        "max_abs": 0.0008716583251953125,
+        "different_scalars": 0,
+        "first_differences": [
+          "state.backbone.stem.conv.weight",
+          "state.backbone.stem.bn.weight",
+          "state.backbone.stem.bn.bias",
+          "state.backbone.stem.bn.running_mean",
+          "state.backbone.stem.bn.running_var",
+          "state.backbone.dark2.0.conv.weight",
+          "state.backbone.dark2.0.bn.weight",
+          "state.backbone.dark2.0.bn.bias"
+        ],
+        "equal": false
+      },
+      "best_val_loss": [
+        16.962456409747784,
+        16.980677091158352
+      ]
+    },
+    "production_original_vs_A": {
+      "steps": 200,
+      "all_sections_exact": false,
+      "model": {
+        "tensors": 355,
+        "differing_tensors": 297,
+        "max_abs": 0.0016603469848632812,
+        "different_scalars": 0,
+        "first_differences": [
+          "state.backbone.stem.conv.weight",
+          "state.backbone.stem.bn.weight",
+          "state.backbone.stem.bn.bias",
+          "state.backbone.stem.bn.running_mean",
+          "state.backbone.stem.bn.running_var",
+          "state.backbone.dark2.0.conv.weight",
+          "state.backbone.dark2.0.bn.weight",
+          "state.backbone.dark2.0.bn.bias"
+        ],
+        "equal": false
+      },
+      "best_val_loss": [
+        16.962456409747784,
+        17.03384414085975
+      ]
+    }
+  },
+  "recorded_environments": {
+    "S1_python_path": "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+    "S2": {
+      "python": "3.10.20",
+      "torch": "2.1.1+cu121",
+      "torchvision": "0.16.1+cu121",
+      "cuda": "12.1",
+      "gpu_info": "index, name, memory.total [MiB]\n0, NVIDIA GeForce RTX 2080 Ti, 11264 MiB\n1, NVIDIA GeForce RTX 2080 Ti, 11264 MiB\n2, NVIDIA GeForce RTX 2080 Ti, 11264 MiB\n3, NVIDIA GeForce RTX 2080 Ti, 11264 MiB\n4, NVIDIA GeForce RTX 2080 Ti, 11264 MiB\n5, NVIDIA GeForce RTX 2080 Ti, 11264 MiB\n6, NVIDIA GeForce RTX 2080 Ti, 11264 MiB\n7, NVIDIA GeForce RTX 2080 Ti, 11264 MiB\n"
+    },
+    "S3_python_path": "/data4/czh/anaconda3/envs/yolo_dg/bin/python"
+  },
+  "B_cache": {
+    "images": 12742,
+    "distances_shape": [
+      12742,
+      2
+    ],
+    "soft_shape": [
+      12742,
+      2
+    ],
+    "temperature": 111.03002952565828,
+    "temperature_matches_half_median": true,
+    "soft_matches_saved_distances": true,
+    "hard_matches_argmin": true,
+    "hard_matches_domain_splits": true,
+    "current_stage0_distances_equal_cached": true,
+    "image_paths_are_sorted": true,
+    "unique_paths": 12742,
+    "soft_row_sum_max_error": 0.0,
+    "hard_counts": [
+      5913,
+      6829
+    ],
+    "soft_mass": [
+      6076.779669135809,
+      6665.220331188786
+    ],
+    "mean_max_probability": 0.8355510830879211,
+    "max_probability_quantiles": [
+      0.5002028346061707,
+      0.6058016896247864,
+      0.7358040809631348,
+      0.8807970881462097,
+      0.9543328136205673,
+      0.9835613131523132,
+      0.9995172023773193
+    ],
+    "mean_target_entropy": 0.37361011408692446,
+    "target_scope_only_sources": true,
+    "A_B_initial_cache_identical": true
+  }
+}

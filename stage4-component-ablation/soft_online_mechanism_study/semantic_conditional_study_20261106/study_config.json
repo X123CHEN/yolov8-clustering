@@ -1,0 +1,40 @@
+{
+  "seed": 11,
+  "allowed_gpus": [
+    4,
+    5
+  ],
+  "semantic_experiments": [
+    "T02",
+    "M04",
+    "T19",
+    "T25"
+  ],
+  "roi_experiments": [
+    "T02",
+    "M04",
+    "T05",
+    "T25"
+  ],
+  "feature_layers": [
+    "feat2_40x40",
+    "feat3_20x20"
+  ],
+  "pooling": "GT box integer-grid mean pooling, identical to preserved pooled_objects",
+  "preprocessing": "RGB BICUBIC direct resize640, float32 /255, no augmentation",
+  "checkpoint": "minimum source validation detection loss; detection EMA",
+  "probe": {
+    "model": "multinomial logistic regression",
+    "C": 1.0,
+    "max_iter": 1000,
+    "class_weight": "balanced",
+    "scaler": "StandardScaler fit on train images/ROIs only",
+    "regularization_search": false,
+    "model_selection": false
+  },
+  "permutation_repeats": 199,
+  "bootstrap_repeats": 200,
+  "source_only": true,
+  "fab": "audit only; no implementation modification",
+  "training": "one mechanism only, conditional on completed evidence; no grids"
+}

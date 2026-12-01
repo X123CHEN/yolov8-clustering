@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "source_images": 2,
+  "feature_values_match_full_graph": true,
+  "detection_feature_gradient_matches_full_graph": true
+}

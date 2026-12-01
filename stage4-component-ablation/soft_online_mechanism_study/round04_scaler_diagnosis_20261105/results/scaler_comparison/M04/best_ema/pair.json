@@ -1,0 +1,11 @@
+{
+  "experiment": "M04",
+  "checkpoint": "best_ema",
+  "ari": 0.9345429300260506,
+  "aligned_hard_change": 0.016637890441061058,
+  "target_js": 0.00463378033150611,
+  "mean_abs_s0_channel_mean": 0.8084621333916447,
+  "s0_channel_std_median": 1.0799949879936863,
+  "s0_channel_std_p95": 1.5986331535247342,
+  "checkpoint_path": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round01_fixed_temperature_100ep_seed11_20261104/M04_student25_r100_fixedT/best_epoch_weights.pth"
+}

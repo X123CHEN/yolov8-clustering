@@ -1,0 +1,17 @@
+anchor,mode,parameters,BN,mean_ce
+refresh025_after,eval,original,original,0.29984531489026267
+refresh025_after,eval,original,adapted,0.8501996297648778
+refresh025_after,eval,adapted,original,0.37821226997402846
+refresh025_after,eval,adapted,adapted,0.2386563834243134
+refresh025_after,train_batch_BN,original,original,0.31152442348441883
+refresh025_after,train_batch_BN,original,adapted,0.31152442348441883
+refresh025_after,train_batch_BN,adapted,original,0.23771991675857862
+refresh025_after,train_batch_BN,adapted,adapted,0.23771991675857862
+selected028,eval,original,original,0.26338652429209714
+selected028,eval,original,adapted,0.557717464603229
+selected028,eval,adapted,original,0.8033233528870672
+selected028,eval,adapted,adapted,0.23508289794093193
+selected028,train_batch_BN,original,original,0.2511345585893044
+selected028,train_batch_BN,original,adapted,0.2511345585893044
+selected028,train_batch_BN,adapted,original,0.234714769487861
+selected028,train_batch_BN,adapted,adapted,0.234714769487861

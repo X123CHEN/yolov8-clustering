@@ -1,0 +1,11 @@
+{
+  "pid": 3188309,
+  "gpu": 1,
+  "command": [
+    "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+    "-u",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/parameter_feedback.py",
+    "--case",
+    "C08"
+  ]
+}

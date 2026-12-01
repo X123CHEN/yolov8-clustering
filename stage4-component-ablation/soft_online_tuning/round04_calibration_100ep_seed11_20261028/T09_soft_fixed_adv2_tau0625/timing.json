@@ -1,0 +1,5 @@
+{
+  "training_s": 39396.53446483612,
+  "training_timing_source": "completion_file_mtime_minus_process_start",
+  "testing_s": 2733.554164397001
+}

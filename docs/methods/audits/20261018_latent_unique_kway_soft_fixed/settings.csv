@@ -1,0 +1,88 @@
+field,L,K,B
+adversarial_feature,"""feat3_20x20""","""feat3_20x20""","""feat3_20x20"""
+adversarial_weight,0.7,0.014579329162945357,0.014579329162945357
+alpha_domain,<not recorded>,0.014579329162945357,0.014579329162945357
+architecture,<not recorded>,"""single_kway""","""single_kway"""
+assignment_mode,<not recorded>,<not recorded>,"""soft"""
+balanced_accuracy_reference,<not recorded>,0.5,0.5
+best_criterion,"""minimum val_loss""","""minimum val_loss""","""minimum val_loss"""
+center_update,<not recorded>,<not recorded>,"""fixed"""
+cluster1_expert_training,"""stopped during epoch 166; best epoch 52 authorized""",<not recorded>,<not recorded>
+critic_betas,"[0.9, 0.999]","[0.9, 0.999]","[0.9, 0.999]"
+critic_lr,1e-05,1e-05,1e-05
+critic_optimizer,"""Adam""","""Adam""","""Adam"""
+cuda_visible_devices,"""5""","""3""","""1"""
+data_protocol,<not recorded>,"""unique""","""unique"""
+detection_weight,1.0,1.0,1.0
+discriminators,2,1,1
+domain_counts,<not recorded>,"[5913, 6829]","[5913, 6829]"
+domain_loss,<not recorded>,"""hard_ce_mean""","""soft_ce_mean"""
+domains,"[""Cluster_0"", ""Cluster_1""]","[""Cluster_0"", ""Cluster_1""]","[""Cluster_0"", ""Cluster_1""]"
+epochs,100,100,100
+experiment,"""latent_unique""","""04_latent_kway_unique""","""B_soft_fixed"""
+expert_parameters,<not recorded>,0,0
+experts,"[{""domain"": 0, ""name"": ""Cluster_0"", ""path"": ""/data4/czh/yolov8-cluster/yolov8-pretrain/results/expert_pretrain_20261004_200ep/Cluster_0/best_epoch_weights.pth"", ""sha256"": ""dfc0f9bc7f01d89e3637a5811b583b2c286f49d0b8461392722f7ad88ab79938"", ""best"": {""epoch"": 39, ""val_loss"": 5.05672731890588, ""criterion"": ""minimum val_loss"", ""validation_images"": 738, ""weights"": ""best_epoch_weights.pth""}}, {""domain"": 1, ""name"": ""Cluster_1"", ""path"": ""/data4/czh/yolov8-cluster/yolov8-pretrain/results/expert_pretrain_20261004_200ep/Cluster_1/best_epoch_weights.pth"", ""sha256"": ""b3e51e674813fd6e8a1b7694279a0f0f51925d3b4be3da68566b3f05b020e288"", ""best"": {""epoch"": 52, ""val_loss"": 4.793834502021379, ""criterion"": ""minimum val_loss"", ""validation_images"": 854, ""weights"": ""best_epoch_weights.pth""}}]",[],[]
+fft,false,false,false
+fitted_lr,0.001875,0.001875,0.001875
+fp16,false,false,false
+freeze_train,false,false,false
+grl_schedule,<not recorded>,"""dann_gamma10_optimizer_step""","""dann_gamma10_optimizer_step"""
+head_parameters,<not recorded>,3491968,3491968
+initial_sha256,"""bdc4bb8b12c63e59a6de61ae41295cb27e4c84ea743b8d34cc6339f35a8ede72""","""bdc4bb8b12c63e59a6de61ae41295cb27e4c84ea743b8d34cc6339f35a8ede72""","""bdc4bb8b12c63e59a6de61ae41295cb27e4c84ea743b8d34cc6339f35a8ede72"""
+initial_weights,"""/data4/czh/yolov8-cluster/yolov8-hard-clustering/model_data/yolov8_s.pth""","""/data4/czh/yolov8-cluster/yolov8-hard-clustering/model_data/yolov8_s.pth""","""/data4/czh/yolov8-cluster/yolov8-hard-clustering/model_data/yolov8_s.pth"""
+input_shape,"[640, 640]","[640, 640]","[640, 640]"
+kmeans,<not recorded>,<not recorded>,"{""K"": 2, ""init"": ""k-means++"", ""n_init"": 10, ""random_state"": 2, ""max_iter"": 300, ""tol"": 0.0001, ""algorithm"": ""lloyd""}"
+label_audit,<not recorded>,"{""images"": 12742, ""validation_images"": 1592, ""coverage"": 1.0, ""cluster_counts"": [5913, 6829], ""country_cluster"": {""India:1"": 2272, ""India:0"": 306, ""Japan:0"": 5055, ""Japan:1"": 1265, ""United_States:1"": 3292, ""United_States:0"": 552}, ""artifact"": ""/data4/czh/yolov8-cluster/yolov8-hard-clustering/latent_domain_analysis/results/final_cluster_labels.csv"", ""identical_unique_protocol"": true}","{""images"": 12742, ""validation_images"": 1592, ""coverage"": 1.0, ""cluster_counts"": [5913, 6829], ""country_cluster"": {""India:1"": 2272, ""India:0"": 306, ""Japan:0"": 5055, ""Japan:1"": 1265, ""United_States:1"": 3292, ""United_States:0"": 552}, ""artifact"": ""/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/results/final_cluster_labels.csv"", ""identical_unique_protocol"": true}"
+majority_accuracy_reference,<not recorded>,0.535944121801915,0.535944121801915
+min_lr,1.8750000000000002e-05,1.8750000000000002e-05,1.8750000000000002e-05
+mixstyle,false,false,false
+mixup,false,false,false
+momentum,0.937,0.937,0.937
+mosaic,false,false,false
+nominal_lr,0.01,0.01,0.01
+num_workers,8,8,8
+online_student,<not recorded>,<not recorded>,"""current_non_ema_student"""
+optimizer,"""SGD""","""SGD""","""SGD"""
+paired_domains_per_row,1,1,1
+phi,"""s""","""s""","""s"""
+prior_entropy,<not recorded>,0.6905609905461678,0.6905609905461678
+refresh_interval,<not recorded>,<not recorded>,5
+routing,"""hard_domain_id""","""hard_domain_id""","""hard_domain_id"""
+scaler,<not recorded>,<not recorded>,"""fixed_stage0"""
+scheduler,"""cos""","""cos""","""cos"""
+scheduler_epochs,<not recorded>,100,100
+seed,11,11,11
+smoke_refresh,<not recorded>,<not recorded>,false
+smoke_steps,0,0,0
+source_features,<not recorded>,<not recorded>,"""fixed_stage0_until_refresh"""
+steps_per_epoch,1062,1062,1062
+student_initial_sha256,"""a39015afb2b872b29f31b2c3a3dbb317b5ff5c3735556a63b182dc2fb7776e34""",<not recorded>,<not recorded>
+student_parameters,<not recorded>,11137148,11137148
+style_preprocessing,<not recorded>,<not recorded>,"""RGB; BICUBIC direct resize640; float32 /255; no augmentation; std correction=1"""
+temperature,<not recorded>,<not recorded>,111.03002952565828
+temperature_multiplier,<not recorded>,<not recorded>,0.5
+total_batch_size,12,12,12
+total_training_parameters,<not recorded>,14629116,14629116
+train_appearances,12742,12742,12742
+train_order_sha256,"""81b086de20eb35cff916558d9fd0c2fb1379f5953943fabeb3ea5bdd10ebc6e4""","""81b086de20eb35cff916558d9fd0c2fb1379f5953943fabeb3ea5bdd10ebc6e4""","""81b086de20eb35cff916558d9fd0c2fb1379f5953943fabeb3ea5bdd10ebc6e4"""
+train_rows,12742,12742,12742
+train_sha256,"""81ed8544669738d2b10502fa0b90522c6c343be11bb121331d4f03b146947e38""","""81ed8544669738d2b10502fa0b90522c6c343be11bb121331d4f03b146947e38""","""81ed8544669738d2b10502fa0b90522c6c343be11bb121331d4f03b146947e38"""
+train_txt,"""/data4/czh/yolov8-cluster/yolov8-hard-clustering/latent_domain_analysis/domain_splits/combined_train.txt""","""/data4/czh/yolov8-cluster/yolov8-hard-clustering/latent_domain_analysis/domain_splits/combined_train.txt""","""/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/combined_train.txt"""
+trainable_parameters,<not recorded>,14629116,14629116
+triplet_features,"[""feat3_20x20"", ""feat2_40x40""]","[""feat3_20x20"", ""feat2_40x40""]","[""feat3_20x20"", ""feat2_40x40""]"
+triplet_grouping,<not recorded>,<not recorded>,"""fixed_stage2"""
+triplet_inter_margin,0.5,0.5,0.5
+triplet_intra_margin,0.1,0.1,0.1
+triplet_intra_weight,0.1,0.1,0.1
+triplet_mining,"""class-based batch-hard in domain pools; exclude self/invalid anchors""","""class-based batch-hard in domain pools; exclude self/invalid anchors""","""class-based batch-hard in domain pools; exclude self/invalid anchors"""
+triplet_reduction,"""mean over valid pools; mean over scales; no duplicated K=2 global pool""","""mean over valid pools; mean over scales; no duplicated K=2 global pool""","""mean over valid pools; mean over scales; no duplicated K=2 global pool"""
+triplet_weight,0.3,0.3,0.3
+unique_train_images,12742,12742,12742
+update_order,<not recorded>,"""joint_backward_then_student_and_D_step""","""joint_backward_then_student_and_D_step"""
+val_loss_reduction,"""image-weighted batch mean""","""image-weighted batch mean""","""image-weighted batch mean"""
+val_sha256,"""bb1aadc30e9349228f2a140dbcf678ae1c3c025971474afd63a1cbf3286a4ffd""","""bb1aadc30e9349228f2a140dbcf678ae1c3c025971474afd63a1cbf3286a4ffd""","""bb1aadc30e9349228f2a140dbcf678ae1c3c025971474afd63a1cbf3286a4ffd"""
+val_txt,"""/data4/czh/yolov8-cluster/yolov8-hard-clustering/latent_domain_analysis/domain_splits/combined_val.txt""","""/data4/czh/yolov8-cluster/yolov8-hard-clustering/latent_domain_analysis/domain_splits/combined_val.txt""","""/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/combined_val.txt"""
+validation_images,1592,1592,1592
+validation_order_sha256,"""7e95ff0ac7789cbbd2da32760893c6d858972d4c21980ab7e39c0f2cc972d9f4""","""7e95ff0ac7789cbbd2da32760893c6d858972d4c21980ab7e39c0f2cc972d9f4""","""7e95ff0ac7789cbbd2da32760893c6d858972d4c21980ab7e39c0f2cc972d9f4"""
+warmup_epochs,<not recorded>,<not recorded>,10
+weight_decay,0.0005,0.0005,0.0005

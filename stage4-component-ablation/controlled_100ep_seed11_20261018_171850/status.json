@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "jobs": {
+    "00_detector_only": {
+      "gpu": 0,
+      "title": "纯检测",
+      "screen": "components_00_gpu0_20261018_171850",
+      "phase": "complete",
+      "worker_pid": 3674824,
+      "updated_at": "2026-10-19T04:57:31.676480+08:00",
+      "selected_epoch": 22
+    },
+    "01_latent_multi_unique": {
+      "gpu": 1,
+      "title": "潜在域多专家",
+      "screen": "components_01_gpu1_20261018_171850",
+      "phase": "complete",
+      "worker_pid": 3674827,
+      "updated_at": "2026-10-19T07:06:55.995889+08:00",
+      "selected_epoch": 30
+    },
+    "02_latent_kway_hard": {
+      "gpu": 4,
+      "title": "潜在域Hard K-way",
+      "screen": "components_02_gpu4_20261018_171850",
+      "phase": "complete",
+      "worker_pid": 3674830,
+      "updated_at": "2026-10-19T06:47:25.818354+08:00",
+      "selected_epoch": 28
+    },
+    "03_latent_kway_soft_fixed": {
+      "gpu": 5,
+      "title": "潜在域Soft Fixed K-way",
+      "screen": "components_03_gpu5_20261018_171850",
+      "phase": "complete",
+      "worker_pid": 3674833,
+      "updated_at": "2026-10-19T06:32:12.660587+08:00",
+      "selected_epoch": 27
+    }
+  }
+}

@@ -1,0 +1,136 @@
+--- round04/component_config.py
++++ round05/component_config.py
+@@ -99,6 +99,15 @@
+      '相对原D仅adversarial_weight: 基准1倍 -> 2倍；温度0.5、刷新间隔5轮保持原设置',
+      '2倍权重下Soft Fixed比同权重Hard Fixed高0.772813个百分点。检验这一强度与原在线更新的交互；与T02比较隔离Online增量。',
+      {'adversarial_weight': 2 * 0.014579329162945357}),
++    ('T11_soft_online_adv2_warm20', 'D_soft_online', 'Soft Online 权重2倍首次更新20轮', 2,
++     '相对T10仅首次重聚类: 完成10轮 -> 完成20轮；权重2倍、温度系数0.5、间隔5轮',
++     'T10首次更新后软标签变尖，七域较T02低1.263968个百分点；推迟首次更新至源验证损失下降趋缓的20轮，检验早期目标切换的影响。',
++     {'adversarial_weight': 2 * 0.014579329162945357, 'online_warmup_epochs': 20}),
++    ('T12_soft_online_adv2_warm20_interval10', 'D_soft_online', 'Soft Online 权重2倍首次更新20轮间隔10轮', 3,
++     '相对T11仅刷新间隔: 5 -> 10轮；首次更新20轮、权重2倍、温度系数0.5',
++     '与T11配对检验延后首次更新后减少目标切换频率的作用；既有T03是Hard且权重1倍，不能替代当前Soft权重2倍的对照。',
++     {'adversarial_weight': 2 * 0.014579329162945357,
++      'online_warmup_epochs': 20, 'online_refresh_interval': 10}),
+ ):
+     EXPERIMENTS[name] = dict(EXPERIMENTS[base], title=title, gpu=gpu,
+         reference_experiment=base, change_summary=change, hypothesis=hypothesis,
+@@ -113,6 +122,7 @@
+     'soft_online_tuning_strength': ['T05_hard_fixed_adv2', 'T06_soft_fixed_adv3'],
+     'soft_online_tuning_local': ['T07_soft_fixed_adv15', 'T08_soft_fixed_adv25'],
+     'soft_online_tuning_calibration': ['T09_soft_fixed_adv2_tau0625', 'T10_soft_online_adv2'],
++    'soft_online_tuning_online_schedule': ['T11_soft_online_adv2_warm20', 'T12_soft_online_adv2_warm20_interval10'],
+ }
+ 
+ # Each GPU executes its experiments sequentially, including evaluation.
+@@ -124,6 +134,7 @@
+     'soft_online_tuning_strength': [['T05_hard_fixed_adv2'], ['T06_soft_fixed_adv3']],
+     'soft_online_tuning_local': [['T07_soft_fixed_adv15'], ['T08_soft_fixed_adv25']],
+     'soft_online_tuning_calibration': [['T09_soft_fixed_adv2_tau0625'], ['T10_soft_online_adv2']],
++    'soft_online_tuning_online_schedule': [['T11_soft_online_adv2_warm20'], ['T12_soft_online_adv2_warm20_interval10']],
+ }
+ 
+ EVALUATION = {
+--- round04/new_experiments/component_ablation/workflow.py
++++ round05/new_experiments/component_ablation/workflow.py
+@@ -293,7 +293,8 @@
+         prepare(suite, args.experiment_group)
+     elif args.action == 'verify':
+         group = read_json(suite / 'run_manifest.json')['experiment_group']
+-        if group in ('soft_online_tuning_strength', 'soft_online_tuning_local', 'soft_online_tuning_calibration'):
++        if group in ('soft_online_tuning_strength', 'soft_online_tuning_local', 'soft_online_tuning_calibration',
++                     'soft_online_tuning_online_schedule'):
+             from new_experiments.component_ablation.verify_tuning import verify_strength as verify
+         elif group == 'soft_online_tuning':
+             from new_experiments.component_ablation.verify_tuning import verify
+--- round04/new_experiments/component_ablation/tuning.py
++++ round05/new_experiments/component_ablation/tuning.py
+@@ -46,6 +46,9 @@
+     method_description = ('T04每次硬K-means刷新后设置T=0.5*median(|d0-d1|)，刷新间固定；不引入软中心、Teacher或中心EMA。'
+         if manifest['experiment_group'] == 'soft_online_tuning' else
+         '各组仅调整域对抗权重或软目标温度，具体对照与假设见experiment_record.json。训练与聚类算法沿用第一批源码。')
++    if manifest['experiment_group'] == 'soft_online_tuning_online_schedule':
++        method_description = ('本批固定对抗权重0.029158658325890714与温度系数0.5，仅调整首次在线重聚类轮次和刷新间隔；'
++                              '训练与聚类算法沿用第一批源码，具体因果对照见experiment_record.json。')
+     (suite / 'README.md').write_text(f"""# Soft/Online 调参：{suite.name}
+ 
+ 目标为七域等权VOC AP50至少41%，以原始数值all7_voc_map50>=0.41判断。
+@@ -112,11 +115,13 @@
+     write_csv(suite / 'domain_metrics.csv', domain_rows)
+     def display(value, delta=False):
+         return '待完成' if value is None else (f'{value:+.4f}' if delta else f'{value*100:.4f}')
++    def metric_display(row, key, delta=False):
++        return '未测试' if row['phase'] == 'trained_no_test' else display(row[key], delta)
+     lines = ['# Soft/Online 调参对比', '', '七域等权VOC AP50目标≥41%；选权仍采用最低源验证检测loss。', '',
+              '| 实验 | 改动 | 状态 | 轮数 | best轮次 | 七域VOC/% | 对原方案/pp | 未见四域VOC/% | 源三域VOC/% |',
+              '|---|---|---|---:|---:|---:|---:|---:|---:|']
+     for row in rows:
+-        lines.append(f"| {row['experiment']} | {row['change']} | {row['phase']} | {row['epochs_completed']} | {row['selected_epoch'] or '—'} | {display(row['all7_voc_map50'])} | {display(row['all7_baseline_delta_pp'], True)} | {display(row['target4_voc_map50'])} | {display(row['source3_voc_map50'])} |")
++        lines.append(f"| {row['experiment']} | {row['change']} | {row['phase']} | {row['epochs_completed']} | {row['selected_epoch'] or '—'} | {metric_display(row, 'all7_voc_map50')} | {metric_display(row, 'all7_baseline_delta_pp', True)} | {metric_display(row, 'target4_voc_map50')} | {metric_display(row, 'source3_voc_map50')} |")
+     lines += ['', '对照为baseline目录中的同一统一入口历史结果；共同参数调整需匹配Hard对照后解释组件收益。',
+               'Hard Fixed仅作为对照，不计入Soft/Online达标方案。本批为单seed探索性优化。目标达标与跨seed稳定性分开判断。', '']
+     (suite / '调参对比报告.md').write_text('\n'.join(lines))
+@@ -133,10 +138,13 @@
+         batches=[str(p.parent) for p in sorted(suite.parent.glob('*/run_manifest.json'))],
+         goal_reached=bool(best and float(best['all7_voc_map50']) >= .41)))
+     overview = ['# Soft/Online 调参总览', '',
+-        '目标：至少一个保留组件核心思想的方案七域等权VOC AP50≥41%。仅GPU4/5。', '',
++        '目标：至少一个保留组件核心思想的方案七域等权VOC AP50≥41%；T01–T10使用GPU4/5，T11起使用GPU2/3。', '',
++        'T01–T10中，T02 Soft Fixed（对抗权重0.029158658325890714、温度系数0.5）的七域VOC最高为40.9583%，同参数启用原Online的T10降至39.6944%。',
++        '下一阶段固定上述权重与温度，重点调试在线更新：T11将首次重聚类推迟至完成20轮，T12在T11基础上将更新间隔由5轮改为10轮，分别检验更新时机与频率。', '',
+         '| 批次/实验 | 状态 | 完成轮数 | 七域VOC/% | 修改 |', '|---|---|---:|---:|---|']
+     for row in all_rows:
+         value = float(row['all7_voc_map50'])*100 if row['all7_voc_map50'] else None
+-        overview.append(f"| {row['suite'].rsplit('/', 1)[-1]}/{row['experiment']} | {row['phase']} | {row['epochs_completed']} | {'待完成' if value is None else f'{value:.4f}'} | {row['change']} |")
++        result = ('未测试' if row['phase'] == 'trained_no_test' else '待完成') if value is None else f'{value:.4f}'
++        overview.append(f"| {row['suite'].rsplit('/', 1)[-1]}/{row['experiment']} | {row['phase']} | {row['epochs_completed']} | {result} | {row['change']} |")
+     overview += ['', '完整数值见experiments.csv，各批次保存独立源码、配置、启动命令和实验记录。', '']
+     (suite.parent / '实验总览.md').write_text('\n'.join(overview))
+--- round04/new_experiments/component_ablation/verify_tuning.py
++++ round05/new_experiments/component_ablation/verify_tuning.py
+@@ -43,15 +43,22 @@
+                                      ('T08_soft_fixed_adv25', 'B_soft_fixed', 2.5, 0.5)],
+         'soft_online_tuning_calibration': [('T09_soft_fixed_adv2_tau0625', 'B_soft_fixed', 2, 0.625),
+                                            ('T10_soft_online_adv2', 'D_soft_online', 2, 0.5)],
++        'soft_online_tuning_online_schedule': [('T11_soft_online_adv2_warm20', 'T10_soft_online_adv2', 1, 0.5),
++            ('T12_soft_online_adv2_warm20_interval10', 'T10_soft_online_adv2', 1, 0.5)],
+     }
+-    candidates = plans[read_json(suite / 'run_manifest.json')['experiment_group']]
++    group = read_json(suite / 'run_manifest.json')['experiment_group']
++    online_schedule = group == 'soft_online_tuning_online_schedule'
++    if online_schedule:
++        allowed |= {'online_warmup_epochs', 'online_refresh_interval'}
++    candidates = plans[group]
+     for name, base, factor, temperature_multiplier in candidates:
+         config, baseline = resolve(name), resolve(base)
+         assert config == read_json(suite / 'configs' / f'{name}.json')
+         assert all(config[key] == value for key, value in baseline.items() if key not in allowed)
+         assert config['adversarial_weight'] == baseline['adversarial_weight'] * factor
+         assert config['temperature_multiplier'] == temperature_multiplier
+-        assert config['gpu'] in (4, 5) and config['gradient_probe_steps'] == [0, 265, 531, 796]
++        assert config['gpu'] in ((2, 3) if online_schedule else (4, 5))
++        assert config['gradient_probe_steps'] == [0, 265, 531, 796]
+         assert (config['epochs'], config['seed'], config['batch_size']) == (100, 11, 12)
+     from new_experiments.component_ablation.evaluation import verify_standard_confidence
+     verify_standard_confidence()
+@@ -61,6 +68,19 @@
+         temperature_multipliers={name: temperature for name, _, _, temperature in candidates},
+         training_algorithm_unchanged=True, standard_decoder_unchanged=True,
+         gpu_training_smoke_repeated=False)
++    if online_schedule:
++        from new_experiments.component_ablation.latent_domain import refresh_due
++        schedules = {}
++        for name, interval, gpu in [('T11_soft_online_adv2_warm20', 5, 2),
++                                   ('T12_soft_online_adv2_warm20_interval10', 10, 3)]:
++            config = resolve(name)
++            assert config['online_warmup_epochs'] == 20 and config['online_refresh_interval'] == interval
++            assert config['gpu'] == gpu and config['online_clustering'] and config['soft_assignment']
++            epochs = [e for e in range(config['epochs']) if refresh_due(e, 20, interval, 0)]
++            assert epochs == list(range(20, 100, interval))
++            assert not any(refresh_due(e, 20, interval, e) for e in epochs)
++            schedules[name] = epochs
++        result['refresh_epochs_after_completed_training'] = schedules
+     atomic_json(suite / 'verification.json', result)
+     print('SCALAR_VERIFICATION_PASSED', flush=True)
+ 

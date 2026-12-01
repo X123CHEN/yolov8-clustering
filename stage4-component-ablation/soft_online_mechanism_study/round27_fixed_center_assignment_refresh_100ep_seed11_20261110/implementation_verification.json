@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "inactive_three_steps_bitwise_equal_C08": true,
+  "active_source_assignment_full_images": 12742,
+  "model_optimizer_EMA_and_RNG_equal_before_after_assignment": true,
+  "center_hard_alignment_S0_T0_unchanged": true,
+  "assignment_formula_verified": true,
+  "first96_current_original_targets_match_round25": true,
+  "original_background_mask_counts_preserved": true,
+  "active_Student_EMA_and_D_updates": 3,
+  "targets_detached": true,
+  "torch": "2.1.1+cu121",
+  "numpy": "1.26.4",
+  "python": "3.10.20"
+}

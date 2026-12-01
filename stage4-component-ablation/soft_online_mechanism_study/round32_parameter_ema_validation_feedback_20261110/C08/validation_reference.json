@@ -1,0 +1,14 @@
+{
+  "images": 1592,
+  "loss": 4.6110777914823595,
+  "historical_loss": 4.611194036713797,
+  "difference": -0.00011624523143716203,
+  "same_forward_grad_no_grad_max_difference": 0.0,
+  "reversed_GT_mean_loss": 4.611194036713797,
+  "reversed_GT_mean_difference": 0.00011624523143716203,
+  "GT_order_sensitive_batches": 1,
+  "first_batch_fresh_no_grad_difference": 0.0,
+  "mode": "detection EMA eval; gradients measured, never applied",
+  "deterministic_box_order_seed": "11+source validation row; no historical loader replay",
+  "historical_loss_check": "descriptive difference; historical validation GT order RNG not replayed"
+}

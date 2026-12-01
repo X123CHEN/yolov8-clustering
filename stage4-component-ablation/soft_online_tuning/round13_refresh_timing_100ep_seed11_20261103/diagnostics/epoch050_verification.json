@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-03T21:11:50.888584+08:00",
+  "scope": "first_50_epochs_and_refreshes_through_completed_epoch_50",
+  "jobs": {
+    "T31_soft_online_student_target050_warm23": {
+      "checked_epochs": 50,
+      "actual_config_matches_plan": true,
+      "source_images_per_epoch": 12742,
+      "steps_per_epoch": 1062,
+      "alpha_domain": 0.029158658325890714,
+      "feature_model": "student",
+      "feature_evidence": "actual run_config and frozen training call path; no per-refresh model identity field",
+      "refreshes": [
+        {
+          "epoch": 23,
+          "temperature": 187.96844590893411,
+          "raw_l1": 0.11315412819385529,
+          "actual_l1": 0.05657706409692764,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5833,
+            6909
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 33,
+          "temperature": 173.85850877990575,
+          "raw_l1": 0.06560079753398895,
+          "actual_l1": 0.032800398766994476,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5841,
+            6901
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 43,
+          "temperature": 206.16140406129293,
+          "raw_l1": 0.0732649490237236,
+          "actual_l1": 0.0366324782371521,
+          "ratio": 0.5000000508468285,
+          "cluster_sizes": [
+            5452,
+            7290
+          ],
+          "cache_formula_exact": true
+        }
+      ],
+      "all_losses_finite": true,
+      "schedule_and_target_caches_verified": true
+    },
+    "T32_soft_online_ema_target050_warm23": {
+      "checked_epochs": 50,
+      "actual_config_matches_plan": true,
+      "source_images_per_epoch": 12742,
+      "steps_per_epoch": 1062,
+      "alpha_domain": 0.029158658325890714,
+      "feature_model": "ema",
+      "feature_evidence": "actual run_config and frozen training call path; no per-refresh model identity field",
+      "refreshes": [
+        {
+          "epoch": 23,
+          "temperature": 181.1176873625111,
+          "raw_l1": 0.12582799792289734,
+          "actual_l1": 0.06291399896144867,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5687,
+            7055
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 33,
+          "temperature": 168.55388752728186,
+          "raw_l1": 0.05998648330569267,
+          "actual_l1": 0.029993243515491486,
+          "ratio": 0.5000000310510809,
+          "cluster_sizes": [
+            5698,
+            7044
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 43,
+          "temperature": 160.3011296045273,
+          "raw_l1": 0.03215927630662918,
+          "actual_l1": 0.01607963815331459,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5667,
+            7075
+          ],
+          "cache_formula_exact": true
+        }
+      ],
+      "all_losses_finite": true,
+      "schedule_and_target_caches_verified": true
+    }
+  },
+  "decision": "Continue unchanged full 100 epochs and automatic seven-domain evaluation; await completion notice."
+}

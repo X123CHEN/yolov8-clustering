@@ -1,0 +1,118 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-04T04:45:08.720160+08:00",
+  "scope": "first_50_epochs_and_refreshes_through_completed_epoch_50",
+  "jobs": {
+    "T33_soft_online_student_target050_adv15": {
+      "checked_epochs": 50,
+      "actual_config_matches_plan": true,
+      "source_images_per_epoch": 12742,
+      "steps_per_epoch": 1062,
+      "alpha_domain": 0.021868993744418037,
+      "feature_model": "student",
+      "feature_evidence": "actual run_config and frozen training call path; no per-refresh model identity field",
+      "refreshes": [
+        {
+          "epoch": 25,
+          "temperature": 215.2455899352016,
+          "raw_l1": 0.14338915050029755,
+          "actual_l1": 0.07169458270072937,
+          "ratio": 0.5000000519605603,
+          "cluster_sizes": [
+            6001,
+            6741
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 35,
+          "temperature": 225.54251321722543,
+          "raw_l1": 0.07474752515554428,
+          "actual_l1": 0.03737376257777214,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5935,
+            6807
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 45,
+          "temperature": 187.09570771878072,
+          "raw_l1": 0.06768118590116501,
+          "actual_l1": 0.0338405966758728,
+          "ratio": 0.5000000550417409,
+          "cluster_sizes": [
+            5656,
+            7086
+          ],
+          "cache_formula_exact": true
+        }
+      ],
+      "all_losses_finite": true,
+      "schedule_and_target_caches_verified": true
+    },
+    "T34_soft_online_ema_target050_adv15": {
+      "checked_epochs": 50,
+      "actual_config_matches_plan": true,
+      "source_images_per_epoch": 12742,
+      "steps_per_epoch": 1062,
+      "alpha_domain": 0.021868993744418037,
+      "feature_model": "ema",
+      "feature_evidence": "actual run_config and frozen training call path; no per-refresh model identity field",
+      "refreshes": [
+        {
+          "epoch": 20,
+          "temperature": 200.20326643222916,
+          "raw_l1": 0.14851485192775726,
+          "actual_l1": 0.07425742596387863,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5854,
+            6888
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 30,
+          "temperature": 186.88023005221515,
+          "raw_l1": 0.06997866183519363,
+          "actual_l1": 0.034989338368177414,
+          "ratio": 0.5000001064693208,
+          "cluster_sizes": [
+            5758,
+            6984
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 40,
+          "temperature": 170.92849962197232,
+          "raw_l1": 0.038999978452920914,
+          "actual_l1": 0.019499989226460457,
+          "ratio": 0.5,
+          "cluster_sizes": [
+            5800,
+            6942
+          ],
+          "cache_formula_exact": true
+        },
+        {
+          "epoch": 50,
+          "temperature": 161.90087757820714,
+          "raw_l1": 0.025985758751630783,
+          "actual_l1": 0.012992876581847668,
+          "ratio": 0.49999989248081034,
+          "cluster_sizes": [
+            5833,
+            6909
+          ],
+          "cache_formula_exact": true
+        }
+      ],
+      "all_losses_finite": true,
+      "schedule_and_target_caches_verified": true
+    }
+  },
+  "decision": "Continue unchanged full 100 epochs and automatic seven-domain evaluation; await completion notice."
+}

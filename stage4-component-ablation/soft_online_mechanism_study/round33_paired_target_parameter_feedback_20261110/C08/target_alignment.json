@@ -1,0 +1,8 @@
+{
+  "image_count": 12742,
+  "q25_equals_C10_epoch25_cache": true,
+  "center_last_refit_epoch": 25,
+  "q28_is_C10_after_epoch28": true,
+  "target_difference_mean_L1": 0.08124078810214996,
+  "actual_version": "q25"
+}

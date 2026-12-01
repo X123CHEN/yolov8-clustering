@@ -1,0 +1,114 @@
+--- round12/component_config.py
++++ round13/component_config.py
+@@ -212,7 +212,22 @@
+     EXPERIMENTS[name] = dict(EXPERIMENTS[base], title=title, gpu=gpu,
+         change_summary=change, hypothesis=hypothesis, online_feature_model='ema')
+ 
++for name, base, title, gpu, change, hypothesis in (
++    ('T31_soft_online_student_target050_warm23', 'T19_soft_online_dynamic_target050',
++     'Soft Online Student更新率0.5首次23轮', 0,
++     '相对T19仅online_warmup_epochs: 25 -> 23；Student、动态温度、更新率0.5及间隔10轮不变',
++     'Student更新率0.5时25轮优于20轮；在已有20/25轮之间检验23轮，判断中间时点能否兼顾稳定分域与更新适应时间。'),
++    ('T32_soft_online_ema_target050_warm23', 'T30_soft_online_ema_target050_warm20',
++     'Soft Online EMA更新率0.5首次23轮', 1,
++     '相对T30仅online_warmup_epochs: 20 -> 23；EMA、动态温度、更新率0.5及间隔10轮不变',
++     'EMA与0.5更新率在20轮有正交互、25轮为负；检验23轮局部时点，并与T31直接隔离特征来源，不假定EMA与更晚刷新叠加。'),
++):
++    EXPERIMENTS[name] = dict(EXPERIMENTS[base], title=title, gpu=gpu,
++        change_summary=change, hypothesis=hypothesis, online_warmup_epochs=23)
++
+ EXPERIMENT_GROUPS = {
++    'soft_online_tuning_warm23': ['T31_soft_online_student_target050_warm23',
++                                 'T32_soft_online_ema_target050_warm23'],
+     'soft_online_tuning_ema_smoothing': ['T29_soft_online_ema_target050_warm25',
+                                         'T30_soft_online_ema_target050_warm20'],
+     'soft_online_tuning_rate_schedule': ['T27_soft_online_dynamic_target025_warm25',
+@@ -238,6 +253,7 @@
+ 
+ # Each GPU executes its experiments sequentially, including evaluation.
+ RUN_QUEUES = {
++    'soft_online_tuning_warm23': [[name] for name in EXPERIMENT_GROUPS['soft_online_tuning_warm23']],
+     'soft_online_tuning_ema_smoothing': [[name] for name in EXPERIMENT_GROUPS['soft_online_tuning_ema_smoothing']],
+     'soft_online_tuning_rate_schedule': [[name] for name in EXPERIMENT_GROUPS['soft_online_tuning_rate_schedule']],
+     'soft_online_tuning_hard_online': [[name] for name in EXPERIMENT_GROUPS['soft_online_tuning_hard_online']],
+--- round12/new_experiments/component_ablation/tuning.py
++++ round13/new_experiments/component_ablation/tuning.py
+@@ -55,6 +55,10 @@
+     if manifest['experiment_group'] == 'soft_online_tuning_feature_stability':
+         method_description = ('本批以T13为直接对照，固定2倍对抗权重、动态温度与完整软目标替换；'
+                               'T15仅推迟首次重聚类至25轮，T16仅使用已有检测EMA提取聚类特征。')
++    if manifest['experiment_group'] == 'soft_online_tuning_warm23':
++        method_description = ('本批固定2倍对抗权重、动态温度系数0.5、目标更新率0.5和间隔10轮；'
++                              'T31相对T19、T32相对T30仅将首次刷新改为23轮，特征分别为Student/EMA。'
++                              '结合已有20/25轮结果检查局部时机与特征来源交互；训练算法及EMA参数不变。')
+     if manifest['experiment_group'] == 'soft_online_tuning_ema_smoothing':
+         method_description = ('本批固定2倍对抗权重、动态温度系数0.5、目标更新率0.5和间隔10轮；'
+                               'T29相对T19、T30相对T28仅将Student聚类特征改为已有检测EMA，首次刷新分别25/20轮。'
+@@ -164,7 +168,7 @@
+         '目标：至少一个保留组件核心思想的方案七域等权VOC AP50≥41%；T01–T10使用GPU4/5，T11–T18使用GPU2/3，T19起使用GPU0/1/2/3。', '',
+         'T01–T10中，T02 Soft Fixed（对抗权重0.029158658325890714、温度系数0.5）的七域VOC最高为40.9583%，同参数启用原Online的T10降至39.6944%。',
+         'T23–T26已完成：Hard Online最高T25为40.5926%，较同权重T05提高0.4071个百分点，但对应Soft/Online七域交互均为负；Online最高仍为T19的40.8567%。',
+-        'T27/T28七域40.6679%/40.5972%，均未超过T19；Student条件下更新率0.5、首次25轮仍为当前最佳Online配方。第十二批GPU0 T29、GPU1 T30保持更新率0.5，将25/20轮日程的聚类特征改为EMA，分别对照T19/T28；完整100轮后自动七域测试，50轮及完成通知。', '',
++        'T29/T30七域40.5779%/40.7546%，均未超过T19；EMA与更新率0.5在20轮首次刷新时有正向七域交互，在25轮为负。第十三批GPU0 T31、GPU1 T32保持更新率0.5，分别检验Student/EMA的23轮首次刷新；完整100轮后自动七域测试，50轮及完成通知。', '',
+         '| 批次/实验 | 状态 | 完成轮数 | 七域VOC/% | 修改 |', '|---|---|---:|---:|---|']
+     for row in all_rows:
+         value = float(row['all7_voc_map50'])*100 if row['all7_voc_map50'] else None
+--- round12/new_experiments/component_ablation/verify_warm23.py
++++ round13/new_experiments/component_ablation/verify_warm23.py
+@@ -0,0 +1,43 @@
++"""Verify a local first-refresh timing change against completed controls."""
++import filecmp
++from component_config import resolve
++from new_experiments.component_ablation.workflow import atomic_json, read_json
++
++
++def verify(suite):
++    previous = suite.parent / 'round12_ema_smoothing_100ep_seed11_20261103'
++    assert read_json(previous / 'diagnostics/final_verification.json')['passed']
++    changed = {'component_config.py', 'new_experiments/component_ablation/workflow.py',
++               'new_experiments/component_ablation/tuning.py'}
++    unchanged = []
++    for old in (previous / 'source_snapshot').rglob('*.py'):
++        relative = str(old.relative_to(previous / 'source_snapshot'))
++        if relative not in changed:
++            assert filecmp.cmp(old, suite / 'source_snapshot' / relative, shallow=False), relative
++            unchanged.append(relative)
++    from new_experiments.component_ablation.latent_domain import refresh_due
++    from new_experiments.component_ablation.evaluation import verify_standard_confidence
++    pairs = [
++        ('T31_soft_online_student_target050_warm23', 'T19_soft_online_dynamic_target050',
++         'round09_target_strength_100ep_seed11_20261101', 0, 'student'),
++        ('T32_soft_online_ema_target050_warm23', 'T30_soft_online_ema_target050_warm20', previous.name, 1, 'ema')]
++    metadata = {'experiment', 'title', 'gpu', 'change_summary', 'hypothesis'}
++    assert set(read_json(suite / 'status.json')['jobs']) == {p[0] for p in pairs}
++    for name, control, batch, gpu, feature in pairs:
++        base = read_json(suite.parent / batch / 'configs' / f'{control}.json')
++        assert base == resolve(control)
++        config = resolve(name)
++        assert config == read_json(suite / 'configs' / f'{name}.json')
++        assert {k for k in config if config[k] != base[k]} - metadata == {'online_warmup_epochs'}
++        assert config['online_warmup_epochs'] == 23 and config['gpu'] == gpu
++        assert config['online_feature_model'] == feature and config['online_target_update_rate'] == .5
++        assert [e for e in range(100) if refresh_due(e, 23, config['online_refresh_interval'], 0)] == list(range(23, 100, 10))
++    a, b = [resolve(p[0]) for p in pairs]
++    assert {k for k in a if a[k] != b[k]} - metadata == {'online_feature_model'}
++    verify_standard_confidence()
++    atomic_json(suite / 'verification.json', dict(passed=True,
++        scope='paired_first_refresh_timing_and_unchanged_training_source',
++        unchanged_python_sources=unchanged, training_algorithm_unchanged=True,
++        standard_decoder_unchanged=True, gpu_training_smoke_repeated=False,
++        direct_controls={p[0]: p[1] for p in pairs}, refresh_epochs=list(range(23, 100, 10))))
++    print('WARM23_VERIFICATION_PASSED', flush=True)
+--- round12/new_experiments/component_ablation/workflow.py
++++ round13/new_experiments/component_ablation/workflow.py
+@@ -293,7 +293,9 @@
+         prepare(suite, args.experiment_group)
+     elif args.action == 'verify':
+         group = read_json(suite / 'run_manifest.json')['experiment_group']
+-        if group == 'soft_online_tuning_ema_smoothing':
++        if group == 'soft_online_tuning_warm23':
++            from new_experiments.component_ablation.verify_warm23 import verify
++        elif group == 'soft_online_tuning_ema_smoothing':
+             from new_experiments.component_ablation.verify_ema_smoothing import verify
+         elif group == 'soft_online_tuning_rate_schedule':
+             from new_experiments.component_ablation.verify_rate_schedule import verify

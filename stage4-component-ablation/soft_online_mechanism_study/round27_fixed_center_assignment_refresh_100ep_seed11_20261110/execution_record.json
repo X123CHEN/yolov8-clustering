@@ -1,0 +1,25 @@
+{
+  "name": "C10_online_background_fresh_assignment",
+  "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110",
+  "status": "training",
+  "direct_control": "C08",
+  "controller_pid": 3019311,
+  "training_pid": 3020148,
+  "gpu": 0,
+  "started": "2026-11-10T09:28:22.438029",
+  "command": [
+    "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/source_snapshot/train_components.py",
+    "--experiment",
+    "C10_online_background_fresh_assignment",
+    "--results_path",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110"
+  ],
+  "source_evidence": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round26_augmented_target_gradient_diagnosis_20261110/接续结论.md",
+  "single_change": "fixed-center soft assignments on completed source epochs between unchanged center-fit dates",
+  "implementation_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/implementation_verification.json",
+  "source_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/source_snapshot",
+  "source_changes": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/source_changes.patch",
+  "source_only_decision": true,
+  "unseen_AP_used": false
+}

@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-11-03T22:49:24.401641+08:00",
+  "gpus": "0, GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6, 6819 MiB, 67 %\n1, GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c, 6819 MiB, 71 %\n2, GPU-10b5553d-40da-8475-6c6d-a89c1119cd0c, 1519 MiB, 32 %\n3, GPU-a287e17e-812e-3ea5-f2f8-d659a042f5f6, 5035 MiB, 62 %\n4, GPU-f637ace8-f70c-f0f7-f2bd-099a1b675a89, 1 MiB, 0 %\n5, GPU-fc3f624b-2372-0a08-ab7a-1a3e80dfc70d, 1 MiB, 0 %\n6, GPU-be27f98f-bb91-b712-0823-5e26c700058b, 6819 MiB, 71 %\n7, GPU-1985fe5f-c6aa-6fd4-4e20-f725dd2a3b5c, 6819 MiB, 69 %\n",
+  "compute_processes": "810423, GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6, 6814 MiB\n810424, GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c, 6814 MiB\n877962, GPU-10b5553d-40da-8475-6c6d-a89c1119cd0c, 1516 MiB\n882256, GPU-a287e17e-812e-3ea5-f2f8-d659a042f5f6, 5032 MiB\n885171, GPU-be27f98f-bb91-b712-0823-5e26c700058b, 6814 MiB\n885174, GPU-1985fe5f-c6aa-6fd4-4e20-f725dd2a3b5c, 6814 MiB\n",
+  "jobs": {
+    "T33_soft_online_student_target050_adv15": {
+      "worker_pid": 885167,
+      "training_pid": 885171,
+      "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+      "CUDA_VISIBLE_DEVICES": "6"
+    },
+    "T34_soft_online_ema_target050_adv15": {
+      "worker_pid": 885169,
+      "training_pid": 885174,
+      "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+      "CUDA_VISIBLE_DEVICES": "7"
+    }
+  }
+}

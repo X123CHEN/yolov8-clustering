@@ -1,0 +1,6 @@
+{
+  "phase": "failed",
+  "complete": false,
+  "error": "source_features exited 1; see logs/source_features.log",
+  "time": "2026-11-10T08:10:37.083058"
+}

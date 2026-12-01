@@ -1,0 +1,16 @@
+{
+  "T07_soft_fixed_adv15": {
+    "complete_100_epochs": true,
+    "source_loss_selects_ema": true,
+    "standard_9433_image_evaluation": true,
+    "selected_epoch": 27,
+    "all7_voc_map50": 0.4060602222764443
+  },
+  "T08_soft_fixed_adv25": {
+    "complete_100_epochs": true,
+    "source_loss_selects_ema": true,
+    "standard_9433_image_evaluation": true,
+    "selected_epoch": 25,
+    "all7_voc_map50": 0.40394666806776414
+  }
+}

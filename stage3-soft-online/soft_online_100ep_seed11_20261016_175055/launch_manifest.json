@@ -1,0 +1,65 @@
+{
+  "launched_at": "2026-10-16T18:01:37.553585+08:00",
+  "jobs": {
+    "A_hard_fixed": {
+      "gpu": 0,
+      "session": "s3_A_gpu0_20261016_175055",
+      "script": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055/launch_logs/A_hard_fixed.sh",
+      "command": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "-u",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055/source_snapshot/run_stage3.py",
+        "new_experiments.stage3_soft_online.worker",
+        "--suite",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055",
+        "--experiment",
+        "A_hard_fixed"
+      ]
+    },
+    "B_soft_fixed": {
+      "gpu": 1,
+      "session": "s3_B_gpu1_20261016_175055",
+      "script": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055/launch_logs/B_soft_fixed.sh",
+      "command": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "-u",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055/source_snapshot/run_stage3.py",
+        "new_experiments.stage3_soft_online.worker",
+        "--suite",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055",
+        "--experiment",
+        "B_soft_fixed"
+      ]
+    },
+    "C_hard_online": {
+      "gpu": 2,
+      "session": "s3_C_gpu2_20261016_175055",
+      "script": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055/launch_logs/C_hard_online.sh",
+      "command": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "-u",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055/source_snapshot/run_stage3.py",
+        "new_experiments.stage3_soft_online.worker",
+        "--suite",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055",
+        "--experiment",
+        "C_hard_online"
+      ]
+    },
+    "D_soft_online": {
+      "gpu": 3,
+      "session": "s3_D_gpu3_20261016_175055",
+      "script": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055/launch_logs/D_soft_online.sh",
+      "command": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "-u",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055/source_snapshot/run_stage3.py",
+        "new_experiments.stage3_soft_online.worker",
+        "--suite",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055",
+        "--experiment",
+        "D_soft_online"
+      ]
+    }
+  }
+}

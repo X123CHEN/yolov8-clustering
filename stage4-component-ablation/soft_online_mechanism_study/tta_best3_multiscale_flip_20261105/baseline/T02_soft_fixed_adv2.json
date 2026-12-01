@@ -1,0 +1,81 @@
+{
+  "inventory": {
+    "experiment": "T02_soft_fixed_adv2",
+    "title": "Soft Fixed 对抗权重2倍",
+    "suite": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024",
+    "gpu": "5",
+    "phase": "complete",
+    "epochs_completed": "100",
+    "selected_epoch": "29",
+    "reference_experiment": "B_soft_fixed",
+    "change": "adversarial_weight: 0.014579329162945357 -> 0.029158658325890714",
+    "all7_voc_map50": "0.40958326415993185",
+    "all7_coco_map50": "0.4067905841995198",
+    "all7_coco_map50_95": "0.18641215178650525",
+    "target4_voc_map50": "0.2755865098248711",
+    "target4_coco_map50": "0.27267408676317206",
+    "target4_coco_map50_95": "0.10835437803321704",
+    "source3_voc_map50": "0.5882456032733464",
+    "source3_coco_map50": "0.5856125807813167",
+    "source3_coco_map50_95": "0.29048918345755614",
+    "all7_baseline_delta_pp": "1.054072869315359",
+    "target4_baseline_delta_pp": "0.766733673384612",
+    "source3_baseline_delta_pp": "1.4371917972230253",
+    "goal_reached": "False",
+    "training_s": "44297.6035138648",
+    "testing_s": "755.9495373349637"
+  },
+  "evaluation": {
+    "experiment": "T02_soft_fixed_adv2",
+    "seed": 11,
+    "weights": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/T02_soft_fixed_adv2/best_epoch_weights.pth",
+    "weights_sha256": "0d169e6fff221e6fb41944eb94015c627637c8b105c8e7ab357ab0470043a500",
+    "gpu": "5",
+    "confidence": 0.001,
+    "nms_iou": 0.5,
+    "score_threshold": 0.5,
+    "confidence_mode": "max_class_sigmoid",
+    "decoder_sha256": "a6999d3ad99266c34ac9eb83642a7b74ba0005f1bf834446938be4f071d748f3",
+    "decoder_path": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/source_snapshot/new_experiments/component_ablation/standard_utils_bbox.py",
+    "input_shape": [
+      640,
+      640
+    ],
+    "letterbox": false,
+    "tta": false,
+    "phi": "s",
+    "classes": [
+      "D00",
+      "D10",
+      "D20",
+      "D40"
+    ],
+    "smoke_limit": 0,
+    "strict_load": true,
+    "domains": [
+      "Japan",
+      "India",
+      "United_States",
+      "Norway",
+      "new_Czech",
+      "new_China_Drone",
+      "new_China_MotorBike"
+    ],
+    "coordinates": "full precision xyxy; VOC inclusive IoU, COCO continuous xywh",
+    "test_list_sha256": {
+      "Japan": "021a799a066bece29c7705dcb774ed0d32f604ee12e19a24bc9019bfb0754a29",
+      "India": "a494512d21388eeb17f10b3420e0feab98b89692a896f31e84c82b98910666d9",
+      "United_States": "91bfd75267073a1dae74f89b5e52ae28e14bed77aa74935bf2fd032b250ada2b",
+      "Norway": "404160aec1cbedc7bc6ccb8aebd809f0e9a17d622d770ccc5a112ddab924bdfa",
+      "new_Czech": "d16252975b54084974f5b83398d45fa00cced44a61a60d2dbd7e5525ac92bb14",
+      "new_China_Drone": "a00ebe2aa857bf4fcf06c3b25d51feff1a77668d9343cb2be043e7a8712a7ce6",
+      "new_China_MotorBike": "68c79efd4ca098b265e2ce9b2ccbf0d96bb7fd5447c884e3e5659fcab4f4a8e4"
+    }
+  },
+  "best": {
+    "epoch": 29,
+    "val_loss": 4.608939948992513,
+    "criterion": "minimum val_loss",
+    "validation_images": 1592
+  }
+}

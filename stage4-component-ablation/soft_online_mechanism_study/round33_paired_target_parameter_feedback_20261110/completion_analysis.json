@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "source_only": true,
+  "q28_better_batches": {
+    "C08": 4,
+    "C10": 7
+  },
+  "batches_per_state": 8,
+  "directional_threshold_per_state": 6,
+  "joint_support": false,
+  "target_parameter_feedback_branch": "closed",
+  "actual_target_reproduction_passed": true,
+  "next_training_registered": false,
+  "next_source_diagnostic_registered": false,
+  "all_registered_tasks_complete": true,
+  "new_detection_training_jobs": 0,
+  "optimizer_updates": 0,
+  "unseen_AP_used": false,
+  "research_objective_achieved": false,
+  "reason_no_next_job": "No new source-supported concrete single-mechanism intervention; predefined joint condition failed; no target/grid expansion"
+}

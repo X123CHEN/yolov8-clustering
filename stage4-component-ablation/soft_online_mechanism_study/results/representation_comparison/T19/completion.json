@@ -1,0 +1,33 @@
+{
+  "experiment": "T19",
+  "checkpoint": {
+    "experiment": "T19",
+    "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/T19_soft_online_dynamic_target050/best_epoch_weights.pth",
+    "epoch": 28,
+    "weights": "detection_ema",
+    "source_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/source_snapshot",
+    "samples": 12742,
+    "image_index": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/results/features/T19/image_index.json",
+    "feature_shapes": [
+      [
+        12742,
+        256
+      ],
+      [
+        12742,
+        512
+      ]
+    ],
+    "preprocessing": "RGB; BICUBIC resize640; float32 /255; channel mean/std correction=1",
+    "scaler": "none; raw statistics",
+    "gpu": "1",
+    "seconds": 106.06601218803553,
+    "torch_version": "2.1.1+cu121",
+    "numpy_version": "1.26.4",
+    "historical_refresh_reconstruction": false
+  },
+  "methods": 4,
+  "ari_feature_change": 0.7761324356523434,
+  "ari_metric_change": 0.9436702985565272,
+  "note": "C1 refits both source-only scalers; C2 preserves S0. No detection training or unseen-domain selection."
+}

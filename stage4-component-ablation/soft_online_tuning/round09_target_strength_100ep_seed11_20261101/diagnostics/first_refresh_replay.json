@@ -1,0 +1,14 @@
+{
+  "0.5": {
+    "first_update_mean_l1": 0.06007661297917366,
+    "mean_max_probability": 0.8316088318824768,
+    "raw_drift": 0.12015321105718613,
+    "scope": "T15_first_refresh_target_replay_only"
+  },
+  "0.75": {
+    "first_update_mean_l1": 0.09011490643024445,
+    "mean_max_probability": 0.8325395584106445,
+    "raw_drift": 0.12015321105718613,
+    "scope": "T15_first_refresh_target_replay_only"
+  }
+}

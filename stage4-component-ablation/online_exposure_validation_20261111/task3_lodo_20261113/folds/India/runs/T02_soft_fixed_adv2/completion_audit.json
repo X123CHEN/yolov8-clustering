@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "fold": "India",
+  "method": "Fixed",
+  "complete_epoch_states": 100,
+  "heldout_excluded": true,
+  "selection_source_only": true,
+  "primary_protocol": "A",
+  "results": [
+    {
+      "fold": "India",
+      "method": "Fixed",
+      "protocol": "A",
+      "start_epoch": "1",
+      "selected_epoch": 25,
+      "source_val_loss": 4.416048412623368,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/epochs/epoch_025.pt",
+      "center_refits_exposed": "0",
+      "target_updates_exposed": "0",
+      "time_matched_fixed": "False",
+      "heldout_AP_used": "False",
+      "heldout_AP50": 0.10556598578621887,
+      "training_country_mean": 0.6507409093144276,
+      "all7": 0.3456303958029677
+    },
+    {
+      "fold": "India",
+      "method": "Fixed",
+      "protocol": "B",
+      "start_epoch": "55",
+      "selected_epoch": 55,
+      "source_val_loss": 4.571766084385669,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/epochs/epoch_055.pt",
+      "center_refits_exposed": "0",
+      "target_updates_exposed": "0",
+      "time_matched_fixed": "True",
+      "heldout_AP_used": "False",
+      "heldout_AP50": 0.10626103301628775,
+      "training_country_mean": 0.6357461698495142,
+      "all7": 0.3262019557068087
+    },
+    {
+      "fold": "India",
+      "method": "Fixed",
+      "protocol": "epoch100",
+      "start_epoch": "100",
+      "selected_epoch": 100,
+      "source_val_loss": 5.083672380071925,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/India/runs/T02_soft_fixed_adv2/epochs/epoch_100.pt",
+      "center_refits_exposed": "0",
+      "target_updates_exposed": "0",
+      "time_matched_fixed": "False",
+      "heldout_AP_used": "False",
+      "heldout_AP50": 0.08716684299299277,
+      "training_country_mean": 0.5805496761871253,
+      "all7": 0.2886253538522109
+    }
+  ],
+  "actual_mature_start": 55,
+  "queue_changed": false,
+  "new_GPU_jobs": 0
+}

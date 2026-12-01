@@ -1,0 +1,20 @@
+{
+  "prefix_epochs": 50,
+  "minimum_source_val": {
+    "C10": {
+      "epoch": 26,
+      "loss": 4.611961799650336
+    },
+    "C08": {
+      "epoch": 28,
+      "loss": 4.611194036713797
+    }
+  },
+  "prefix_selected_weight_exposed_to_assignment_only_updates": false,
+  "first26_existing_gradients_equal_C08": true,
+  "observation": "Early source-gradient median changes direction, later windows do not show a consistent advantage",
+  "hypothesis": "Fresh assignments improve detection remains unconfirmed; prefix source minimum has not received the intervention",
+  "decision": "continue original100 unchanged",
+  "unseen_AP_read": false,
+  "new_GPU_jobs": 0
+}

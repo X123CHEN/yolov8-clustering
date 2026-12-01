@@ -1,0 +1,9 @@
+index, uuid, name, memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+0, GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6, NVIDIA GeForce RTX 2080 Ti, 1 MiB, 11264 MiB, 0 %
+1, GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c, NVIDIA GeForce RTX 2080 Ti, 1 MiB, 11264 MiB, 0 %
+2, GPU-10b5553d-40da-8475-6c6d-a89c1119cd0c, NVIDIA GeForce RTX 2080 Ti, 1 MiB, 11264 MiB, 0 %
+3, GPU-a287e17e-812e-3ea5-f2f8-d659a042f5f6, NVIDIA GeForce RTX 2080 Ti, 1 MiB, 11264 MiB, 0 %
+4, GPU-f637ace8-f70c-f0f7-f2bd-099a1b675a89, NVIDIA GeForce RTX 2080 Ti, 1 MiB, 11264 MiB, 0 %
+5, GPU-fc3f624b-2372-0a08-ab7a-1a3e80dfc70d, NVIDIA GeForce RTX 2080 Ti, 1 MiB, 11264 MiB, 0 %
+6, GPU-be27f98f-bb91-b712-0823-5e26c700058b, NVIDIA GeForce RTX 2080 Ti, 1 MiB, 11264 MiB, 0 %
+7, GPU-1985fe5f-c6aa-6fd4-4e20-f725dd2a3b5c, NVIDIA GeForce RTX 2080 Ti, 1 MiB, 11264 MiB, 0 %

@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "source_only": true,
+  "optimizer_updates": 0,
+  "anchors": 2,
+  "test_images_per_anchor": 192,
+  "old_results_reproduced": true,
+  "BN_buffer_only_changes_train_mode_output": false,
+  "unseen_used": false
+}

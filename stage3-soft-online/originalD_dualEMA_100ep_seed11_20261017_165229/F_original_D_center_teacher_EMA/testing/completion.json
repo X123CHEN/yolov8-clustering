@@ -1,0 +1,6 @@
+{
+  "experiment": "F_original_D_center_teacher_EMA",
+  "domains_completed": 7,
+  "images": 9433,
+  "smoke_test": false
+}

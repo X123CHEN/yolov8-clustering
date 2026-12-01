@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "reference_cases": [
+    {
+      "labels": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        3
+      ],
+      "loss": 7.952234560070734
+    },
+    {
+      "labels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "loss": 0.0
+    },
+    {
+      "labels": [
+        0,
+        0,
+        0
+      ],
+      "loss": 2.30100859955021
+    },
+    {
+      "labels": [
+        1
+      ],
+      "loss": 0.0
+    },
+    {
+      "labels": [],
+      "loss": 0.0
+    }
+  ],
+  "configuration_differences": {
+    "align_type": [
+      "triplet",
+      "supcon"
+    ],
+    "title": [
+      "Soft中心 student r=0.5",
+      "J02 FAB替换为SupCon"
+    ],
+    "reference_experiment": [
+      "M01_student25_r050_fixedT",
+      "J02_student_r050_soft_centers"
+    ],
+    "experiment": [
+      "J02_student_r050_soft_centers",
+      "S01_J02_supcon_T007"
+    ],
+    "change_summary": [
+      "仅在线中心拟合由硬K-means改为固定T0的软归属加权中心优化",
+      "内容对齐 FAB → SupCon；权重0.3、温度0.07"
+    ],
+    "hypothesis": [
+      "让在线中心与软监督共享距离softmax目标，检验中心估计与软归属的一致性是否改善联合检测表现",
+      "检验全批同类正样本监督能否改善J02的检测泛化"
+    ],
+    "gpu": [
+      5,
+      4
+    ],
+    "fab": [
+      true,
+      false
+    ]
+  }
+}

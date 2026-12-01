@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-10-20T11:21:50.427142+08:00",
+  "jobs": {
+    "s1_latent_unique": {
+      "gpu": 5,
+      "screen": "history_s1_latent_unique_20261020_111534",
+      "training_pid": 3980855,
+      "backend": {
+        "deterministic_algorithms": false,
+        "cudnn_benchmark": true,
+        "cudnn_deterministic": true,
+        "cublas_workspace_config": null
+      },
+      "runtime_config_matches_after_path_relocation": true,
+      "source_files_match_recorded_origins": true,
+      "first_batch_equal": false,
+      "restoration_limitations": [
+        "S1仅8个训练源码文件有原始快照，其他依赖取自S2存档，不能证明缺失依赖与S1当时逐字节一致。",
+        "S1历史Python/Torch版本未记录；使用原启动记录指定的yolo_dg环境。"
+      ]
+    },
+    "s2_latent_kway_unique": {
+      "gpu": 3,
+      "screen": "history_s2_latent_kway_unique_20261020_111534",
+      "training_pid": 3980857,
+      "backend": {
+        "deterministic_algorithms": false,
+        "cudnn_benchmark": true,
+        "cudnn_deterministic": true,
+        "cublas_workspace_config": null
+      },
+      "runtime_config_matches_after_path_relocation": true,
+      "source_files_match_recorded_origins": true,
+      "first_batch_equal": true,
+      "restoration_limitations": []
+    },
+    "s3_soft_fixed": {
+      "gpu": 1,
+      "screen": "history_s3_soft_fixed_20261020_111534",
+      "training_pid": 3980859,
+      "backend": {
+        "deterministic_algorithms": false,
+        "cudnn_benchmark": true,
+        "cudnn_deterministic": true,
+        "cublas_workspace_config": null
+      },
+      "runtime_config_matches_after_path_relocation": true,
+      "source_files_match_recorded_origins": true,
+      "first_batch_equal": true,
+      "restoration_limitations": [
+        "S3历史Python/Torch版本未记录；使用原启动记录指定的yolo_dg环境。"
+      ]
+    }
+  },
+  "s2_recorded_environment_matches": true
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "class_input_invariant_loss_and_gradient": true,
+  "target_detached": true,
+  "grl_sign": true,
+  "per_image_reduction": true,
+  "empty_roi_zero": true,
+  "head_parameters": 66434
+}

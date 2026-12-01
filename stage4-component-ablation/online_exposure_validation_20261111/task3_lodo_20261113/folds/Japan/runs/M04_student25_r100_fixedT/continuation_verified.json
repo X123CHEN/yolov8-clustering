@@ -1,0 +1,12 @@
+{
+  "controller_pid": 4041572,
+  "controller_running": true,
+  "active_jobs": {
+    "GPU0": "United_States/Online training",
+    "GPU1": "India/Online training",
+    "GPU4": "India/Fixed training",
+    "GPU5": "United_States/Fixed training"
+  },
+  "queue_changed": false,
+  "new_GPU_jobs_by_audit": 0
+}

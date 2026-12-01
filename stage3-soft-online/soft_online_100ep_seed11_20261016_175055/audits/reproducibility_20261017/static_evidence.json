@@ -1,0 +1,136 @@
+{
+  "shared_training_fields_equal": true,
+  "shared_evaluation_fields_equal": true,
+  "legacy_source_identical": true,
+  "legacy_source_file_count": 54,
+  "all_runs_complete_and_checkpoint_selection_matches_minimum": true,
+  "stage2_to_A_voc_delta_pp": -0.5796082337171455,
+  "stage2_to_A_train_wall_increase_percent": 31.64814592951002,
+  "stage2_to_A_step_time_increase_percent": 52.086366813665585,
+  "extra_wall_s": 15092.639442900196,
+  "extra_batch_s": 17749.75035905838,
+  "results": [
+    {
+      "experiment": "Stage2",
+      "selected_epoch": 25,
+      "best_val_loss": 4.610206776527903,
+      "voc_avg7_percent": 40.361837759989385,
+      "voc_source3_percent": 58.08271620046267,
+      "voc_target4_percent": 27.071178929634428,
+      "train_hours": 13.246905062267453
+    },
+    {
+      "experiment": "A",
+      "selected_epoch": 27,
+      "best_val_loss": 4.619939925682605,
+      "voc_avg7_percent": 39.78222952627224,
+      "voc_source3_percent": 56.896160708185484,
+      "voc_target4_percent": 26.946781139837306,
+      "train_hours": 17.439304907517506
+    },
+    {
+      "experiment": "B",
+      "selected_epoch": 27,
+      "best_val_loss": 4.609882794432903,
+      "voc_avg7_percent": 40.97546122957396,
+      "voc_source3_percent": 59.088982784518215,
+      "voc_target4_percent": 27.390320063365753,
+      "train_hours": 12.758810874545533
+    },
+    {
+      "experiment": "C",
+      "selected_epoch": 29,
+      "best_val_loss": 4.60016919260648,
+      "voc_avg7_percent": 39.85616650008152,
+      "voc_source3_percent": 56.673407484092984,
+      "voc_target4_percent": 27.243235762072914,
+      "train_hours": 13.559501846016177
+    },
+    {
+      "experiment": "D",
+      "selected_epoch": 28,
+      "best_val_loss": 4.611809550817289,
+      "voc_avg7_percent": 40.6404596025278,
+      "voc_source3_percent": 58.309098647146804,
+      "voc_target4_percent": 27.38898031906354,
+      "train_hours": 12.233839781176195
+    }
+  ],
+  "timing": [
+    {
+      "experiment": "Stage2",
+      "epochs": 100,
+      "steps": 106200,
+      "all_epochs_full_images": true,
+      "training_wall_s": 47688.85822416283,
+      "batch_s": 34077.53591752052,
+      "val_loss_s": 2031.5561482906342,
+      "other_in_epoch_s": 11487.026699543,
+      "wall_minus_epoch_sum_s": 92.73945880867541,
+      "mean_train_step_s": 0.32088075251902565,
+      "min_epoch_batch_s": 298.2017436027527,
+      "median_epoch_batch_s": 323.0605707168579,
+      "max_epoch_batch_s": 571.838751077652
+    },
+    {
+      "experiment": "A",
+      "epochs": 100,
+      "steps": 106200,
+      "all_epochs_full_images": true,
+      "training_wall_s": 62781.49766706303,
+      "batch_s": 51827.2862765789,
+      "val_loss_s": 2450.7785539627075,
+      "other_in_epoch_s": 8474.740717172623,
+      "wall_minus_epoch_sum_s": 28.692119348794222,
+      "mean_train_step_s": 0.48801587831053583,
+      "min_epoch_batch_s": 306.21931409835815,
+      "median_epoch_batch_s": 440.99599504470825,
+      "max_epoch_batch_s": 1562.5380890369415
+    },
+    {
+      "experiment": "B",
+      "epochs": 100,
+      "steps": 106200,
+      "all_epochs_full_images": true,
+      "training_wall_s": 45931.71914836392,
+      "batch_s": 35182.486498355865,
+      "val_loss_s": 3130.3011152744293,
+      "other_in_epoch_s": 7588.297098398209,
+      "wall_minus_epoch_sum_s": 30.634436335414648,
+      "mean_train_step_s": 0.3312851836003377,
+      "min_epoch_batch_s": 305.256888628006,
+      "median_epoch_batch_s": 349.4613058567047,
+      "max_epoch_batch_s": 470.53521513938904
+    },
+    {
+      "experiment": "C",
+      "epochs": 100,
+      "steps": 106200,
+      "all_epochs_full_images": true,
+      "training_wall_s": 48814.20664565824,
+      "batch_s": 36272.87706899643,
+      "val_loss_s": 2535.801215648651,
+      "other_in_epoch_s": 7991.14418888092,
+      "wall_minus_epoch_sum_s": 2014.3841721322387,
+      "mean_train_step_s": 0.3415525147739777,
+      "min_epoch_batch_s": 296.85319685935974,
+      "median_epoch_batch_s": 369.75000512599945,
+      "max_epoch_batch_s": 460.36703276634216
+    },
+    {
+      "experiment": "D",
+      "epochs": 100,
+      "steps": 106200,
+      "all_epochs_full_images": true,
+      "training_wall_s": 44041.8232122343,
+      "batch_s": 32889.56708073616,
+      "val_loss_s": 2379.988566160202,
+      "other_in_epoch_s": 6797.7372505664825,
+      "wall_minus_epoch_sum_s": 1974.5303147714585,
+      "mean_train_step_s": 0.30969460528000153,
+      "min_epoch_batch_s": 301.4084086418152,
+      "median_epoch_batch_s": 328.79002845287323,
+      "max_epoch_batch_s": 473.0477170944214
+    }
+  ]
+}

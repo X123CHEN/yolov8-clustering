@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "anchor": "selected028",
+  "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/C08_online_background_style/best_training_state.pt",
+  "source_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/source_snapshot",
+  "images": 96,
+  "batches": 8,
+  "global_step": 29736,
+  "grl_coeff": 0.8853516482022625,
+  "adversarial_weight": 0.029158658325890714,
+  "optimizer_updates": 0,
+  "source_only": true,
+  "unseen_used": false,
+  "mode": "paired Student/image head eval; fixed source cohort; no augmentation; feature-leaf gradients",
+  "torch": "2.1.1+cu121",
+  "numpy": "1.26.4",
+  "gpu": "1",
+  "limitations": "instantaneous feature-space projection, not parameter-gradient or historical augmented training causality"
+}

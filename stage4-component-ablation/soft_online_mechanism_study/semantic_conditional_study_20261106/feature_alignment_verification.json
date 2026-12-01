@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "models": [
+    "T02",
+    "M04",
+    "T05",
+    "T25"
+  ],
+  "images": 12742,
+  "identical_rois": 27475,
+  "split_disjoint": true
+}

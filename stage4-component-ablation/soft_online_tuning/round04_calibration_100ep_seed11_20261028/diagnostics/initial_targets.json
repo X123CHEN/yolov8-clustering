@@ -1,0 +1,16 @@
+{
+  "0.5": {
+    "temperature": 111.03002952565828,
+    "mean_max_probability": 0.8355510949546889,
+    "mean_entropy": 0.37361011415838136,
+    "source_images": 12742,
+    "median_margin_over_temperature": 2.0
+  },
+  "0.625": {
+    "temperature": 138.78753690707285,
+    "mean_max_probability": 0.8014021540821473,
+    "mean_entropy": 0.4356952796120286,
+    "source_images": 12742,
+    "median_margin_over_temperature": 1.6
+  }
+}

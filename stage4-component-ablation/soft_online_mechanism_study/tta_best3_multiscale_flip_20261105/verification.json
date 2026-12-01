@@ -1,0 +1,158 @@
+{
+  "passed": true,
+  "flip_inverse": true,
+  "mixed_view_classwise_nms": true,
+  "single_view_equivalence": true,
+  "historical_predictions_match_atol": 0.01,
+  "models": 3,
+  "domains_each": 7,
+  "checks": [
+    {
+      "experiment": "T02_soft_fixed_adv2",
+      "domain": "Japan",
+      "image": "Japan_000319",
+      "single_detections": 20,
+      "tta_detections": 38
+    },
+    {
+      "experiment": "T02_soft_fixed_adv2",
+      "domain": "India",
+      "image": "India_006519",
+      "single_detections": 71,
+      "tta_detections": 146
+    },
+    {
+      "experiment": "T02_soft_fixed_adv2",
+      "domain": "United_States",
+      "image": "United_States_000945",
+      "single_detections": 18,
+      "tta_detections": 42
+    },
+    {
+      "experiment": "T02_soft_fixed_adv2",
+      "domain": "Norway",
+      "image": "Norway_000000",
+      "single_detections": 16,
+      "tta_detections": 29
+    },
+    {
+      "experiment": "T02_soft_fixed_adv2",
+      "domain": "new_Czech",
+      "image": "Czech_000006",
+      "single_detections": 21,
+      "tta_detections": 68
+    },
+    {
+      "experiment": "T02_soft_fixed_adv2",
+      "domain": "new_China_Drone",
+      "image": "China_Drone_000000",
+      "single_detections": 7,
+      "tta_detections": 17
+    },
+    {
+      "experiment": "T02_soft_fixed_adv2",
+      "domain": "new_China_MotorBike",
+      "image": "China_MotorBike_000000",
+      "single_detections": 39,
+      "tta_detections": 66
+    },
+    {
+      "experiment": "T25_hard_online_ema_warm20",
+      "domain": "Japan",
+      "image": "Japan_000319",
+      "single_detections": 16,
+      "tta_detections": 33
+    },
+    {
+      "experiment": "T25_hard_online_ema_warm20",
+      "domain": "India",
+      "image": "India_006519",
+      "single_detections": 71,
+      "tta_detections": 136
+    },
+    {
+      "experiment": "T25_hard_online_ema_warm20",
+      "domain": "United_States",
+      "image": "United_States_000945",
+      "single_detections": 16,
+      "tta_detections": 37
+    },
+    {
+      "experiment": "T25_hard_online_ema_warm20",
+      "domain": "Norway",
+      "image": "Norway_000000",
+      "single_detections": 14,
+      "tta_detections": 26
+    },
+    {
+      "experiment": "T25_hard_online_ema_warm20",
+      "domain": "new_Czech",
+      "image": "Czech_000006",
+      "single_detections": 13,
+      "tta_detections": 41
+    },
+    {
+      "experiment": "T25_hard_online_ema_warm20",
+      "domain": "new_China_Drone",
+      "image": "China_Drone_000000",
+      "single_detections": 5,
+      "tta_detections": 16
+    },
+    {
+      "experiment": "T25_hard_online_ema_warm20",
+      "domain": "new_China_MotorBike",
+      "image": "China_MotorBike_000000",
+      "single_detections": 30,
+      "tta_detections": 64
+    },
+    {
+      "experiment": "T19_soft_online_dynamic_target050",
+      "domain": "Japan",
+      "image": "Japan_000319",
+      "single_detections": 22,
+      "tta_detections": 36
+    },
+    {
+      "experiment": "T19_soft_online_dynamic_target050",
+      "domain": "India",
+      "image": "India_006519",
+      "single_detections": 72,
+      "tta_detections": 153
+    },
+    {
+      "experiment": "T19_soft_online_dynamic_target050",
+      "domain": "United_States",
+      "image": "United_States_000945",
+      "single_detections": 19,
+      "tta_detections": 40
+    },
+    {
+      "experiment": "T19_soft_online_dynamic_target050",
+      "domain": "Norway",
+      "image": "Norway_000000",
+      "single_detections": 15,
+      "tta_detections": 29
+    },
+    {
+      "experiment": "T19_soft_online_dynamic_target050",
+      "domain": "new_Czech",
+      "image": "Czech_000006",
+      "single_detections": 21,
+      "tta_detections": 67
+    },
+    {
+      "experiment": "T19_soft_online_dynamic_target050",
+      "domain": "new_China_Drone",
+      "image": "China_Drone_000000",
+      "single_detections": 6,
+      "tta_detections": 16
+    },
+    {
+      "experiment": "T19_soft_online_dynamic_target050",
+      "domain": "new_China_MotorBike",
+      "image": "China_MotorBike_000000",
+      "single_detections": 40,
+      "tta_detections": 68
+    }
+  ]
+}

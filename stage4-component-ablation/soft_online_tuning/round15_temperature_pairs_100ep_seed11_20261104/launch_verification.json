@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-04T10:50:28.611250+08:00",
+  "jobs": {
+    "T35_soft_fixed_adv2_tau0375": {
+      "gpu": 0,
+      "training_pid": 1000520,
+      "actual_config_matches_plan": true,
+      "initial_temperature": 83.27252214424371,
+      "initial_cache_verified": true,
+      "first_batch": {
+        "epoch": 1,
+        "step": 1,
+        "detection": 1880.397705078125,
+        "adversarial": 0.6846953630447388,
+        "triplet": 2.2701950073242188,
+        "critic": 0.6846953630447388,
+        "valid_triplet_anchors": 140,
+        "gradient_norm": 10481.0166015625,
+        "grl_coeff": 0.0,
+        "alpha_domain": 0.029158658325890714,
+        "domain_valid_samples": 12,
+        "domain_supervision_ratio": 1.0,
+        "total": 1881.0987548828125
+      },
+      "direct_control": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/T02_soft_fixed_adv2",
+      "actual_differences": {
+        "temperature_multiplier": [
+          0.5,
+          0.375
+        ],
+        "experiment": [
+          "T02_soft_fixed_adv2",
+          "T35_soft_fixed_adv2_tau0375"
+        ],
+        "online_feature_model": [
+          null,
+          "student"
+        ],
+        "online_target_update_rate": [
+          null,
+          1.0
+        ],
+        "temperature": [
+          111.03002952565828,
+          83.27252214424371
+        ],
+        "cuda_visible_devices": [
+          "5",
+          "0"
+        ]
+      },
+      "inactive_online_fields": [
+        "online_feature_model",
+        "online_target_update_rate"
+      ]
+    },
+    "T36_soft_online_target050_tau0375": {
+      "gpu": 1,
+      "training_pid": 1000521,
+      "actual_config_matches_plan": true,
+      "initial_temperature": 83.27252214424371,
+      "initial_cache_verified": true,
+      "first_batch": {
+        "epoch": 1,
+        "step": 1,
+        "detection": 1880.397705078125,
+        "adversarial": 0.6846953630447388,
+        "triplet": 2.2701950073242188,
+        "critic": 0.6846953630447388,
+        "valid_triplet_anchors": 140,
+        "gradient_norm": 10481.0166015625,
+        "grl_coeff": 0.0,
+        "alpha_domain": 0.029158658325890714,
+        "domain_valid_samples": 12,
+        "domain_supervision_ratio": 1.0,
+        "total": 1881.0987548828125
+      },
+      "direct_control": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/T19_soft_online_dynamic_target050",
+      "actual_differences": {
+        "temperature_multiplier": [
+          0.5,
+          0.375
+        ],
+        "experiment": [
+          "T19_soft_online_dynamic_target050",
+          "T36_soft_online_target050_tau0375"
+        ],
+        "temperature": [
+          111.03002952565828,
+          83.27252214424371
+        ],
+        "cuda_visible_devices": [
+          "0",
+          "1"
+        ]
+      },
+      "inactive_online_fields": []
+    },
+    "T37_soft_online_target050_tau0625": {
+      "gpu": 6,
+      "training_pid": 1000522,
+      "actual_config_matches_plan": true,
+      "initial_temperature": 138.78753690707285,
+      "initial_cache_verified": true,
+      "first_batch": {
+        "epoch": 1,
+        "step": 1,
+        "detection": 1880.397705078125,
+        "adversarial": 0.6761918067932129,
+        "triplet": 2.2701950073242188,
+        "critic": 0.6761918067932129,
+        "valid_triplet_anchors": 140,
+        "gradient_norm": 10481.0166015625,
+        "grl_coeff": 0.0,
+        "alpha_domain": 0.029158658325890714,
+        "domain_valid_samples": 12,
+        "domain_supervision_ratio": 1.0,
+        "total": 1881.0985107421875
+      },
+      "direct_control": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round09_target_strength_100ep_seed11_20261101/T19_soft_online_dynamic_target050",
+      "actual_differences": {
+        "temperature_multiplier": [
+          0.5,
+          0.625
+        ],
+        "experiment": [
+          "T19_soft_online_dynamic_target050",
+          "T37_soft_online_target050_tau0625"
+        ],
+        "temperature": [
+          111.03002952565828,
+          138.78753690707285
+        ],
+        "cuda_visible_devices": [
+          "0",
+          "6"
+        ]
+      },
+      "inactive_online_fields": []
+    }
+  }
+}

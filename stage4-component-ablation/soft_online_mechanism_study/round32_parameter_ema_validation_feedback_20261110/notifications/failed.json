@@ -1,0 +1,6 @@
+{
+  "returncode": 0,
+  "stdout": "Queued message 01a1c617-dcdf-7ef3-8887-c3a0a3013485 for thread 01a1a5e5-e65f-7770-97c1-ea9bfc15230b.\n",
+  "stderr": "",
+  "message": "潜在域参数反馈源诊断后台通知。批次目录：/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110。先读项目AGENTS.md、本批实验计划.md及源语义研究自动接续执行约定。参数反馈源诊断中断：source parameter feedback failed: ['C08', 'C10']; see logs。保留完成分组和已有产物，仅修复实际缺失步骤。 用户授权自主接续，仅用启动前确认空闲的0/1/4/5，不抢占。保持100轮seed11、最低源验证检测loss选检测EMA、标准单视图七域；禁止补选未见AP，不扩无依据系数/日程/频次网格，FAB保持。等待期间不轮询模型。"
+}

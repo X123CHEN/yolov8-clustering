@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "reference_loss_and_gradient_parity": true,
+  "fab_two_step_student_ema_discriminator_exact": true,
+  "switches": [
+    "none",
+    "triplet",
+    "supcon"
+  ],
+  "supcon_real_backward": true,
+  "config_only_alignment_changed": true
+}

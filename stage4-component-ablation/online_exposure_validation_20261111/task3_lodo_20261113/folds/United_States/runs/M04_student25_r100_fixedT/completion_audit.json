@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "fold": "United_States",
+  "method": "Online",
+  "complete_epoch_states": 100,
+  "heldout_excluded": true,
+  "selection_source_only": true,
+  "primary_protocol": "A",
+  "results": [
+    {
+      "fold": "United_States",
+      "method": "Online",
+      "protocol": "A",
+      "start_epoch": "1",
+      "selected_epoch": 21,
+      "source_val_loss": 5.016174484499924,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/epochs/epoch_021.pt",
+      "center_refits_exposed": "0",
+      "target_updates_exposed": "0",
+      "time_matched_fixed": "False",
+      "heldout_AP_used": "False",
+      "heldout_AP50": 0.5306589384565302,
+      "training_country_mean": 0.5510758342429063,
+      "all7": 0.3760893309466009
+    },
+    {
+      "fold": "United_States",
+      "method": "Online",
+      "protocol": "B",
+      "start_epoch": "55",
+      "selected_epoch": 55,
+      "source_val_loss": 5.228277907097082,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/epochs/epoch_055.pt",
+      "center_refits_exposed": "3",
+      "target_updates_exposed": "3",
+      "time_matched_fixed": "False",
+      "heldout_AP_used": "False",
+      "heldout_AP50": 0.4465573654697115,
+      "training_country_mean": 0.536156337165717,
+      "all7": 0.3493848347656527
+    },
+    {
+      "fold": "United_States",
+      "method": "Online",
+      "protocol": "epoch100",
+      "start_epoch": "100",
+      "selected_epoch": 100,
+      "source_val_loss": 5.735087233481647,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/M04_student25_r100_fixedT/epochs/epoch_100.pt",
+      "center_refits_exposed": "8",
+      "target_updates_exposed": "8",
+      "time_matched_fixed": "False",
+      "heldout_AP_used": "False",
+      "heldout_AP50": 0.4337139706356722,
+      "training_country_mean": 0.4858176835621463,
+      "all7": 0.31405993158325746
+    }
+  ],
+  "actual_mature_start": 55,
+  "queue_changed": false,
+  "new_GPU_jobs": 0
+}

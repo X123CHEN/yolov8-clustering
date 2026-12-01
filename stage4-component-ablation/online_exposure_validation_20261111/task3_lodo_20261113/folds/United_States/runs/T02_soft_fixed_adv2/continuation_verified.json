@@ -1,0 +1,10 @@
+{
+  "controller_pid": 4041572,
+  "controller_running": true,
+  "active_jobs": [
+    "United_States/Online locked epoch55 evaluation; epoch100 evaluation follows"
+  ],
+  "all_training_complete": true,
+  "queue_changed": false,
+  "new_GPU_jobs_by_audit": 0
+}

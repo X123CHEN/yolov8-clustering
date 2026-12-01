@@ -1,0 +1,6 @@
+{
+  "returncode": 0,
+  "stdout": "Queued message 01a1c5e8-ca19-7701-877c-e3fc52ec09ce for thread 01a1a5e5-e65f-7770-97c1-ea9bfc15230b.\n",
+  "stderr": "",
+  "message": "潜在域骨干归一化源诊断后台通知。批次目录：/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round30_backbone_BN_style_drift_20261110。先读项目AGENTS.md、本批实验计划.md及源语义研究自动接续执行约定。C10固定中心26→27轮骨干权重/BN运行统计交叉提取完成，实际两组缓存已复用，未改正式训练。核验诊断结果.md、case_summary.csv、geometry_and_targets.csv和paired_association_changes.csv，结合round28同28轮源探针与round29语义轨迹，区分权重/运行统计及交互。只有源结果支持才登记参考归一化等单项机制，不直接把country代理变化当检测收益或启用Teacher；先查已有任务避免重复。 用户授权自主接续，GPU仅用启动前确认空闲的0/1/4/5，不抢占。保持100轮seed11、最低源验证检测loss选检测EMA、标准单视图七域；禁止补选未见AP，不扩无依据日程/频次网格，FAB保持。等待期间不轮询模型。"
+}

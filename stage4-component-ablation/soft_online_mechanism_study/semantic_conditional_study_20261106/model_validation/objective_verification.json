@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "target_detached": true,
+  "grl_exact_sign_reversal": true,
+  "per_image_reduction": true,
+  "explicit_class_condition": true,
+  "empty_roi_zero_gradient": true,
+  "head_parameters": 66434
+}

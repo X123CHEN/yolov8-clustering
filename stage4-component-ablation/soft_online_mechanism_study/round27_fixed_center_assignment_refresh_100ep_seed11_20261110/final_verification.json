@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "epochs": 100,
+  "selected_epoch": 26,
+  "selected_ema_verified": true,
+  "images": 9433,
+  "domains": 7,
+  "source_probes_complete": true,
+  "initial_targets_and_FAB_groups_preserved": true,
+  "S0_T0_preserved": true,
+  "direct_control": "C08",
+  "single_change": "assignment updates between unchanged center-fit dates; source original background, fixed S0/T0",
+  "success": false
+}

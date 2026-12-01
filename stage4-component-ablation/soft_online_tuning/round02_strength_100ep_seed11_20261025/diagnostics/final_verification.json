@@ -1,0 +1,18 @@
+{
+  "T05_hard_fixed_adv2": {
+    "complete_100_epochs": true,
+    "source_loss_selects_ema": true,
+    "standard_9433_image_evaluation": true,
+    "selected_epoch": 29,
+    "all7_voc_map50": 0.4018551367316392,
+    "assignment_mode": "hard"
+  },
+  "T06_soft_fixed_adv3": {
+    "complete_100_epochs": true,
+    "source_loss_selects_ema": true,
+    "standard_9433_image_evaluation": true,
+    "selected_epoch": 27,
+    "all7_voc_map50": 0.4054982371315308,
+    "assignment_mode": "soft"
+  }
+}

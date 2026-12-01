@@ -1,0 +1,12 @@
+{
+  "controller_pid": 3312058,
+  "controller_running": true,
+  "active_jobs": {
+    "GPU0": "T25 epoch50 selected-checkpoint evaluation",
+    "GPU1": "M01 training",
+    "GPU4": "T19 training",
+    "GPU5": "T29 training"
+  },
+  "queue_changed": false,
+  "new_GPU_jobs_by_audit": 0
+}

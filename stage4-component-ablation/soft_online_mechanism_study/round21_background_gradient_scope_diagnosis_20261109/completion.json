@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "source_only": true,
+  "anchors": 2,
+  "images_per_anchor": 96,
+  "optimizer_updates": 0,
+  "supports_foreground_gradient_removal": false,
+  "next": "round22 paired source image-head adaptation",
+  "unseen_used": false
+}

@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "detached_pre_step": {
+    "detached_features_unchanged": true,
+    "no_student_or_target_gradient": true,
+    "head_parameters_changed": true,
+    "gradients_cleared_before_main_backward": true
+  },
+  "zero_weight_three_steps_bitwise_equal_C01": true,
+  "matched_groups": [
+    "model",
+    "ema",
+    "optimizer",
+    "discriminators",
+    "critic_optimizers",
+    "conditional_head",
+    "conditional_optimizer",
+    "torch_rng",
+    "cuda_rng",
+    "numpy_rng",
+    "python_rng",
+    "latent_domain",
+    "global_step"
+  ],
+  "initial_student_matches_C01": true,
+  "initial_targets_match_C01": true,
+  "student_updates": 3,
+  "conditional_head_updates": 6,
+  "extra_head_steps": 3,
+  "finite_nonzero_roi_gradients": true,
+  "changed_source_files": [
+    "component_config.py",
+    "new_experiments/component_ablation/training.py"
+  ],
+  "torch": "2.1.1+cu121",
+  "numpy": "1.26.4",
+  "python": "3.10.20"
+}

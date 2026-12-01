@@ -1,0 +1,27 @@
+{
+  "job": "s2_latent_kway_unique",
+  "experiment": "04_latent_kway_unique",
+  "project": "/data4/czh/yolov8-cluster/yolov8-hard-clustering",
+  "reference_suite": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage2-k-way/kway_comparison_100ep_seed11_20261015",
+  "reference_run": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage2-k-way/kway_comparison_100ep_seed11_20261015/04_latent_kway_unique",
+  "reference_evaluation": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage2-k-way/kway_comparison_100ep_seed11_20261015/04_latent_kway_unique/testing",
+  "source_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/historical-replays/original_backend_100ep_seed11_20261020_111534/s2_latent_kway_unique/source_snapshot",
+  "evaluation_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/historical-replays/original_backend_100ep_seed11_20261020_111534/s2_latent_kway_unique/source_snapshot",
+  "training_file": null,
+  "training_module": "new_experiments.kway_domain.training",
+  "gpu": 3,
+  "python": "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+  "epochs": 100,
+  "seed": 11,
+  "batch_size": 12,
+  "num_workers": 8,
+  "alpha_domain": 0.014579329162945357,
+  "screen": "history_s2_latent_kway_unique_20261020_111534",
+  "backend": {
+    "deterministic_algorithms": false,
+    "cudnn_benchmark": true,
+    "cudnn_deterministic": true,
+    "cublas_workspace_config": null
+  },
+  "restoration_limitations": []
+}

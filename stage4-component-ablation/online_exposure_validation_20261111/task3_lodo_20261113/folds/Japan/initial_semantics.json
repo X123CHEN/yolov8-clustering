@@ -1,0 +1,33 @@
+{
+  "NMI_country_cluster": 0.0006331441804846693,
+  "counts": [
+    {
+      "country": "India",
+      "cluster": 0,
+      "images": 1373,
+      "fraction_within_country": 0.5325833979829325,
+      "fraction_within_cluster": 0.41543116490166415
+    },
+    {
+      "country": "India",
+      "cluster": 1,
+      "images": 1205,
+      "fraction_within_country": 0.4674166020170675,
+      "fraction_within_cluster": 0.3865896695540584
+    },
+    {
+      "country": "United_States",
+      "cluster": 0,
+      "images": 1932,
+      "fraction_within_country": 0.5026014568158168,
+      "fraction_within_cluster": 0.5845688350983359
+    },
+    {
+      "country": "United_States",
+      "cluster": 1,
+      "images": 1912,
+      "fraction_within_country": 0.49739854318418314,
+      "fraction_within_cluster": 0.6134103304459416
+    }
+  ]
+}

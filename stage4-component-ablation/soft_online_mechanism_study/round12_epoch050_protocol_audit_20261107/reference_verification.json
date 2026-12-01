@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "completed_reference": "C01 fixed first 50 epochs",
+  "refresh_rows_match_prior_summary": true,
+  "selected_trajectory_107_probes_exact_match": true,
+  "source_only": true,
+  "gpu_used": false,
+  "current_candidates_at50_not_yet_audited": true
+}

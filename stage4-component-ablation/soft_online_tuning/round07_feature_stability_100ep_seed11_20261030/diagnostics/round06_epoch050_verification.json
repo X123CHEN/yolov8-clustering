@@ -1,0 +1,123 @@
+{
+  "recorded_at": "2026-10-30T08:17:52.249235+08:00",
+  "passed": true,
+  "scope": "first_50_completed_epochs_and_refresh_at_50_for_epoch51",
+  "fixed_parity_first20": true,
+  "runs": {
+    "T13": {
+      "epochs_verified": 50,
+      "best_epoch_first50": 28,
+      "best_val_loss_first50": 4.611985846979534,
+      "epoch50_val_loss": 4.73420701134744,
+      "epoch50_domain_det_gradient_ratio_percent": 0.05252086688500275,
+      "target_cache_used_at_epoch50": 40,
+      "refreshes": [
+        {
+          "completed_epochs": 20,
+          "effective_from_training_epoch": 21,
+          "temperature": 203.82167861514068,
+          "raw_mean_l1_drift": 0.13157495856285095,
+          "applied_mean_l1_drift": 0.13157495856285095,
+          "applied_to_raw_drift_ratio": 1.0,
+          "applied_mean_max_probability": 0.8353073596954346,
+          "raw_mean_max_probability": 0.8353073596954346,
+          "soft_hard_disagreement_rate": 0.0
+        },
+        {
+          "completed_epochs": 30,
+          "effective_from_training_epoch": 31,
+          "temperature": 182.26238188466448,
+          "raw_mean_l1_drift": 0.03213013336062431,
+          "applied_mean_l1_drift": 0.03213013336062431,
+          "applied_to_raw_drift_ratio": 1.0,
+          "applied_mean_max_probability": 0.8358190059661865,
+          "raw_mean_max_probability": 0.8358190059661865,
+          "soft_hard_disagreement_rate": 0.0
+        },
+        {
+          "completed_epochs": 40,
+          "effective_from_training_epoch": 41,
+          "temperature": 205.31177639038947,
+          "raw_mean_l1_drift": 0.06822569668292999,
+          "applied_mean_l1_drift": 0.06822569668292999,
+          "applied_to_raw_drift_ratio": 1.0,
+          "applied_mean_max_probability": 0.8363152742385864,
+          "raw_mean_max_probability": 0.8363152742385864,
+          "soft_hard_disagreement_rate": 0.0
+        },
+        {
+          "completed_epochs": 50,
+          "effective_from_training_epoch": 51,
+          "temperature": 178.5832835929918,
+          "raw_mean_l1_drift": 0.20096896588802338,
+          "applied_mean_l1_drift": 0.20096896588802338,
+          "applied_to_raw_drift_ratio": 1.0,
+          "applied_mean_max_probability": 0.8381769061088562,
+          "raw_mean_max_probability": 0.8381769061088562,
+          "soft_hard_disagreement_rate": 0.0
+        }
+      ],
+      "online_updates_before_selected": [
+        20
+      ]
+    },
+    "T14": {
+      "epochs_verified": 50,
+      "best_epoch_first50": 26,
+      "best_val_loss_first50": 4.611486766206559,
+      "epoch50_val_loss": 4.733349496395744,
+      "epoch50_domain_det_gradient_ratio_percent": 0.09674925859940237,
+      "target_cache_used_at_epoch50": 40,
+      "refreshes": [
+        {
+          "completed_epochs": 20,
+          "effective_from_training_epoch": 21,
+          "temperature": 111.03002952565828,
+          "raw_mean_l1_drift": 0.20927684009075165,
+          "applied_mean_l1_drift": 0.05231921002268791,
+          "applied_to_raw_drift_ratio": 0.25,
+          "applied_mean_max_probability": 0.8496005535125732,
+          "raw_mean_max_probability": 0.910984456539154,
+          "soft_hard_disagreement_rate": 0.04693140794223827
+        },
+        {
+          "completed_epochs": 30,
+          "effective_from_training_epoch": 31,
+          "temperature": 111.03002952565828,
+          "raw_mean_l1_drift": 0.14881040155887604,
+          "applied_mean_l1_drift": 0.03720260038971901,
+          "applied_to_raw_drift_ratio": 0.25,
+          "applied_mean_max_probability": 0.8603920340538025,
+          "raw_mean_max_probability": 0.9012598395347595,
+          "soft_hard_disagreement_rate": 0.03178464919164966
+        },
+        {
+          "completed_epochs": 40,
+          "effective_from_training_epoch": 41,
+          "temperature": 111.03002952565828,
+          "raw_mean_l1_drift": 0.13159038126468658,
+          "applied_mean_l1_drift": 0.032897595316171646,
+          "applied_to_raw_drift_ratio": 0.25,
+          "applied_mean_max_probability": 0.8669587969779968,
+          "raw_mean_max_probability": 0.8966500759124756,
+          "soft_hard_disagreement_rate": 0.038769423952283784
+        },
+        {
+          "completed_epochs": 50,
+          "effective_from_training_epoch": 51,
+          "temperature": 111.03002952565828,
+          "raw_mean_l1_drift": 0.059098102152347565,
+          "applied_mean_l1_drift": 0.014774526469409466,
+          "applied_to_raw_drift_ratio": 0.2500000157589253,
+          "applied_mean_max_probability": 0.8695967793464661,
+          "raw_mean_max_probability": 0.8792347311973572,
+          "soft_hard_disagreement_rate": 0.016088526134044892
+        }
+      ],
+      "online_updates_before_selected": [
+        20
+      ]
+    }
+  },
+  "training_configuration_changed": false
+}

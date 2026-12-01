@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "seed": 11,
+  "retained_schedule_epochs": 100,
+  "steps_per_run": 3,
+  "modes": {
+    "00_detector_only": {
+      "passed": true,
+      "gpu": 0,
+      "identical_initial_student": true,
+      "detection_gradient": true,
+      "triplet_enabled": false,
+      "head_count": 0,
+      "experts": 0,
+      "peak_memory_gib": 5.766664505004883,
+      "historical_three_step_state_exact": true
+    },
+    "01_latent_multi_unique": {
+      "passed": true,
+      "gpu": 1,
+      "identical_initial_student": true,
+      "detection_gradient": true,
+      "triplet_enabled": true,
+      "head_count": 2,
+      "experts": 2,
+      "peak_memory_gib": 5.954606533050537,
+      "historical_three_step_state_exact": true
+    },
+    "02_latent_kway_hard": {
+      "passed": true,
+      "gpu": 4,
+      "identical_initial_student": true,
+      "detection_gradient": true,
+      "triplet_enabled": true,
+      "head_count": 1,
+      "experts": 0,
+      "peak_memory_gib": 5.8460187911987305,
+      "historical_three_step_state_exact": true
+    },
+    "03_latent_kway_soft_fixed": {
+      "passed": true,
+      "gpu": 5,
+      "identical_initial_student": true,
+      "detection_gradient": true,
+      "triplet_enabled": true,
+      "head_count": 1,
+      "experts": 0,
+      "peak_memory_gib": 5.846019744873047,
+      "historical_three_step_state_exact": true
+    }
+  },
+  "pure_detection_verified": true,
+  "four_initial_students_exact": true,
+  "historical_three_step_parity_all_four": true,
+  "shared_detection_fab_and_evaluation_sources_identical": true,
+  "standard_confidence_verified": true,
+  "soft_fixed_cache_verified": true
+}

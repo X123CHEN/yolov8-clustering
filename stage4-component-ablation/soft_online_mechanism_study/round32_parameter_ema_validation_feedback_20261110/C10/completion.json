@@ -1,0 +1,56 @@
+{
+  "complete": true,
+  "case": "C10",
+  "epoch": 28,
+  "source_only": true,
+  "validation_images": 1592,
+  "training_probe_images": 96,
+  "training_probe_batches": 8,
+  "optimizer_updates": 0,
+  "formal_weights_modified": false,
+  "unseen_used": false,
+  "coefficient": 0.8853516482022625,
+  "weights": {
+    "detection_weight": 1.0,
+    "triplet_weight": 0.3,
+    "adversarial_weight": 0.029158658325890714
+  },
+  "saved_optimizer_groups": [
+    {
+      "lr": 0.0015803696360498134,
+      "momentum": 0.937,
+      "dampening": 0,
+      "weight_decay": 0,
+      "nesterov": true,
+      "maximize": false,
+      "foreach": null,
+      "differentiable": false
+    },
+    {
+      "weight_decay": 0.0005,
+      "lr": 0.0015803696360498134,
+      "momentum": 0.937,
+      "dampening": 0,
+      "nesterov": true,
+      "maximize": false,
+      "foreach": null,
+      "differentiable": false
+    },
+    {
+      "lr": 0.0015803696360498134,
+      "momentum": 0.937,
+      "dampening": 0,
+      "weight_decay": 0,
+      "nesterov": true,
+      "maximize": false,
+      "foreach": null,
+      "differentiable": false
+    }
+  ],
+  "ema_updates": 29736,
+  "next_ema_decay": 0.9998996511416968,
+  "BN_mode": "EMA eval; Student/head train with buffer restoration per batch",
+  "torch": "2.1.1+cu121",
+  "numpy": "1.26.4",
+  "gpu": "4"
+}

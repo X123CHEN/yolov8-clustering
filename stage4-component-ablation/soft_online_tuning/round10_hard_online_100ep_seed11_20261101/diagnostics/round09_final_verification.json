@@ -1,0 +1,97 @@
+{
+  "verified_at": "2026-11-01T22:32:34.572845+08:00",
+  "standard_protocol_matches": true,
+  "runs": {
+    "T19_soft_online_dynamic_target050": {
+      "epochs_completed": 100,
+      "images_tested": 9433,
+      "selected_epoch": 28,
+      "updates_before_selected": [
+        25
+      ],
+      "selected_checkpoint_has_online_effect": true,
+      "all7_voc_map50": 0.4085674397192091,
+      "goal_reached": false,
+      "target_update_rate": 0.5,
+      "adversarial_weight": 0.029158658325890714,
+      "standard_protocol_matches": true
+    },
+    "T20_soft_online_dynamic_target075": {
+      "epochs_completed": 100,
+      "images_tested": 9433,
+      "selected_epoch": 27,
+      "updates_before_selected": [
+        25
+      ],
+      "selected_checkpoint_has_online_effect": true,
+      "all7_voc_map50": 0.4077922976328453,
+      "goal_reached": false,
+      "target_update_rate": 0.75,
+      "adversarial_weight": 0.029158658325890714,
+      "standard_protocol_matches": true
+    },
+    "T21_soft_online_dynamic_adv15": {
+      "epochs_completed": 100,
+      "images_tested": 9433,
+      "selected_epoch": 29,
+      "updates_before_selected": [
+        25
+      ],
+      "selected_checkpoint_has_online_effect": true,
+      "all7_voc_map50": 0.4065936426979392,
+      "goal_reached": false,
+      "target_update_rate": 1.0,
+      "adversarial_weight": 0.021868993744418037,
+      "standard_protocol_matches": true
+    },
+    "T22_soft_online_dynamic_adv25": {
+      "epochs_completed": 100,
+      "images_tested": 9433,
+      "selected_epoch": 25,
+      "updates_before_selected": [],
+      "selected_checkpoint_has_online_effect": false,
+      "all7_voc_map50": 0.40394666806776414,
+      "goal_reached": false,
+      "target_update_rate": 1.0,
+      "adversarial_weight": 0.03644832290736339,
+      "standard_protocol_matches": true
+    }
+  },
+  "paired_differences_pp": {
+    "T19-T15": {
+      "all7": 0.1381112335321122,
+      "target4": -0.12188634187869085,
+      "source3": 0.4847746674132014
+    },
+    "T19-T02": {
+      "all7": -0.10158244407227346,
+      "target4": 0.05244523620913655,
+      "source3": -0.30695268444750345
+    },
+    "T20-T15": {
+      "all7": 0.060597024895731044,
+      "target4": 0.1322826835566948,
+      "source3": -0.03498385331887066
+    },
+    "T20-T02": {
+      "all7": -0.1790966527086546,
+      "target4": 0.3066142616445222,
+      "source3": -0.8267112051795755
+    },
+    "T21-T15": {
+      "all7": -0.059268468594880774,
+      "target4": 0.13217570437206727,
+      "source3": -0.3145273658841541
+    },
+    "T21-T07": {
+      "all7": 0.05334204214949012,
+      "target4": 0.04592258438390617,
+      "source3": 0.0632346525035743
+    },
+    "T22-T08": {
+      "all7": 0.0,
+      "target4": 0.0,
+      "source3": 0.0
+    }
+  }
+}

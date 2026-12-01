@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "actual_config_matches": true,
+  "initial_target_equal": true,
+  "finite_gradient_records": 1,
+  "feature_source": "detection_ema_student",
+  "temperature": 111.03002952565828,
+  "target_rate": 1.0
+}

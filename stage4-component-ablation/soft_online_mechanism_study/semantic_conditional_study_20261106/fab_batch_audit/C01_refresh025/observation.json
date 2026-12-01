@@ -1,0 +1,17 @@
+{
+  "status": "partial_training_observation",
+  "source": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/C01_online_class_conditional/refresh_snapshots/epoch_026_first_batch_triplets.json",
+  "refresh_epoch": 25,
+  "training_epoch": 26,
+  "images": 12,
+  "rois": 27,
+  "layers": [
+    "feat2",
+    "feat3"
+  ],
+  "rows": 20,
+  "same_forward": true,
+  "gradient_conflict_measured": false,
+  "training_changed": false,
+  "scope": "first batch after first refresh only; not complete C01 result"
+}

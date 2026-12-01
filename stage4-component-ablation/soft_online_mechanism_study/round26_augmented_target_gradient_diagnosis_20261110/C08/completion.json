@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "experiment": "C08",
+  "source_only": true,
+  "images": 96,
+  "batches": 8,
+  "optimizer_updates": 0,
+  "Student_and_head_mode": "train BN; local buffers restored each batch",
+  "coefficient": 0.8853516482022625,
+  "adversarial_weight": 0.029158658325890714,
+  "single_forward_per_batch": true,
+  "targets_detached": true,
+  "view_verified": true,
+  "unseen_used": false,
+  "torch": "2.1.1+cu121",
+  "numpy": "1.26.4",
+  "gpu": "0",
+  "limitation": "instantaneous feat3 gradients on fixed grouping and new draws, not historical training or parameter-space causal benefit"
+}

@@ -1,0 +1,13 @@
+{
+  "experiment": "C_hard_online",
+  "gpu": 2,
+  "seed": 11,
+  "epochs": 100,
+  "batch_size": 12,
+  "num_workers": 8,
+  "alpha_domain": 0.014579329162945357,
+  "assignment_mode": "hard",
+  "center_update": "online",
+  "warmup_epochs": 10,
+  "refresh_interval": 5
+}

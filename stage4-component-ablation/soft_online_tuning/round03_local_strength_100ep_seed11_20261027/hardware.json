@@ -1,0 +1,23 @@
+{
+  "gpus": [
+    {
+      "index": "4",
+      "uuid": "GPU-f637ace8-f70c-f0f7-f2bd-099a1b675a89",
+      "pci_bus_id": "00000000:83:00.0",
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "driver_version": "550.144.03"
+    },
+    {
+      "index": "5",
+      "uuid": "GPU-fc3f624b-2372-0a08-ab7a-1a3e80dfc70d",
+      "pci_bus_id": "00000000:84:00.0",
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "driver_version": "550.144.03"
+    }
+  ],
+  "cuda_device_order": "PCI_BUS_ID",
+  "allowed_physical_gpus": [
+    4,
+    5
+  ]
+}

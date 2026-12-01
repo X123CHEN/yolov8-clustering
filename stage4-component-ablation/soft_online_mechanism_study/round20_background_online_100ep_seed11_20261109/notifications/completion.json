@@ -1,0 +1,6 @@
+{
+  "returncode": 0,
+  "stdout": "Queued message 01a1bfec-91c7-7851-9a60-226d43584d54 for thread 01a1a5e5-e65f-7770-97c1-ea9bfc15230b.\n",
+  "stderr": "",
+  "message": "潜在域匹配对照后台通知。批次目录：/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109。先读项目AGENTS.md、本批实验计划.md及源语义研究自动接续执行约定。C08完成100轮、七域与源特征探针，核验和实验结果.md已生成。分析M04/C08背景刷新域描述直接对照及T02参照，依据源证据自主选择下一项机制，先查已有任务避免重复。 用户授权自主持续推进，50/100轮节点通知。仅使用0/1/4/5中启动前确认空闲的卡，不抢占。保留100轮seed11、最低源验证检测loss选检测EMA、标准单视图七域；不使用未见AP进行训练决策，不扩网格，FAB保持原实现。"
+}

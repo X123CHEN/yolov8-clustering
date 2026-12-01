@@ -1,0 +1,99 @@
+--- C01_framework/component_config.py
++++ C08/component_config.py
+@@ -489,3 +489,5 @@
+ RUN_QUEUES['soft_online_mechanism_fixed_temperature'] = [['M02_ema25_r050_fixedT'], ['M04_student25_r100_fixedT'], ['M03_ema20_r050_fixedT'], ['M01_student25_r050_fixedT']]
+ 
+ EXPERIMENTS.update({'C01_online_class_conditional': {'epochs': 100, 'seed': 11, 'batch_size': 12, 'num_workers': 8, 'nominal_lr': 0.01, 'min_lr_ratio': 0.01, 'momentum': 0.937, 'weight_decay': 0.0005, 'critic_lr': 1e-05, 'critic_betas': [0.9, 0.999], 'gradient_clip': 2.0, 'detection_weight': 1.0, 'fab_weight': 0.3, 'soft_assignment': True, 'online_clustering': True, 'temperature_multiplier': 0.5, 'temperature_mode': 'fixed', 'gradient_probe_steps': [0, 265, 531, 796], 'online_warmup_epochs': 25, 'online_refresh_interval': 10, 'online_target_update_rate': 1.0, 'online_feature_model': 'student', 'title': 'M04加共享类别条件ROI域对抗', 'gpu': 5, 'domain_partition': 'latent', 'adversary': 'kway', 'fab': True, 'adversarial_weight': 0.029158658325890714, 'reference_experiment': 'M04_student25_r100_fixedT', 'change_summary': '仅增加共享类别条件ROI域对抗；原图像域对抗、FAB及刷新配置保留', 'hypothesis': '同类别域偏移具有类别依赖，条件ROI约束可能改善边缘对齐', 'primary_metric': 'all7_voc_map50', 'experiment': 'C01_online_class_conditional', 'conditional_enabled': True, 'conditional_adversarial_weight': 0.22017749279966878}, 'check_conditional_zero': {'epochs': 100, 'seed': 11, 'batch_size': 12, 'num_workers': 8, 'nominal_lr': 0.01, 'min_lr_ratio': 0.01, 'momentum': 0.937, 'weight_decay': 0.0005, 'critic_lr': 1e-05, 'critic_betas': [0.9, 0.999], 'gradient_clip': 2.0, 'detection_weight': 1.0, 'fab_weight': 0.3, 'soft_assignment': True, 'online_clustering': True, 'temperature_multiplier': 0.5, 'temperature_mode': 'fixed', 'gradient_probe_steps': [0, 265, 531, 796], 'online_warmup_epochs': 25, 'online_refresh_interval': 10, 'online_target_update_rate': 1.0, 'online_feature_model': 'student', 'title': 'M04加共享类别条件ROI域对抗', 'gpu': 5, 'domain_partition': 'latent', 'adversary': 'kway', 'fab': True, 'adversarial_weight': 0.029158658325890714, 'reference_experiment': 'M04_student25_r100_fixedT', 'change_summary': '仅增加共享类别条件ROI域对抗；原图像域对抗、FAB及刷新配置保留', 'hypothesis': '同类别域偏移具有类别依赖，条件ROI约束可能改善边缘对齐', 'primary_metric': 'all7_voc_map50', 'experiment': 'check_conditional_zero', 'conditional_enabled': True, 'conditional_adversarial_weight': 0.0}, 'check_m04_baseline': {'epochs': 100, 'seed': 11, 'batch_size': 12, 'num_workers': 8, 'nominal_lr': 0.01, 'min_lr_ratio': 0.01, 'momentum': 0.937, 'weight_decay': 0.0005, 'critic_lr': 1e-05, 'critic_betas': [0.9, 0.999], 'gradient_clip': 2.0, 'detection_weight': 1.0, 'fab_weight': 0.3, 'soft_assignment': True, 'online_clustering': True, 'temperature_multiplier': 0.5, 'temperature_mode': 'fixed', 'gradient_probe_steps': [0, 265, 531, 796], 'online_warmup_epochs': 25, 'online_refresh_interval': 10, 'online_target_update_rate': 1.0, 'online_feature_model': 'student', 'title': 'T15配方固定实际温度', 'gpu': 5, 'domain_partition': 'latent', 'adversary': 'kway', 'fab': True, 'adversarial_weight': 0.029158658325890714, 'reference_experiment': 'T15_soft_online_dynamic_warm25', 'change_summary': '仅temperature_mode: source_margin -> fixed；实际温度固定初始T0', 'hypothesis': '隔离刷新时温度重标定对软目标、对抗梯度及检测结果的作用', 'primary_metric': 'all7_voc_map50', 'experiment': 'check_m04_baseline', 'conditional_enabled': False, 'conditional_adversarial_weight': 0.0}})
++
++EXPERIMENTS.update({'C08_online_background_style': {'epochs': 100, 'seed': 11, 'batch_size': 12, 'num_workers': 8, 'nominal_lr': 0.01, 'min_lr_ratio': 0.01, 'momentum': 0.937, 'weight_decay': 0.0005, 'critic_lr': 1e-05, 'critic_betas': [0.9, 0.999], 'gradient_clip': 2.0, 'detection_weight': 1.0, 'fab_weight': 0.3, 'soft_assignment': True, 'online_clustering': True, 'temperature_multiplier': 0.5, 'temperature_mode': 'fixed', 'gradient_probe_steps': [0, 265, 531, 796], 'online_warmup_epochs': 25, 'online_refresh_interval': 10, 'online_target_update_rate': 1.0, 'online_feature_model': 'student', 'title': 'Online刷新改用GT框外背景域描述', 'gpu': 0, 'domain_partition': 'latent', 'adversary': 'kway', 'fab': True, 'adversarial_weight': 0.029158658325890714, 'reference_experiment': 'M04_student25_r100_fixedT', 'change_summary': '仅刷新时feat1全图统计改为GT框外统计；初始目标、S0、T0、FAB原分组保持', 'hypothesis': '减少域描述的类别混杂同时保留采集条件关联，可能改善Online监督', 'primary_metric': 'all7_voc_map50', 'experiment': 'C08_online_background_style', 'conditional_enabled': False, 'conditional_adversarial_weight': 0.0}})
+--- C01_framework/new_experiments/component_ablation/training.py
++++ C08/new_experiments/component_ablation/training.py
+@@ -225,7 +225,8 @@
+                   conditional_feature='feat3 GT ROI channel mean', conditional_head='concat GT onehot; 516-128-2 LeakyReLU shared MLP',
+                   conditional_reduction='mean ROI CE per image, mean across batch images, empty image contributes zero',
+                   conditional_head_parameters=sum(p.numel() for p in conditional_head.parameters()) if conditional_head is not None else 0,
+-                  refresh_snapshots='full Student/EMA/discriminators/optimizers/RNG/cache before and after refresh')
++                  refresh_snapshots='full Student/EMA/discriminators/optimizers/RNG/cache before and after refresh',
++                  online_style_region='GT_box_union_background_complement',initial_style_region='historical_full_image',background_std_correction=1)
+     config['trainable_parameters'] += config['conditional_head_parameters']
+     config['total_training_parameters'] += config['conditional_head_parameters']
+     if args.smoke_steps and not args.resume:
+--- C01_framework/new_experiments/component_ablation/latent_domain.py
++++ C08/new_experiments/component_ablation/latent_domain.py
+@@ -166,7 +166,9 @@
+ 
+     def refresh(self, student, completed_epochs, batch_size, workers):
+         started = time.perf_counter()
+-        raw = extract_style_features(student, self.paths, batch_size, workers)
++        from new_experiments.component_ablation.background_domain import extract_background_style_features
++        raw, background_counts = extract_background_style_features(student, self.paths, batch_size, workers, self.project)
++        np.save(self.folder / 'background_mask_counts.npy', background_counts)
+         features = (raw.astype(np.float64) - self.mean) / self.scale
+         feature_path = self.folder / 'current_style_features.npy'
+         np.save(feature_path, features)
+--- /dev/null
++++ C08/new_experiments/component_ablation/background_domain.py
+@@ -0,0 +1,63 @@
++"""Source-GT-box-complement feat1 statistics for Online target refresh only."""
++import csv,json,math
++from pathlib import Path
++import numpy as np
++from PIL import Image
++import torch
++from torch.utils.data import Dataset,DataLoader
++from new_experiments.component_ablation.latent_domain import isolated_random_state
++
++
++def background_mask(boxes,width,height):
++    foreground=torch.zeros((80,80),dtype=torch.bool)
++    for box in boxes:
++        x1,y1,x2,y2=box[:4];x1,x2=np.clip([x1,x2],0,width)/width;y1,y2=np.clip([y1,y2],0,height)/height
++        if x2<=x1 or y2<=y1:continue
++        left=min(79,max(0,math.floor(x1*80)));top=min(79,max(0,math.floor(y1*80)))
++        right=min(80,max(left+1,math.ceil(x2*80)));bottom=min(80,max(top+1,math.ceil(y2*80)))
++        foreground[top:bottom,left:right]=True
++    return ~foreground
++
++
++def background_statistics(feature,mask):
++    flat=feature.flatten(2);weight=mask.flatten(1).to(flat.dtype);count=weight.sum(1)
++    assert (count>=2).all(),'Source background needs at least two feature cells'
++    mean=(flat*weight[:,None,:]).sum(2)/count[:,None]
++    var=((flat-mean[:,:,None]).square()*weight[:,None,:]).sum(2)/(count-1)[:,None]
++    return torch.cat([mean,var.clamp_min(0).sqrt()],1)
++
++
++class BackgroundImages(Dataset):
++    def __init__(self,paths,project):
++        self.paths=list(paths)
++        with (Path(project)/'stage0-latent_domain_analysis/features/metadata.csv').open() as f:
++            self.boxes={str(Path(r['image_path']).resolve()):json.loads(r['boxes_json']) for r in csv.DictReader(f)}
++        assert set(self.paths)==set(self.boxes)
++
++    def __len__(self):return len(self.paths)
++
++    def __getitem__(self,index):
++        with Image.open(self.paths[index]) as im:
++            im=im.convert('RGB');w,h=im.size;mask=background_mask(self.boxes[self.paths[index]],w,h)
++            array=np.asarray(im.resize((640,640),Image.Resampling.BICUBIC),dtype=np.float32)/np.float32(255.)
++        return torch.from_numpy(array.transpose(2,0,1).copy()),mask
++
++
++def extract_background_style_features(student,paths,batch_size,workers,project):
++    generator=torch.Generator().manual_seed(0)
++    loader=DataLoader(BackgroundImages(paths,project),batch_size=batch_size,shuffle=False,num_workers=workers,pin_memory=True,generator=generator)
++    modes=[(module,module.training) for module in student.modules()];chunks=[];counts=[]
++    try:
++        student.eval()
++        with isolated_random_state(),torch.inference_mode():
++            for step,(images,mask) in enumerate(loader):
++                images=images.cuda(non_blocking=True);mask=mask.cuda(non_blocking=True);backbone=student.backbone
++                feature=backbone.dark3(backbone.dark2(backbone.stem(images)))
++                assert tuple(feature.shape[1:])==(128,80,80)
++                vector=background_statistics(feature,mask);chunks.append(vector.cpu().numpy());counts.append(mask.sum((1,2)).cpu().numpy())
++                if step%100==0:print('BACKGROUND_STYLE_FEATURES',min((step+1)*batch_size,len(paths)),len(paths),flush=True)
++    finally:
++        for module,training in modes:module.training=training
++    features=np.concatenate(chunks);count=np.concatenate(counts)
++    assert features.shape==(len(paths),256) and np.isfinite(features).all() and (count>=2).all()
++    return features,count

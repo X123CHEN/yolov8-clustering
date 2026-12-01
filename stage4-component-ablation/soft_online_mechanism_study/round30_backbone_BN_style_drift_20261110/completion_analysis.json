@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "source_only": true,
+  "completed": "2026-11-10T23:09:40.615355",
+  "BN_dominance_condition_met": false,
+  "BN_reference_freeze_training_registered": false,
+  "weight_change_reproduces_primary_forward_target_shift_in_both_orders": true,
+  "no_additive_causal_percentages": true,
+  "independent_teacher_registered": false,
+  "next_batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round31_fixed_membership_center_transport_20261110",
+  "next_question": "fixed-membership prototype coordinate displacement; source-only validation before any detection training",
+  "new_detection_training_jobs": 0,
+  "unseen_AP_read": false
+}

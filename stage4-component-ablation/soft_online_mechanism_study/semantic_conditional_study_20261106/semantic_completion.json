@@ -1,0 +1,9 @@
+{
+  "experiments": 4,
+  "version_records": 28,
+  "representative_rows": 1200,
+  "source_images": 12742,
+  "seed": 11,
+  "visual_review": "T02 epoch0 and M04 epoch25, all 6 sheets each, 240 image positions",
+  "conditional_permutations": 199
+}

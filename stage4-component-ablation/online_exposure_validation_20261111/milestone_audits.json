@@ -1,0 +1,205 @@
+{
+  "M04_epoch050": {
+    "passed": true,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/M04/epoch050_audit.md",
+    "full_epoch_states": 50,
+    "source_prefix_exact": true,
+    "center_refits_exposed": 3,
+    "mature_start": 55,
+    "mature_eligible_at_50": false,
+    "decision": "continue unchanged to100"
+  },
+  "T05_epoch050": {
+    "passed": true,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T05/epoch050_audit.md",
+    "full_epoch_states": 50,
+    "source_prefix_exact": true,
+    "center_refits_exposed": 0,
+    "Online_maturity_not_applicable": true,
+    "decision": "continue unchanged to100; Fixed B uses paired Online time window"
+  },
+  "T02_epoch050": {
+    "passed": true,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/epoch050_audit.md",
+    "full_epoch_states": 50,
+    "source_prefix_exact": true,
+    "center_refits_exposed": 0,
+    "Online_maturity_not_applicable": true,
+    "decision": "continue unchanged to100; Fixed B uses paired Online time windows"
+  },
+  "T25_epoch050": {
+    "passed": true,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T25/epoch050_audit.md",
+    "full_epoch_states": 50,
+    "source_prefix_exact": true,
+    "center_refits_exposed": 3,
+    "mature_start": 50,
+    "mature_eligible_at_50": true,
+    "decision": "continue unchanged to100; B candidates begin50; select min sourceLoss only after full100"
+  },
+  "M04_completion": {
+    "passed": true,
+    "complete_epoch_states": 100,
+    "mature_start": 55,
+    "selection_source_only": true,
+    "queue_changed": false,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/M04/completion_audit.md"
+  },
+  "T05_completion": {
+    "passed": true,
+    "complete_epoch_states": 100,
+    "selection_source_only": true,
+    "queue_changed": false,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T05/completion_audit.md"
+  },
+  "T02_completion": {
+    "passed": true,
+    "complete_epoch_states": 100,
+    "selection_source_only": true,
+    "queue_changed": false,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T02/completion_audit.md"
+  },
+  "T25_completion": {
+    "passed": true,
+    "complete_epoch_states": 100,
+    "selection_source_only": true,
+    "queue_changed": false,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T25/completion_audit.md"
+  },
+  "T19_epoch050": {
+    "passed": true,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/epoch050_audit.md",
+    "full_epoch_states": 50,
+    "source_prefix_exact": true,
+    "center_refits_exposed": 3,
+    "mature_start": 55,
+    "mature_eligible_at_50": false,
+    "decision": "continue unchanged to100; B eligible after55; select min sourceLoss only after full100"
+  },
+  "M01_epoch050": {
+    "passed": true,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/epoch050_audit.md",
+    "full_epoch_states": 50,
+    "source_prefix_exact": true,
+    "center_refits_exposed": 3,
+    "mature_start": 55,
+    "mature_eligible_at_50": false,
+    "decision": "continue unchanged to100; B candidates begin55; select min sourceLoss only after full100"
+  },
+  "M02_epoch050": {
+    "passed": true,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/M02/epoch050_audit.md",
+    "full_epoch_states": 50,
+    "source_prefix_exact": true,
+    "center_refits_exposed": 3,
+    "mature_start": 55,
+    "mature_eligible_at_50": false,
+    "decision": "continue unchanged to100; B candidates begin55; select min sourceLoss only after full100"
+  },
+  "T29_epoch050": {
+    "passed": true,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/epoch050_audit.md",
+    "full_epoch_states": 50,
+    "source_prefix_exact": true,
+    "center_refits_exposed": 3,
+    "mature_start": 55,
+    "mature_eligible_at_50": false,
+    "decision": "continue unchanged to100; B candidates begin55; select min sourceLoss only after full100"
+  },
+  "T19_completion": {
+    "passed": true,
+    "complete_epoch_states": 100,
+    "selection_source_only": true,
+    "queue_changed": false,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T19/completion_audit.md"
+  },
+  "M01_completion": {
+    "passed": true,
+    "complete_epoch_states": 100,
+    "selection_source_only": true,
+    "queue_changed": false,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/completion_audit.md"
+  },
+  "M02_completion": {
+    "passed": true,
+    "complete_epoch_states": 100,
+    "selection_source_only": true,
+    "queue_changed": false,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/M02/completion_audit.md"
+  },
+  "T29_completion": {
+    "passed": true,
+    "complete_epoch_states": 100,
+    "selection_source_only": true,
+    "queue_changed": false,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T29/completion_audit.md"
+  },
+  "M05_epoch050": {
+    "passed": true,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/M05/epoch050_audit.md",
+    "full_epoch_states": 50,
+    "source_prefix_exact": true,
+    "center_refits_exposed": 3,
+    "mature_start": 55,
+    "mature_eligible_at_50": false,
+    "decision": "continue unchanged to100; B candidates begin55; select min sourceLoss only after full100"
+  },
+  "M06_epoch050": {
+    "passed": true,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/M06/epoch050_audit.md",
+    "full_epoch_states": 50,
+    "source_prefix_exact": true,
+    "center_refits_exposed": 3,
+    "mature_start": 55,
+    "mature_eligible_at_50": false,
+    "decision": "continue unchanged to100; B candidates begin55; select min sourceLoss only after full100"
+  },
+  "T10_epoch050": {
+    "passed": true,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T10/epoch050_audit.md",
+    "full_epoch_states": 50,
+    "source_prefix_exact": true,
+    "center_refits_exposed": 8,
+    "mature_start": 30,
+    "mature_eligible_at_50": true,
+    "decision": "continue unchanged to100; B candidates begin30; select min sourceLoss only after full100"
+  },
+  "C08_epoch050": {
+    "passed": true,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/C08/epoch050_audit.md",
+    "full_epoch_states": 50,
+    "source_prefix_exact": true,
+    "center_refits_exposed": 3,
+    "mature_start": 55,
+    "mature_eligible_at_50": false,
+    "decision": "continue unchanged to100; B candidates begin55; select min sourceLoss only after full100"
+  },
+  "M05_completion": {
+    "passed": true,
+    "complete_epoch_states": 100,
+    "selection_source_only": true,
+    "queue_changed": false,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/M05/completion_audit.md"
+  },
+  "M06_completion": {
+    "passed": true,
+    "complete_epoch_states": 100,
+    "selection_source_only": true,
+    "queue_changed": false,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/M06/completion_audit.md"
+  },
+  "T10_completion": {
+    "passed": true,
+    "complete_epoch_states": 100,
+    "selection_source_only": true,
+    "queue_changed": false,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/T10/completion_audit.md"
+  },
+  "C08_completion": {
+    "passed": true,
+    "complete_epoch_states": 100,
+    "selection_source_only": true,
+    "queue_changed": false,
+    "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/C08/completion_audit.md"
+  }
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/model_data/yolov8_s.pth",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/model_data/yolov8_s.pth",
+    "bytes": 44814083
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/model_data/rdd_classes.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/model_data/rdd_classes.txt",
+    "bytes": 18
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/features/style_features.npy",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/stage0-latent_domain_analysis/features/style_features.npy",
+    "bytes": 13047936
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/features/metadata.csv",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/stage0-latent_domain_analysis/features/metadata.csv",
+    "bytes": 3657717
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/results/scaler_mean.npy",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/stage0-latent_domain_analysis/results/scaler_mean.npy",
+    "bytes": 2176
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/results/scaler_scale.npy",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/stage0-latent_domain_analysis/results/scaler_scale.npy",
+    "bytes": 2176
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/results/cluster_centers.npy",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/stage0-latent_domain_analysis/results/cluster_centers.npy",
+    "bytes": 4224
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/results/final_cluster_labels.csv",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/stage0-latent_domain_analysis/results/final_cluster_labels.csv",
+    "bytes": 3919394
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/Cluster_1_train.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/stage0-latent_domain_analysis/domain_splits/Cluster_1_train.txt",
+    "bytes": 930834
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/combined_train.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/stage0-latent_domain_analysis/domain_splits/combined_train.txt",
+    "bytes": 1794494
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/Cluster_0_train.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/stage0-latent_domain_analysis/domain_splits/Cluster_0_train.txt",
+    "bytes": 749201
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/combined_val.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/stage0-latent_domain_analysis/domain_splits/combined_val.txt",
+    "bytes": 210464
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/Cluster_1_val.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/stage0-latent_domain_analysis/domain_splits/Cluster_1_val.txt",
+    "bytes": 117153
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/all_train.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/stage0-latent_domain_analysis/domain_splits/all_train.txt",
+    "bytes": 1680035
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/domain_splits/Cluster_0_val.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/stage0-latent_domain_analysis/domain_splits/Cluster_0_val.txt",
+    "bytes": 93311
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/Japan_train.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/Japan_train.txt",
+    "bytes": 795513
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/united_states_total.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/united_states_total.txt",
+    "bytes": 697951
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/Japan_val.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/Japan_val.txt",
+    "bytes": 98777
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/Japan_test.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/Japan_test.txt",
+    "bytes": 99416
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/India_test.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/India_test.txt",
+    "bytes": 40504
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/251030_train_0.2.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/251030_train_0.2.txt",
+    "bytes": 501271
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/251030_val_0.2.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/251030_val_0.2.txt",
+    "bytes": 41686
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/251030_val.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/251030_val.txt",
+    "bytes": 210464
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/japan_total.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/japan_total.txt",
+    "bytes": 993706
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/251030_train.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/251030_train.txt",
+    "bytes": 2512745
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/india_total.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/india_total.txt",
+    "bytes": 407853
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/United_States_val.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/United_States_val.txt",
+    "bytes": 70958
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/United_States_test.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/United_States_test.txt",
+    "bytes": 69091
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/United_States_train.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/United_States_train.txt",
+    "bytes": 557902
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/India_val.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/India_val.txt",
+    "bytes": 40729
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/ImageSets/India_train.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/ImageSets/India_train.txt",
+    "bytes": 326620
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/Japan/ImageSets/Main/test_all.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/Japan/ImageSets/Main/test_all.txt",
+    "bytes": 10270
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/India/ImageSets/Main/test_all.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/India/ImageSets/Main/test_all.txt",
+    "bytes": 4199
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/United_States/ImageSets/Main/test_all.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/United_States/ImageSets/Main/test_all.txt",
+    "bytes": 10101
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/Norway/ImageSets/Main/test_all.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/Norway/ImageSets/Main/test_all.txt",
+    "bytes": 40796
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/new_Czech/ImageSets/Main/test_all.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/new_Czech/ImageSets/Main/test_all.txt",
+    "bytes": 13936
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/new_China_Drone/ImageSets/Main/test_all.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/new_China_Drone/ImageSets/Main/test_all.txt",
+    "bytes": 36461
+  },
+  {
+    "original": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/datasets/RDD2022/new_China_MotorBike/ImageSets/Main/test_all.txt",
+    "backup": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/inputs/datasets/RDD2022/new_China_MotorBike/ImageSets/Main/test_all.txt",
+    "bytes": 44482
+  }
+]

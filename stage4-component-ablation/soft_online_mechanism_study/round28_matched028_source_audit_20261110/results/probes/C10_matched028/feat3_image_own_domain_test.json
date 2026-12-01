@@ -1,0 +1,34 @@
+{
+  "probe": "feat3_image_own_domain",
+  "split": "test",
+  "macro_f1": 0.935463572478356,
+  "balanced_accuracy": 0.9356245366938474,
+  "macro_f1_ci_low": 0.9254437159317648,
+  "macro_f1_ci_high": 0.9446542898295618,
+  "balanced_accuracy_ci_low": 0.925461850993065,
+  "balanced_accuracy_ci_high": 0.9450696561429403,
+  "confusion_matrix": [
+    [
+      1263,
+      86
+    ],
+    [
+      78,
+      1122
+    ]
+  ],
+  "samples": 2549,
+  "images": 2549,
+  "true_class_counts": [
+    1349,
+    1200
+  ],
+  "C": 1.0,
+  "class_weight": "balanced",
+  "max_iter": 1000,
+  "iterations": [
+    297
+  ],
+  "converged": true,
+  "checkpoint_scope": "features from detector trained on source training set; held-out probe images only"
+}

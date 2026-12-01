@@ -1,0 +1,38 @@
+{
+  "controller": {
+    "pid": 2645301,
+    "started": "2026-11-08T18:28:48.771564",
+    "idle": [
+      4
+    ],
+    "command": [
+      "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+      "-u",
+      "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/worker.py"
+    ]
+  },
+  "cpu_objective": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/objective_verification.json",
+  "formal_source": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/source_snapshot",
+  "formal_configuration": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/configs/C07_online_roi_local_grl_warm25.json",
+  "source_diff": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/source_changes.patch",
+  "gpu_checks": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/launch_checks.jsonl",
+  "post_training": "automatic standard7 -> source EMA probes -> paired Student/head audit -> completion event",
+  "notifications": [
+    50,
+    100
+  ],
+  "training": {
+    "pid": 2646240,
+    "gpu": 4,
+    "command": [
+      "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+      "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/source_snapshot/train_components.py",
+      "--experiment",
+      "C07_online_roi_local_grl_warm25",
+      "--results_path",
+      "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108"
+    ]
+  },
+  "training_started": "2026-11-08T18:32:12.927383",
+  "implementation_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/implementation_verification.json"
+}

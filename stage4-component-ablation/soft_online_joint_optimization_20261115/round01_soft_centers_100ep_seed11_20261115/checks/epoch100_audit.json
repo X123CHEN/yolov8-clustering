@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "epoch": 100,
+  "results": [
+    {
+      "experiment": "J01_student_r100_soft_centers",
+      "epochs": 100,
+      "refresh_epochs": [
+        25,
+        35,
+        45,
+        55,
+        65,
+        75,
+        85,
+        95
+      ],
+      "max_target_formula_error": 0.0,
+      "best_epoch": 27,
+      "selected_effective_refreshes": 1,
+      "val_loss_at_checkpoint": 4.611972459596605
+    },
+    {
+      "experiment": "J02_student_r050_soft_centers",
+      "epochs": 100,
+      "refresh_epochs": [
+        25,
+        35,
+        45,
+        55,
+        65,
+        75,
+        85,
+        95
+      ],
+      "max_target_formula_error": 0.0,
+      "best_epoch": 30,
+      "selected_effective_refreshes": 1,
+      "val_loss_at_checkpoint": 4.607219530709425
+    },
+    {
+      "experiment": "J03_ema_r100_soft_centers",
+      "epochs": 100,
+      "refresh_epochs": [
+        25,
+        35,
+        45,
+        55,
+        65,
+        75,
+        85,
+        95
+      ],
+      "max_target_formula_error": 0.0,
+      "best_epoch": 30,
+      "selected_effective_refreshes": 1,
+      "val_loss_at_checkpoint": 4.610127550872726
+    },
+    {
+      "experiment": "J04_ema_r050_soft_centers",
+      "epochs": 100,
+      "refresh_epochs": [
+        25,
+        35,
+        45,
+        55,
+        65,
+        75,
+        85,
+        95
+      ],
+      "max_target_formula_error": 0.0,
+      "best_epoch": 30,
+      "selected_effective_refreshes": 1,
+      "val_loss_at_checkpoint": 4.610570877640691
+    }
+  ]
+}

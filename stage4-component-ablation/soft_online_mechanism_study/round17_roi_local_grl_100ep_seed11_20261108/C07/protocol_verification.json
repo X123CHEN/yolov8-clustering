@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "experiment": "C07",
+  "prefix_epochs": 50,
+  "source_only": true,
+  "roi_and_image_dann_schedules_verified": true,
+  "roi_grl_at_onset": 0.0,
+  "image_grl_at_onset": 0.8482836399575131,
+  "head_steps_at025": 26550,
+  "first_refresh_cache_matches_C05": {
+    "centers": true,
+    "hard": true,
+    "soft": true,
+    "distances": true
+  },
+  "fixed_weights_verified": true,
+  "unseen_ap_read": false,
+  "current_best_read": false,
+  "training_modified": false,
+  "new_gpu_jobs": 0,
+  "decision": "continue unchanged to100",
+  "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07/节点结论.md",
+  "command": [
+    "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+    "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/audit_epoch050.py",
+    "--experiment",
+    "C07"
+  ],
+  "log": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/logs/epoch050_audit.log"
+}

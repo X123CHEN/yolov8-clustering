@@ -1,0 +1,25 @@
+{
+  "recorded_at": "2026-11-02T14:51:30.397536+08:00",
+  "gpus": [
+    {
+      "index": "0",
+      "uuid": "GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6",
+      "pci.bus_id": "00000000:03:00.0",
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "memory.used [MiB]": "6817 MiB",
+      "utilization.gpu [%]": "20 %"
+    },
+    {
+      "index": "1",
+      "uuid": "GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c",
+      "pci.bus_id": "00000000:04:00.0",
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "memory.used [MiB]": "6817 MiB",
+      "utilization.gpu [%]": "19 %"
+    }
+  ],
+  "assignments": {
+    "T27_soft_online_dynamic_target025_warm25": 0,
+    "T28_soft_online_dynamic_target050_warm20": 1
+  }
+}

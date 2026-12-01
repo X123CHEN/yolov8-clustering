@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-05T19:48:36.277359+08:00",
+  "experiments": {
+    "T02_soft_fixed_adv2": {
+      "passed": true,
+      "images": 9433,
+      "domains": 7,
+      "gpu": 0,
+      "selected_epoch": 29,
+      "weight_source": "original source-validation-loss-selected detection EMA",
+      "tta_views": 6,
+      "original_protocol_fields_match": true,
+      "complete_image_id_sets_match": true,
+      "domain_and_aggregate_metrics_recomputed": true,
+      "elapsed_s": 3843.592254441988
+    },
+    "T25_hard_online_ema_warm20": {
+      "passed": true,
+      "images": 9433,
+      "domains": 7,
+      "gpu": 0,
+      "selected_epoch": 29,
+      "weight_source": "original source-validation-loss-selected detection EMA",
+      "tta_views": 6,
+      "original_protocol_fields_match": true,
+      "complete_image_id_sets_match": true,
+      "domain_and_aggregate_metrics_recomputed": true,
+      "elapsed_s": 3521.331039526034
+    },
+    "T19_soft_online_dynamic_target050": {
+      "passed": true,
+      "images": 9433,
+      "domains": 7,
+      "gpu": 0,
+      "selected_epoch": 28,
+      "weight_source": "original source-validation-loss-selected detection EMA",
+      "tta_views": 6,
+      "original_protocol_fields_match": true,
+      "complete_image_id_sets_match": true,
+      "domain_and_aggregate_metrics_recomputed": true,
+      "elapsed_s": 3545.9692448830465
+    }
+  },
+  "total_images": 28299,
+  "new_gpu_runs": 0
+}

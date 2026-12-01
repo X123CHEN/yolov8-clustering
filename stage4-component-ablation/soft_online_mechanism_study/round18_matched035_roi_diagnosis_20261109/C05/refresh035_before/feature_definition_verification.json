@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "training_roi_pool_equal": true,
+  "backbone_matches_forward_feat3": true,
+  "paired_student_checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05_online_roi_grl_warm25/refresh_snapshots/epoch_035_before.pt"
+}

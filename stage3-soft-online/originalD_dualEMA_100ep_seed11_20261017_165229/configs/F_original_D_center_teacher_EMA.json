@@ -1,0 +1,15 @@
+{
+  "experiment": "F_original_D_center_teacher_EMA",
+  "gpu": 1,
+  "seed": 11,
+  "epochs": 100,
+  "batch_size": 12,
+  "num_workers": 8,
+  "alpha_domain": 0.014579329162945357,
+  "warmup_epochs": 10,
+  "refresh_interval": 5,
+  "soft_m_steps_per_refresh": 1,
+  "temperature_multiplier": 1.0,
+  "center_ema_decay": 0.5,
+  "teacher_ema_decay": 0.999
+}

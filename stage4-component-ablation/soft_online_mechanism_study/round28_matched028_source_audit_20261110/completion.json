@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "source_only": true,
+  "matched_epoch": 28,
+  "new_source_feature_models": 1,
+  "control_features_reused": true,
+  "formal_C10_selected_epoch": 26,
+  "formal_model_selection_changed": false,
+  "AP_evaluations": 0,
+  "unseen_AP_read": false
+}

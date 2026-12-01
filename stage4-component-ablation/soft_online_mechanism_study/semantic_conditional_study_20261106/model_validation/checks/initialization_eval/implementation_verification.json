@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "zero_weight_replay": "exact equality after 3 steps: Student, EMA, image discriminator, both original optimizers, all RNGs and target cache",
+  "preserved_source": [
+    "detector",
+    "FAB/triplet",
+    "data",
+    "target refresh",
+    "image domain objective",
+    "evaluation"
+  ],
+  "positive_smoke": "3 steps + full-source refresh + resumed next 3 steps",
+  "before_after_snapshots": true,
+  "actual_triplet_audit": true,
+  "conditional_optimizer_resumed": true,
+  "objective_checks": {
+    "passed": true,
+    "target_detached": true,
+    "grl_exact_sign_reversal": true,
+    "per_image_reduction": true,
+    "explicit_class_condition": true,
+    "empty_roi_zero_gradient": true,
+    "head_parameters": 66434
+  },
+  "conditional_weight": 0.0014957562426171104
+}

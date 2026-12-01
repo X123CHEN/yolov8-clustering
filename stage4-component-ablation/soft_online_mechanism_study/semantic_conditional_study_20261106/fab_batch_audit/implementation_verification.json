@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "source": "preserved final-weight short-check first batch; not formal C01 evidence",
+  "same_groups_have_zero_changes": true,
+  "global_binary_domain_renaming_does_not_change_selection_or_relations": true,
+  "controlled_partner_change_detected_once": true,
+  "per_class_counts_sum_to_total": true,
+  "source_rois": 36,
+  "source_record_rows": 20,
+  "gpu_jobs": 0
+}

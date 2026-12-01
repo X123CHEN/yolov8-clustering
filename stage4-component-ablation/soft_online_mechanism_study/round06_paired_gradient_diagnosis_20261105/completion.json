@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "experiments": [
+    "M01",
+    "M04"
+  ],
+  "batches_per_experiment": 64,
+  "layers": 3,
+  "optimizer_updates": 0
+}

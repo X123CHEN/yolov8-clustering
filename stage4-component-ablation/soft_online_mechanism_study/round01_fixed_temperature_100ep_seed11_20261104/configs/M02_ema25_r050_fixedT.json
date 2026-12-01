@@ -1,0 +1,43 @@
+{
+  "epochs": 100,
+  "seed": 11,
+  "batch_size": 12,
+  "num_workers": 8,
+  "nominal_lr": 0.01,
+  "min_lr_ratio": 0.01,
+  "momentum": 0.937,
+  "weight_decay": 0.0005,
+  "critic_lr": 1e-05,
+  "critic_betas": [
+    0.9,
+    0.999
+  ],
+  "gradient_clip": 2.0,
+  "detection_weight": 1.0,
+  "fab_weight": 0.3,
+  "soft_assignment": true,
+  "online_clustering": true,
+  "temperature_multiplier": 0.5,
+  "temperature_mode": "fixed",
+  "gradient_probe_steps": [
+    0,
+    265,
+    531,
+    796
+  ],
+  "online_warmup_epochs": 25,
+  "online_refresh_interval": 10,
+  "online_target_update_rate": 0.5,
+  "online_feature_model": "ema",
+  "title": "T29配方固定实际温度",
+  "gpu": 1,
+  "domain_partition": "latent",
+  "adversary": "kway",
+  "fab": true,
+  "adversarial_weight": 0.029158658325890714,
+  "reference_experiment": "T29_soft_online_ema_target050_warm25",
+  "change_summary": "仅temperature_mode: source_margin -> fixed；实际温度固定初始T0",
+  "hypothesis": "隔离刷新时温度重标定对软目标、对抗梯度及检测结果的作用",
+  "primary_metric": "all7_voc_map50",
+  "experiment": "M02_ema25_r050_fixedT"
+}

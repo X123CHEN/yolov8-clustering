@@ -1,0 +1,504 @@
+--- baseline/component_config.py
++++ candidate/component_config.py
+@@ -21,6 +21,8 @@
+     'soft_assignment': False,
+     'online_clustering': False,
+     'temperature_multiplier': 0.5,
++    'temperature_mode': 'fixed',
++    'gradient_probe_steps': [0],
+     'online_warmup_epochs': 10,
+     'online_refresh_interval': 5,
+ }
+@@ -56,16 +58,42 @@
+         adversary='kway', fab=True, adversarial_weight=0.014579329162945357,
+         soft_assignment=soft, online_clustering=online)
+ 
++for name, base, title, gpu, change, hypothesis, overrides in (
++    ('T01_soft_fixed_tau025', 'B_soft_fixed', 'Soft Fixed 温度0.25', 4,
++     'temperature_multiplier: 0.5 -> 0.25',
++     '较低温度保留软边界并增强域目标区分度，检验软化程度是否影响检测收益。',
++     {'temperature_multiplier': 0.25}),
++    ('T02_soft_fixed_adv2', 'B_soft_fixed', 'Soft Fixed 对抗权重2倍', 5,
++     'adversarial_weight: 0.014579329162945357 -> 0.029158658325890714',
++     '保持软归属不变，检验增加域损失权重是否改善当前较弱的对抗影响；有效时补Hard同权重对照。',
++     {'adversarial_weight': 0.029158658325890714}),
++    ('T03_hard_online_interval10', 'C_hard_online', 'Hard Online 间隔10轮', 4,
++     'online_refresh_interval: 5 -> 10',
++     '保留第10轮首次刷新，降低目标切换频率，检验源域损失与在线更新频率的关系。',
++     {'online_refresh_interval': 10}),
++    ('T04_soft_online_dynamic_tau', 'D_soft_online', 'Soft Online 动态温度', 5,
++     'temperature_mode: fixed -> source_margin',
++     '每次刷新后固定距离差中位数与温度的比例为2，检验特征尺度变化引起的软目标变尖是否影响收益。',
++     {'temperature_mode': 'source_margin'}),
++):
++    EXPERIMENTS[name] = dict(EXPERIMENTS[base], title=title, gpu=gpu,
++        reference_experiment=base, change_summary=change, hypothesis=hypothesis,
++        gradient_probe_steps=[0, 265, 531, 796], primary_metric='all7_voc_map50', **overrides)
++
+ EXPERIMENT_GROUPS = {
+     'hard': ['00_detector_only', '01_country_multi_unique',
+              '02_latent_multi_unique', '03_latent_kway_hard'],
+     'soft_online': ['A_hard_fixed', 'B_soft_fixed', 'C_hard_online', 'D_soft_online'],
++    'soft_online_tuning': ['T01_soft_fixed_tau025', 'T02_soft_fixed_adv2',
++                           'T03_hard_online_interval10', 'T04_soft_online_dynamic_tau'],
+ }
+ 
+ # Each GPU executes its experiments sequentially, including evaluation.
+ RUN_QUEUES = {
+     'hard': [[name] for name in EXPERIMENT_GROUPS['hard']],
+     'soft_online': [['B_soft_fixed', 'A_hard_fixed'], ['C_hard_online', 'D_soft_online']],
++    'soft_online_tuning': [['T01_soft_fixed_tau025', 'T03_hard_online_interval10'],
++                           ['T02_soft_fixed_adv2', 'T04_soft_online_dynamic_tau']],
+ }
+ 
+ EVALUATION = {
+@@ -99,6 +127,10 @@
+             raise ValueError('Soft/Online require the latent-domain K-way adversary')
+     if config['temperature_multiplier'] <= 0:
+         raise ValueError('temperature_multiplier must be positive')
++    if config['temperature_mode'] not in ('fixed', 'source_margin'):
++        raise ValueError('Unsupported temperature mode')
++    if config['temperature_mode'] != 'fixed' and not (config['soft_assignment'] and config['online_clustering']):
++        raise ValueError('Dynamic temperature requires Soft Online')
+     if config['online_warmup_epochs'] < 1 or config['online_refresh_interval'] < 1:
+         raise ValueError('Online warmup and refresh interval must be positive')
+     return config
+--- baseline/new_experiments/component_ablation/latent_domain.py
++++ candidate/new_experiments/component_ablation/latent_domain.py
+@@ -120,11 +120,13 @@
+ 
+ 
+ class DomainTargetCache:
+-    def __init__(self, project, paths, owners, folder, mode, update, temperature_multiplier=0.5, initialize=True):
++    def __init__(self, project, paths, owners, folder, mode, update, temperature_multiplier=0.5, initialize=True,
++                 temperature_mode='fixed'):
+         self.project, self.paths = Path(project), list(paths)
+         self.folder = Path(folder)
+         self.folder.mkdir(parents=True, exist_ok=True)
+         self.mode, self.update = mode, update
++        self.temperature_multiplier, self.temperature_mode = temperature_multiplier, temperature_mode
+         features, self.mean, self.scale, self.centers, self.temperature = load_initial(project, paths, owners, temperature_multiplier)
+         self.hard = np.array([owners[path] for path in paths], dtype=np.int64)
+         self.soft = membership(distances(features, self.centers), self.temperature).astype(np.float32)
+@@ -171,6 +173,12 @@
+                 centers = centers[::-1].copy()
+             distance = distances(features, centers)
+             hard = distance.argmin(1)
++            previous_temperature = self.temperature
++            margin_median = float(np.median(np.abs(distance[:, 0] - distance[:, 1])))
++            if self.temperature_mode == 'source_margin':
++                self.temperature = self.temperature_multiplier * margin_median
++                if not np.isfinite(self.temperature) or self.temperature <= 0:
++                    raise ValueError('Source median distance margin must define a positive temperature')
+             soft = membership(distance, self.temperature).astype(np.float32)
+             metrics = dict(completed_epochs=completed_epochs, next_training_epoch=completed_epochs + 1,
+                            center_shift=float(np.linalg.norm(centers-self.centers) /
+@@ -182,7 +190,10 @@
+                            hard_assignment_change_rate=float(np.mean(hard != self.hard)),
+                            soft_assignment_drift=float(np.abs(soft-self.soft).sum(1).mean()),
+                            mean_entropy=float(-(soft*np.log(np.maximum(soft, 1e-30))).sum(1).mean()),
+-                           temperature=self.temperature, swapped=bool(swap),
++                           temperature=self.temperature, previous_temperature=previous_temperature,
++                           temperature_mode=self.temperature_mode, margin_median=margin_median,
++                           median_margin_over_temperature=margin_median / self.temperature,
++                           swapped=bool(swap),
+                            kmeans_inertia=float(fit['inertia']), kmeans_iterations=int(fit['iterations']),
+                            source_images=len(self.paths))
+         self.centers, self.hard, self.soft = centers, hard, soft
+--- baseline/new_experiments/component_ablation/training.py
++++ candidate/new_experiments/component_ablation/training.py
+@@ -180,16 +180,19 @@
+                   total_training_parameters=sum(p.numel() for p in model.parameters()) + sum(p.numel() for d in discriminators for p in d.parameters()) + sum(p.numel() for e in experts for p in e.parameters()))
+     cache = DomainTargetCache(ROOT, sorted(records), owners, save / 'domain_cache',
+         mode, 'online' if online else 'fixed', components['temperature_multiplier'],
+-        initialize=not args.resume) if indexed else None
++        initialize=not args.resume, temperature_mode=components['temperature_mode']) if indexed else None
+     config.update(mode=mode, assignment_mode=mode if kway else ('hard' if adv else None),
+                   center_update=('online' if online else 'fixed') if adv else None, triplet_enabled=use_fab,
+                   triplet_grouping=components['domain_partition'] if use_fab else None,
+                   domain_partition=components['domain_partition'], adversary=components['adversary'],
+-                  primary_metric=EVALUATION['primary_metric'], secondary_metric=EVALUATION['secondary_metric'],
++                  primary_metric=components.get('primary_metric', EVALUATION['primary_metric']),
++                  secondary_metric=('target4_voc_map50' if components.get('primary_metric') == 'all7_voc_map50'
++                                    else EVALUATION['secondary_metric']),
+                   resolved_components=components,
+                   soft_assignment=soft, online_clustering=online,
+                   temperature=cache.temperature if cache else None,
+                   temperature_multiplier=components['temperature_multiplier'],
++                  temperature_mode=components['temperature_mode'],
+                   warmup_epochs=components['online_warmup_epochs'],
+                   refresh_interval=components['online_refresh_interval'],
+                   online_student='current_non_ema_student' if online else None,
+@@ -216,7 +219,8 @@
+         for key in ('experiment', 'epochs', 'seed', 'alpha_domain', 'initial_weights', 'mode',
+                     'domain_partition', 'adversary', 'triplet_enabled', 'triplet_weight',
+                     'detection_weight', 'total_batch_size', 'num_workers', 'soft_assignment',
+-                    'online_clustering', 'temperature', 'warmup_epochs', 'refresh_interval', 'smoke_steps'):
++                    'online_clustering', 'temperature', 'temperature_mode', 'temperature_multiplier',
++                    'warmup_epochs', 'refresh_interval', 'smoke_steps'):
+             if previous[key] != config[key]:
+                 raise ValueError(f'Resume config mismatch: {key}')
+         model.load_state_dict(state['model'])
+@@ -308,13 +312,19 @@
+             if use_fab:
+                 triplet, valid_anchors = domain_triplet(outputs, targets, domains, len(names))
+             total = components['detection_weight'] * detection + domain_weight * adversarial + triplet_weight * triplet
+-            if steps < (3 if args.smoke_steps else 1):
++            if (steps < 3 if args.smoke_steps else steps in components['gradient_probe_steps']):
+                 norms = {}
++                gradients = {}
+                 for key, value in [('detection', detection), ('fab', triplet_weight * triplet), ('domain', domain_weight * adversarial)]:
+                     gradient = torch.autograd.grad(value, outputs[5], retain_graph=True, allow_unused=True)[0]
+                     norms[key] = float(gradient.norm()) if gradient is not None else 0.
++                    gradients[key] = gradient
+                 norms.update(epoch=epoch + 1, step=global_step, grl_coeff=grl_coeff,
+                              domain_det_ratio=norms['domain'] / max(norms['detection'], 1e-12))
++                if norms['domain'] > 0 and norms['detection'] > 0:
++                    norms['domain_det_cosine'] = float((gradients['domain'] * gradients['detection']).sum() /
++                        (norms['domain'] * norms['detection']))
++                del gradients
+                 gradient_checks.append(norms)
+                 with (save / 'gradient_checks.jsonl').open('a') as stream: stream.write(json.dumps(norms) + '\n')
+             require_finite(total, 'student loss')
+@@ -400,7 +410,8 @@
+                      total_refresh_time_s=cache.total_refresh_time_s if cache else 0.,
+                      last_refresh_epoch=cache.last_refresh_epoch if cache else 0)
+         if cache:
+-            audit.update(target_entropy=float(-(cache.soft * np.log(np.maximum(cache.soft, 1e-30))).sum(1).mean()),
++            audit.update(target_temperature=cache.temperature,
++                         target_entropy=float(-(cache.soft * np.log(np.maximum(cache.soft, 1e-30))).sum(1).mean()),
+                          target_mean_max_probability=float(cache.soft.max(1).mean()),
+                          target_cluster_sizes=np.bincount(cache.hard, minlength=len(names)).tolist())
+         samples = []
+--- baseline/new_experiments/component_ablation/tuning.py
++++ candidate/new_experiments/component_ablation/tuning.py
+@@ -0,0 +1,131 @@
++"""Experiment records and comparisons for the Soft/Online parameter study."""
++import json
++import shutil
++import subprocess
++import sys
++
++from component_config import EVALUATION
++from new_experiments.component_ablation.workflow import (
++    PROJECT, TUNING_REFERENCE, atomic_json, read_json, read_csv, write_csv, stamp)
++
++
++def document(suite):
++    manifest = read_json(suite / 'run_manifest.json')
++    manifest.update(primary_metric='all7_voc_map50', secondary_metric='target4_voc_map50',
++                    success_threshold=0.41, baseline_suite=str(TUNING_REFERENCE))
++    manifest['evaluation'].update(primary_metric='all7_voc_map50', secondary_metric='target4_voc_map50')
++    atomic_json(suite / 'run_manifest.json', manifest)
++    subprocess.run([sys.executable, '-m', 'pip', 'freeze'], check=True,
++                   stdout=(suite / 'environment.txt').open('w'))
++    subprocess.run([str(PROJECT / 'stage0-latent_domain_analysis/.venv/bin/python'), '-m', 'pip', 'freeze'],
++                   check=True, stdout=(suite / 'clustering_environment.txt').open('w'))
++    baseline = suite / 'baseline'
++    baseline.mkdir()
++    for file in ('comparison.csv', 'domain_metrics.csv', '四组实验对比报告.md'):
++        shutil.copy2(TUNING_REFERENCE / file, baseline / file)
++    for name in read_json(suite / 'status.json')['jobs']:
++        config = read_json(suite / 'configs' / f'{name}.json')
++        reference = TUNING_REFERENCE / config['reference_experiment']
++        record = dict(experiment=name, reference=str(reference), hypothesis=config['hypothesis'],
++            change=config['change_summary'], resolved_config=config,
++            source_snapshot=str(suite / 'source_snapshot'),
++            launch_script=str(suite / 'launch_logs' / f'{name}.sh'),
++            baseline_run_config=read_json(reference / 'run_config.json'),
++            evaluation_protocol=read_json(reference / 'testing/evaluation_config.json'))
++        atomic_json(suite / name / 'experiment_record.json', record)
++        (suite / name / 'README.md').write_text(
++            f"# {config['title']}\n\n对照：{reference}\n\n改动：{config['change_summary']}\n\n"
++            f"假设：{config['hypothesis']}\n\n"
++            "完整配置与对照协议见experiment_record.json；实际执行配置见run_config.json。\n"
++            "本组沿用批次source_snapshot/train_components.py与launch_logs中的对应脚本。\n"
++            "四处梯度观测位置为每轮第1、266、532、797个batch；这不改变训练样本或损失。\n")
++    (suite / 'README.md').write_text("""# Soft/Online 第一批调参
++
++目标为七域等权VOC AP50至少41%，以原始数值all7_voc_map50>=0.41判断。
++固定seed11、100轮、batch12、workers8、Unique、初始化、FAB分组、SGD/Adam、确定性后端与标准七域测试。
++以最低源验证检测loss选检测EMA。训练与聚类仅使用源训练数据，验证与测试不拟合聚类。
++
++GPU4依次运行T01温度0.25、T03刷新间隔10轮；GPU5依次运行T02对抗权重2倍、T04在线动态温度。
++每个任务完成训练及七域测试后，队列才运行下一组。失败停止该卡队列，检查进程与状态后处理。
++统一入口为source_snapshot/train_components.py；源码与配置在prepare时冻结，后续根目录改动不影响本批。
++T04每次硬K-means刷新后设置T=0.5*median(|d0-d1|)，刷新间固定；不引入软中心、Teacher或中心EMA。
++
++各实验experiment_record.json记录假设、相对对照的改动、完整配置、启动脚本与历史评估协议。
++run_config.json记录实际训练参数；training_state.pt保存模型、EMA、优化器、随机状态与域缓存。
++保留训练/测试日志、逐轮指标、域缓存、best/last权重及完整测试结果。
++environment.txt与clustering_environment.txt分别记录训练和K-means环境；源码快照记录实际算法。
++source_snapshot仍使用项目内既有数据与初始化权重，数据、S0缓存和基础权重需一并保留。
++
++comparison.csv与调参对比报告.md每30秒随worker刷新，汇总到上级experiments.csv及实验总览.md。
++历史Hard Fixed不重复训练。T02有效时补同对抗权重Hard Fixed；数值达标不等于证明Soft独立收益。
++验证检查覆盖默认行为与历史快照的短程数值一致、两个Soft候选、动态温度及恢复、刷新间隔与标准解码器。
++本批是seed11探索性调参，七域测试被重复用于搜索反馈，不能据此宣称独立测试或跨seed稳定收益。
++
++依据：历史Soft Fixed的第11至25轮首batch对抗/检测梯度比中位数约0.0859%，Hard Fixed约0.560%。
++历史Soft Online刷新后平均最大归属概率由初始0.836升至约0.911至0.919；Hard Online源域下降但未见域略升。
++这些是待检验机制的线索，不等于已证明的AP下降原因。
++对抗训练依据：https://jmlr.org/papers/volume17/15-239/15-239.pdf
++温度与软分配依据：https://people.inf.ethz.ch/arbenz/Rose98-IEEE-Proc.pdf
++""")
++
++
++def report(suite):
++    state = read_json(suite / 'status.json')
++    baselines = {r['experiment']: r for r in read_csv(suite / 'baseline/comparison.csv')}
++    rows, domain_rows = [], []
++    for name, job in state['jobs'].items():
++        folder = suite / name
++        config = read_json(suite / 'configs' / f'{name}.json')
++        history = read_csv(folder / 'metrics/metrics_epoch.csv')
++        done = read_json(folder / 'testing/completion.json')
++        metrics = {r['domain']: r for r in read_csv(folder / 'testing/summary.csv')}
++        complete = (job['phase'] == 'complete' and done.get('images') == 9433
++                    and done.get('domains_completed') == 7 and not done.get('smoke_test'))
++        row = dict(experiment=name, title=config['title'], suite=str(suite), gpu=config['gpu'],
++            phase=job['phase'], epochs_completed=len(history),
++            selected_epoch=read_json(folder / 'best_checkpoint.json').get('epoch'),
++            reference_experiment=config['reference_experiment'], change=config['change_summary'])
++        for split, domains in [('all7', EVALUATION['domains']), ('target4', EVALUATION['target_domains']),
++                               ('source3', EVALUATION['source_domains'])]:
++            for metric in ('voc_map50', 'coco_map50', 'coco_map50_95'):
++                row[f'{split}_{metric}'] = sum(float(metrics[d][metric]) for d in domains)/len(domains) if complete else None
++        for split in ('all7', 'target4', 'source3'):
++            key = f'{split}_voc_map50'
++            row[f'{split}_baseline_delta_pp'] = (row[key] - float(baselines[config['reference_experiment']][key]))*100 if complete else None
++        row['goal_reached'] = complete and row['all7_voc_map50'] >= .41
++        timing = read_json(folder / 'timing.json')
++        row.update(training_s=timing.get('training_s'), testing_s=timing.get('testing_s'))
++        rows.append(row)
++        for domain in EVALUATION['domains']:
++            domain_rows.append(dict(experiment=name, domain=domain, **{
++                k: float(metrics[domain][k]) if complete else None
++                for k in ('voc_map50', 'coco_map50', 'coco_map50_95')}))
++    write_csv(suite / 'comparison.csv', rows)
++    write_csv(suite / 'domain_metrics.csv', domain_rows)
++    def display(value, delta=False):
++        return '待完成' if value is None else (f'{value:+.4f}' if delta else f'{value*100:.4f}')
++    lines = ['# Soft/Online 调参对比', '', '七域等权VOC AP50目标≥41%；选权仍采用最低源验证检测loss。', '',
++             '| 实验 | 改动 | 状态 | 轮数 | best轮次 | 七域VOC/% | 对原方案/pp | 未见四域VOC/% | 源三域VOC/% |',
++             '|---|---|---|---:|---:|---:|---:|---:|---:|']
++    for row in rows:
++        lines.append(f"| {row['experiment']} | {row['change']} | {row['phase']} | {row['epochs_completed']} | {row['selected_epoch'] or '—'} | {display(row['all7_voc_map50'])} | {display(row['all7_baseline_delta_pp'], True)} | {display(row['target4_voc_map50'])} | {display(row['source3_voc_map50'])} |")
++    lines += ['', '对照为baseline目录中的同一统一入口历史结果；共同参数调整需匹配Hard对照后解释组件收益。',
++              '本批为单seed探索性优化。目标达标与跨seed稳定性分开判断。', '']
++    (suite / '调参对比报告.md').write_text('\n'.join(lines))
++    all_rows = []
++    for path in sorted(suite.parent.glob('*/comparison.csv')):
++        all_rows.extend(read_csv(path))
++    write_csv(suite.parent / 'experiments.csv', all_rows)
++    completed = [r for r in all_rows if r.get('all7_voc_map50')]
++    best = max(completed, key=lambda r: float(r['all7_voc_map50'])) if completed else None
++    atomic_json(suite.parent / 'tracking.json', dict(updated_at=stamp(), goal=.41, best=best,
++        batches=[str(p.parent) for p in sorted(suite.parent.glob('*/run_manifest.json'))],
++        goal_reached=bool(best and float(best['all7_voc_map50']) >= .41)))
++    overview = ['# Soft/Online 调参总览', '',
++        '目标：至少一个保留组件核心思想的方案七域等权VOC AP50≥41%。仅GPU4/5。', '',
++        '| 批次/实验 | 状态 | 完成轮数 | 七域VOC/% | 修改 |', '|---|---|---:|---:|---|']
++    for row in all_rows:
++        value = float(row['all7_voc_map50'])*100 if row['all7_voc_map50'] else None
++        overview.append(f"| {row['suite'].rsplit('/', 1)[-1]}/{row['experiment']} | {row['phase']} | {row['epochs_completed']} | {'待完成' if value is None else f'{value:.4f}'} | {row['change']} |")
++    overview += ['', '完整数值见experiments.csv，各批次保存独立源码、配置、启动命令和实验记录。', '']
++    (suite.parent / '实验总览.md').write_text('\n'.join(overview))
+--- baseline/new_experiments/component_ablation/verify_tuning.py
++++ candidate/new_experiments/component_ablation/verify_tuning.py
+@@ -0,0 +1,144 @@
++"""Check default numerical continuity and the four tuning configurations."""
++import filecmp
++import json
++import os
++import subprocess
++import sys
++
++import numpy as np
++import torch
++
++from component_config import EXPERIMENT_GROUPS, resolve
++from new_experiments.component_ablation.verify import compare
++from new_experiments.component_ablation.workflow import (
++    TUNING_REFERENCE, atomic_json, read_json)
++
++FIELDS = ('model', 'ema', 'ema_updates', 'optimizer', 'discriminators',
++          'critic_optimizers', 'best_val_loss', 'torch_rng', 'cuda_rng',
++          'numpy_rng', 'python_rng', 'global_step')
++
++
++def verify(suite):
++    snapshot, checks = suite / 'source_snapshot', suite / 'checks'
++    reference = TUNING_REFERENCE / 'source_snapshot'
++    result = dict(passed=False, steps_per_run=4, learning_rate_horizon=100)
++    atomic_json(suite / 'verification.json', result)
++    unchanged = []
++    for directory in ('nets', 'utils'):
++        for old in sorted((reference / directory).rglob('*.py')):
++            rel = old.relative_to(reference)
++            assert filecmp.cmp(old, snapshot / rel, shallow=False), str(rel)
++            unchanged.append(str(rel))
++    for relative in ('yolo.py', 'train_components.py',
++        'new_experiments/component_ablation/discriminator.py',
++        'new_experiments/component_ablation/evaluation.py',
++        'new_experiments/component_ablation/standard_utils_bbox.py'):
++        assert filecmp.cmp(reference / relative, snapshot / relative, shallow=False), relative
++        unchanged.append(relative)
++    result['unchanged_dependencies'] = unchanged
++    for name in EXPERIMENT_GROUPS['soft_online_tuning']:
++        config = resolve(name)
++        assert config == read_json(suite / 'configs' / f'{name}.json')
++        assert config['epochs'] == 100 and config['seed'] == 11 and config['batch_size'] == 12
++        assert config['gpu'] in (4, 5) and config['fab']
++    from new_experiments.component_ablation.latent_domain import refresh_due
++    result['interval10_refresh_epochs'] = [e for e in range(100) if refresh_due(e, 10, 10, 0)]
++    assert result['interval10_refresh_epochs'] == list(range(10, 100, 10))
++    from new_experiments.component_ablation.evaluation import verify_standard_confidence
++    verify_standard_confidence()
++    result['standard_decoder_unchanged'] = True
++    atomic_json(suite / 'verification.json', result)
++
++    def start(label, source, name, gpu, output=None, extra=(), wrapper=None):
++        folder = checks / (output or label)
++        env = dict(os.environ, CUDA_VISIBLE_DEVICES=str(gpu), CUDA_DEVICE_ORDER='PCI_BUS_ID',
++            OMP_NUM_THREADS='2', MKL_NUM_THREADS='2', OPENBLAS_NUM_THREADS='2',
++            MPLBACKEND='Agg', CUBLAS_WORKSPACE_CONFIG=':4096:8', PYTHONDONTWRITEBYTECODE='1')
++        command = [sys.executable, '-u', str(wrapper or source / 'train_components.py'),
++                   '--experiment', name, '--results_path', str(folder), '--epochs', '100',
++                   '--seed', '11', '--batch_size', '12', '--num_workers', '8', '--smoke_steps', '4', *extra]
++        stream = (checks / f'{label}.log').open('xb')
++        stream.write((repr(command) + '\n').encode()); stream.flush()
++        print('CHECK_START', label, 'GPU', gpu, flush=True)
++        process = subprocess.Popen(command, cwd=source, env=env, stdout=stream, stderr=subprocess.STDOUT)
++        return label, process, stream
++
++    def finish(jobs):
++        failures = []
++        for label, process, stream in jobs:
++            code = process.wait(); stream.close()
++            print('CHECK_EXIT', label, code, flush=True)
++            if code:
++                failures.append(label)
++        if failures:
++            raise RuntimeError('Failed checks: ' + ', '.join(failures))
++
++    def state(output, name):
++        return torch.load(checks / output / name / 'training_state.pt', map_location='cpu')
++
++    def equal(left, right, label):
++        for key in FIELDS:
++            compare(left[key], right[key], label + '/' + key)
++
++    finish([start('reference_soft', reference, 'B_soft_fixed', 4),
++            start('reference_hard', reference, 'A_hard_fixed', 5)])
++    finish([start('default_soft', snapshot, 'B_soft_fixed', 4),
++            start('default_hard', snapshot, 'A_hard_fixed', 5)])
++    for mode, name in [('soft', 'B_soft_fixed'), ('hard', 'A_hard_fixed')]:
++        equal(state('reference_' + mode, name), state('default_' + mode, name), mode)
++    result['default_hard_soft_4_step_state_exact'] = True
++    atomic_json(suite / 'verification.json', result)
++
++    first, second = EXPERIMENT_GROUPS['soft_online_tuning'][:2]
++    finish([start('candidate_tau', snapshot, first, 4), start('candidate_adv', snapshot, second, 5)])
++    a, b = state('candidate_tau', first), state('candidate_adv', second)
++    assert a['config']['temperature'] == 55.51501476282914
++    assert b['config']['temperature'] == 111.03002952565828
++    assert b['config']['alpha_domain'] == 2 * resolve('B_soft_fixed')['adversarial_weight']
++    for st in (a, b):
++        q = st['latent_domain']['soft']
++        np.testing.assert_allclose(q.sum(1), 1., atol=1e-7)
++        assert np.isfinite(q).all() and np.all(q >= 0)
++        assert st['config']['unique_train_images'] == 12742 and st['config']['steps_per_epoch'] == 1062
++    result['candidate_tau_mean_pmax'] = float(a['latent_domain']['soft'].max(1).mean())
++    result['candidate_adv_mean_pmax'] = float(b['latent_domain']['soft'].max(1).mean())
++    initial = torch.load(checks / 'default_soft/B_soft_fixed/initial_student.pt', map_location='cpu')
++    for output, name in [('candidate_tau', first), ('candidate_adv', second)]:
++        compare(initial, torch.load(checks / output / name / 'initial_student.pt', map_location='cpu'), name + '/initial')
++    del a, b, initial
++    result['first_round_candidates_checked'] = True
++    atomic_json(suite / 'verification.json', result)
++
++    boundary = checks / 'run_dynamic_boundary.py'
++    boundary.write_text('''import sys
++import runpy
++from pathlib import Path
++snapshot = Path(__file__).resolve().parents[1] / 'source_snapshot'
++sys.path.insert(0, str(snapshot))
++import component_config
++component_config.EXPERIMENTS['T04_soft_online_dynamic_tau']['online_warmup_epochs'] = 1
++runpy.run_path(str(snapshot / 'train_components.py'), run_name='__main__')
++''')
++    dynamic = 'T04_soft_online_dynamic_tau'
++    finish([start('dynamic_partial', snapshot, dynamic, 4, extra=('--smoke_epochs', '2'), wrapper=boundary),
++            start('dynamic_full', snapshot, dynamic, 5, extra=('--smoke_epochs', '3'), wrapper=boundary)])
++    finish([start('dynamic_resume', snapshot, dynamic, 4, output='dynamic_partial',
++                  extra=('--smoke_epochs', '3', '--resume'), wrapper=boundary),
++            start('candidate_interval', snapshot, 'T03_hard_online_interval10', 5)])
++    left, right = state('dynamic_partial', dynamic), state('dynamic_full', dynamic)
++    equal(left, right, 'dynamic_resume')
++    for key in ('centers', 'temperature', 'hard', 'soft', 'last_refresh_epoch'):
++        compare(left['latent_domain'][key], right['latent_domain'][key], 'cache/' + key)
++    for output in ('dynamic_partial', 'dynamic_full'):
++        folder = checks / output / dynamic / 'domain_cache'
++        rows = [json.loads(line) for line in (folder / 'refresh_metrics.jsonl').read_text().splitlines()]
++        assert len(rows) == 1 and rows[0]['completed_epochs'] == 1
++        assert rows[0]['source_images'] == 12742
++        assert abs(rows[0]['median_margin_over_temperature'] - 2.) < 1e-12
++        cache = np.load(folder / 'epoch_001.npz')
++        expected = .5 * np.median(np.abs(cache['distances'][:, 0] - cache['distances'][:, 1]))
++        assert float(cache['temperature']) == expected
++    result.update(dynamic_full_source_refresh=True, dynamic_temperature_formula=True,
++                  dynamic_resume_state_exact=True, passed=True)
++    atomic_json(suite / 'verification.json', result)
++    print('TUNING_VERIFICATION_PASSED', flush=True)
+--- baseline/new_experiments/component_ablation/workflow.py
++++ candidate/new_experiments/component_ablation/workflow.py
+@@ -18,6 +18,7 @@
+ 
+ PROJECT = Path('/data4/czh/yolov8-cluster/yolov8-hard-clustering')
+ REFERENCE = PROJECT / 'stage4-component-ablation/controlled_100ep_seed11_20261018_171850'
++TUNING_REFERENCE = PROJECT / 'stage4-component-ablation/unified_soft_online_100ep_seed11_20261022_run1'
+ PROTOCOL_KEYS = ('confidence_mode', 'confidence', 'nms_iou', 'score_threshold', 'input_shape',
+                  'letterbox', 'tta', 'classes', 'coordinates', 'test_list_sha256', 'decoder_sha256')
+ 
+@@ -52,6 +53,9 @@
+ 
+ 
+ def summarize(suite):
++    if read_json(suite / 'run_manifest.json').get('experiment_group') == 'soft_online_tuning':
++        from new_experiments.component_ablation.tuning import report
++        return report(suite)
+     state = read_json(suite / 'status.json')
+     rows, domains = [], []
+     for name, job in state['jobs'].items():
+@@ -128,7 +132,7 @@
+     for name in ('configs', 'launch_logs', 'checks'):
+         (suite / name).mkdir()
+     snapshot = suite / 'source_snapshot'
+-    frozen = REFERENCE / 'source_snapshot'
++    frozen = (TUNING_REFERENCE if experiment_group == 'soft_online_tuning' else REFERENCE) / 'source_snapshot'
+     snapshot.mkdir()
+     for name in ('nets', 'utils', 'new_experiments'):
+         shutil.copytree(frozen / name, snapshot / name,
+@@ -213,6 +217,9 @@
+ status.json每30秒更新；每组training.log/testing.log、domain_cache/refresh_metrics.jsonl、epoch_audit.jsonl记录过程。
+ verification.json记录Hard/Soft历史一致性、刷新/恢复、开关及标准评估检查。本批为单seed消融。
+ """)
++    if experiment_group == 'soft_online_tuning':
++        from new_experiments.component_ablation.tuning import document
++        document(suite)
+     summarize(suite)
+     print(suite, flush=True)
+ 
+@@ -284,7 +291,10 @@
+     if args.action == 'prepare':
+         prepare(suite, args.experiment_group)
+     elif args.action == 'verify':
+-        if read_json(suite / 'run_manifest.json')['experiment_group'] == 'soft_online':
++        group = read_json(suite / 'run_manifest.json')['experiment_group']
++        if group == 'soft_online_tuning':
++            from new_experiments.component_ablation.verify_tuning import verify
++        elif group == 'soft_online':
+             from new_experiments.component_ablation.verify_soft_online import verify
+         else:
+             from new_experiments.component_ablation.verify import verify

@@ -1,0 +1,45 @@
+{
+  "verified_at": "2026-10-30T23:22:44.560871+08:00",
+  "actual_config_matches_plan": true,
+  "gpu_mapping_verified_by_nvidia_smi": true,
+  "experiments": {
+    "T15_soft_online_dynamic_warm25": {
+      "system_gpu": 2,
+      "uuid": "GPU-10b5553d-40da-8475-6c6d-a89c1119cd0c",
+      "training_pid": 38081,
+      "worker_pid": 38079,
+      "warmup_epochs": 25,
+      "refresh_interval": 10,
+      "online_feature_model": "student",
+      "online_student": "current_non_ema_student",
+      "first_gradient_probe": {
+        "detection": 2.1635172367095947,
+        "fab": 0.02095744013786316,
+        "domain": 0.0,
+        "epoch": 1,
+        "step": 0,
+        "grl_coeff": 0.0,
+        "domain_det_ratio": 0.0
+      }
+    },
+    "T16_soft_online_dynamic_ema": {
+      "system_gpu": 3,
+      "uuid": "GPU-a287e17e-812e-3ea5-f2f8-d659a042f5f6",
+      "training_pid": 38082,
+      "worker_pid": 38080,
+      "warmup_epochs": 20,
+      "refresh_interval": 10,
+      "online_feature_model": "ema",
+      "online_student": "detection_ema_student",
+      "first_gradient_probe": {
+        "detection": 2.1635172367095947,
+        "fab": 0.02095744013786316,
+        "domain": 0.0,
+        "epoch": 1,
+        "step": 0,
+        "grl_coeff": 0.0,
+        "domain_det_ratio": 0.0
+      }
+    }
+  }
+}

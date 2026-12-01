@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "pre_refresh_exact_keys": [
+    "model",
+    "ema",
+    "ema_updates",
+    "optimizer",
+    "discriminators",
+    "critic_optimizers",
+    "global_step",
+    "best_val_loss"
+  ],
+  "pre_refresh_optimizer_steps": 4,
+  "actual_soft_refresh": [
+    {
+      "experiment": "J01_student_r100_soft_centers",
+      "rate": 1.0,
+      "optimizer_steps": 4,
+      "objective_start": 174.87449588751204,
+      "objective_end": 172.2106119555976,
+      "soft_fit_iterations": 11,
+      "center_distance": 11.485374939798003
+    },
+    {
+      "experiment": "J04_ema_r050_soft_centers",
+      "rate": 0.5,
+      "optimizer_steps": 4,
+      "objective_start": 174.87449588751204,
+      "objective_end": 172.2106119555976,
+      "soft_fit_iterations": 11,
+      "center_distance": 11.485374939798003
+    }
+  ],
+  "numeric_report": "checks/numeric_verification.json"
+}

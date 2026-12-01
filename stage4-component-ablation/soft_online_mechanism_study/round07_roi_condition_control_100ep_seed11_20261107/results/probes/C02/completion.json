@@ -1,0 +1,17 @@
+{
+  "experiment": "C02",
+  "features": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/features/C02",
+  "feature_checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/C02_online_unconditional_roi/best_epoch_weights.pth",
+  "selected_epoch": 26,
+  "target_cache": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/C02_online_unconditional_roi/domain_cache/epoch_025.npz",
+  "source_images": 12742,
+  "roi_instances": 27475,
+  "image_split": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/image_split.json",
+  "probe_C": 1.0,
+  "max_iter": 1000,
+  "seed": 11,
+  "scaler_fit": "train only",
+  "probe_split": "image-grouped source training 60/20/20",
+  "bootstrap_repeats": 200,
+  "source_only": true
+}

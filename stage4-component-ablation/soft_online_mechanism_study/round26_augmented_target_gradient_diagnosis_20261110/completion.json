@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "source_only": true,
+  "models": [
+    "C08",
+    "C09"
+  ],
+  "images_per_model": 96,
+  "optimizer_updates": 0,
+  "unseen_used": false,
+  "next": "interpret source evidence and preregister a single mechanism only if supported; no automatic target or weight grid"
+}

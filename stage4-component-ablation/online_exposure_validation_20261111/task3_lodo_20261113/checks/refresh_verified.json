@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "full_fold_refresh": true,
+  "fixed_temperature": true,
+  "heldout_excluded": true,
+  "smoke_refresh_completed_epoch": 0,
+  "first_training_epoch": 1
+}

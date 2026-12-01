@@ -1,0 +1,12 @@
+{
+  "worker_pids": {
+    "T19_soft_online_dynamic_target050": 227513,
+    "T20_soft_online_dynamic_target075": 227517,
+    "T21_soft_online_dynamic_adv15": 227519,
+    "T22_soft_online_dynamic_adv25": 227524
+  },
+  "thread": "01a16422-7b17-7f12-adcd-bac772234c72",
+  "returncode": 0,
+  "stdout": "Queued message 01a19622-6ec4-7c42-ae6c-4eef92ff54c2 for thread 01a16422-7b17-7f12-adcd-bac772234c72.\n",
+  "stderr": ""
+}

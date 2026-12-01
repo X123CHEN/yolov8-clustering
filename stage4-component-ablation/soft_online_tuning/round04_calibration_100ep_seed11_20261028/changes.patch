@@ -1,0 +1,99 @@
+diff -ru '--exclude=__pycache__' '--exclude=*.pyc' /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round03_local_strength_100ep_seed11_20261027/source_snapshot/component_config.py /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/source_snapshot/component_config.py
+--- /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round03_local_strength_100ep_seed11_20261027/source_snapshot/component_config.py	2026-10-27 02:57:01.063020281 +0800
++++ /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/source_snapshot/component_config.py	2026-10-28 02:26:07.741415230 +0800
+@@ -91,6 +91,14 @@
+      'adversarial_weight: 基准权重×2.5，temperature_multiplier保持0.5',
+      '2倍七域40.958326%，3倍40.549824%；3倍未见域略升但源域明显下降。检验二者之间的2.5倍，不继续向更强权重外推。',
+      {'adversarial_weight': 2.5 * 0.014579329162945357}),
++    ('T09_soft_fixed_adv2_tau0625', 'B_soft_fixed', 'Soft Fixed 权重2倍温度0.625', 4,
++     '相对T02仅temperature_multiplier: 0.5 -> 0.625；adversarial_weight保持2倍',
++     '1、1.5、2、2.5、3倍强度中2倍七域最高；较低温度0.25未改善。保留2倍权重，检验适度平缓的软目标是否改善源域与未见域平衡。',
++     {'adversarial_weight': 2 * 0.014579329162945357, 'temperature_multiplier': 0.625}),
++    ('T10_soft_online_adv2', 'D_soft_online', 'Soft Online 对抗权重2倍', 5,
++     '相对原D仅adversarial_weight: 基准1倍 -> 2倍；温度0.5、刷新间隔5轮保持原设置',
++     '2倍权重下Soft Fixed比同权重Hard Fixed高0.772813个百分点。检验这一强度与原在线更新的交互；与T02比较隔离Online增量。',
++     {'adversarial_weight': 2 * 0.014579329162945357}),
+ ):
+     EXPERIMENTS[name] = dict(EXPERIMENTS[base], title=title, gpu=gpu,
+         reference_experiment=base, change_summary=change, hypothesis=hypothesis,
+@@ -104,6 +112,7 @@
+                            'T03_hard_online_interval10', 'T04_soft_online_dynamic_tau'],
+     'soft_online_tuning_strength': ['T05_hard_fixed_adv2', 'T06_soft_fixed_adv3'],
+     'soft_online_tuning_local': ['T07_soft_fixed_adv15', 'T08_soft_fixed_adv25'],
++    'soft_online_tuning_calibration': ['T09_soft_fixed_adv2_tau0625', 'T10_soft_online_adv2'],
+ }
+ 
+ # Each GPU executes its experiments sequentially, including evaluation.
+@@ -114,6 +123,7 @@
+                            ['T02_soft_fixed_adv2', 'T04_soft_online_dynamic_tau']],
+     'soft_online_tuning_strength': [['T05_hard_fixed_adv2'], ['T06_soft_fixed_adv3']],
+     'soft_online_tuning_local': [['T07_soft_fixed_adv15'], ['T08_soft_fixed_adv25']],
++    'soft_online_tuning_calibration': [['T09_soft_fixed_adv2_tau0625'], ['T10_soft_online_adv2']],
+ }
+ 
+ EVALUATION = {
+diff -ru '--exclude=__pycache__' '--exclude=*.pyc' /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round03_local_strength_100ep_seed11_20261027/source_snapshot/new_experiments/component_ablation/tuning.py /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/source_snapshot/new_experiments/component_ablation/tuning.py
+--- /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round03_local_strength_100ep_seed11_20261027/source_snapshot/new_experiments/component_ablation/tuning.py	2026-10-27 02:57:01.599047344 +0800
++++ /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/source_snapshot/new_experiments/component_ablation/tuning.py	2026-10-28 02:26:08.197421988 +0800
+@@ -45,7 +45,7 @@
+         for q in manifest['queues'])
+     method_description = ('T04每次硬K-means刷新后设置T=0.5*median(|d0-d1|)，刷新间固定；不引入软中心、Teacher或中心EMA。'
+         if manifest['experiment_group'] == 'soft_online_tuning' else
+-        '本批只调整对抗权重，温度系数保持0.5；各组的权重、对照与假设见experiment_record.json。训练算法与第一批源码相同。')
++        '各组仅调整域对抗权重或软目标温度，具体对照与假设见experiment_record.json。训练与聚类算法沿用第一批源码。')
+     (suite / 'README.md').write_text(f"""# Soft/Online 调参：{suite.name}
+ 
+ 目标为七域等权VOC AP50至少41%，以原始数值all7_voc_map50>=0.41判断。
+diff -ru '--exclude=__pycache__' '--exclude=*.pyc' /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round03_local_strength_100ep_seed11_20261027/source_snapshot/new_experiments/component_ablation/verify_tuning.py /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/source_snapshot/new_experiments/component_ablation/verify_tuning.py
+--- /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round03_local_strength_100ep_seed11_20261027/source_snapshot/new_experiments/component_ablation/verify_tuning.py	2026-10-27 02:57:01.439039265 +0800
++++ /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/source_snapshot/new_experiments/component_ablation/verify_tuning.py	2026-10-28 02:26:08.045419730 +0800
+@@ -35,26 +35,30 @@
+             assert filecmp.cmp(old, snapshot / rel, shallow=False), rel
+             unchanged.append(rel)
+     allowed = {'experiment', 'title', 'gpu', 'reference_experiment', 'change_summary',
+-               'hypothesis', 'gradient_probe_steps', 'primary_metric', 'adversarial_weight'}
++               'hypothesis', 'gradient_probe_steps', 'primary_metric', 'adversarial_weight', 'temperature_multiplier'}
+     plans = {
+-        'soft_online_tuning_strength': [('T05_hard_fixed_adv2', 'A_hard_fixed', 2),
+-                                        ('T06_soft_fixed_adv3', 'B_soft_fixed', 3)],
+-        'soft_online_tuning_local': [('T07_soft_fixed_adv15', 'B_soft_fixed', 1.5),
+-                                     ('T08_soft_fixed_adv25', 'B_soft_fixed', 2.5)],
++        'soft_online_tuning_strength': [('T05_hard_fixed_adv2', 'A_hard_fixed', 2, 0.5),
++                                        ('T06_soft_fixed_adv3', 'B_soft_fixed', 3, 0.5)],
++        'soft_online_tuning_local': [('T07_soft_fixed_adv15', 'B_soft_fixed', 1.5, 0.5),
++                                     ('T08_soft_fixed_adv25', 'B_soft_fixed', 2.5, 0.5)],
++        'soft_online_tuning_calibration': [('T09_soft_fixed_adv2_tau0625', 'B_soft_fixed', 2, 0.625),
++                                           ('T10_soft_online_adv2', 'D_soft_online', 2, 0.5)],
+     }
+     candidates = plans[read_json(suite / 'run_manifest.json')['experiment_group']]
+-    for name, base, factor in candidates:
++    for name, base, factor, temperature_multiplier in candidates:
+         config, baseline = resolve(name), resolve(base)
+         assert config == read_json(suite / 'configs' / f'{name}.json')
+         assert all(config[key] == value for key, value in baseline.items() if key not in allowed)
+         assert config['adversarial_weight'] == baseline['adversarial_weight'] * factor
++        assert config['temperature_multiplier'] == temperature_multiplier
+         assert config['gpu'] in (4, 5) and config['gradient_probe_steps'] == [0, 265, 531, 796]
+         assert (config['epochs'], config['seed'], config['batch_size']) == (100, 11, 12)
+     from new_experiments.component_ablation.evaluation import verify_standard_confidence
+     verify_standard_confidence()
+     result = dict(passed=True, scope='scalar_configuration_and_exercised_training_source',
+         reference_verification=str(reference_suite / 'verification.json'),
+-        unchanged_python_sources=unchanged, parameter_factors={name: factor for name, _, factor in candidates},
++        unchanged_python_sources=unchanged, parameter_factors={name: factor for name, _, factor, _ in candidates},
++        temperature_multipliers={name: temperature for name, _, _, temperature in candidates},
+         training_algorithm_unchanged=True, standard_decoder_unchanged=True,
+         gpu_training_smoke_repeated=False)
+     atomic_json(suite / 'verification.json', result)
+diff -ru '--exclude=__pycache__' '--exclude=*.pyc' /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round03_local_strength_100ep_seed11_20261027/source_snapshot/new_experiments/component_ablation/workflow.py /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/source_snapshot/new_experiments/component_ablation/workflow.py
+--- /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round03_local_strength_100ep_seed11_20261027/source_snapshot/new_experiments/component_ablation/workflow.py	2026-10-27 02:57:01.259030177 +0800
++++ /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round04_calibration_100ep_seed11_20261028/source_snapshot/new_experiments/component_ablation/workflow.py	2026-10-28 02:26:07.905417656 +0800
+@@ -293,7 +293,7 @@
+         prepare(suite, args.experiment_group)
+     elif args.action == 'verify':
+         group = read_json(suite / 'run_manifest.json')['experiment_group']
+-        if group in ('soft_online_tuning_strength', 'soft_online_tuning_local'):
++        if group in ('soft_online_tuning_strength', 'soft_online_tuning_local', 'soft_online_tuning_calibration'):
+             from new_experiments.component_ablation.verify_tuning import verify_strength as verify
+         elif group == 'soft_online_tuning':
+             from new_experiments.component_ablation.verify_tuning import verify

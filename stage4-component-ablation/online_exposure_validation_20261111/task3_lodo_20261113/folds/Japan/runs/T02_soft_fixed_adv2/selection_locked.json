@@ -1,0 +1,45 @@
+{
+  "source_only": true,
+  "rows": [
+    {
+      "fold": "Japan",
+      "method": "Fixed",
+      "protocol": "A",
+      "start_epoch": 1,
+      "selected_epoch": 27,
+      "source_val_loss": 4.524400536258916,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/epochs/epoch_027.pt",
+      "center_refits_exposed": 0,
+      "target_updates_exposed": 0,
+      "time_matched_fixed": false,
+      "heldout_AP_used": false
+    },
+    {
+      "fold": "Japan",
+      "method": "Fixed",
+      "protocol": "B",
+      "start_epoch": 55,
+      "selected_epoch": 55,
+      "source_val_loss": 4.654342209014512,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/epochs/epoch_055.pt",
+      "center_refits_exposed": 0,
+      "target_updates_exposed": 0,
+      "time_matched_fixed": true,
+      "heldout_AP_used": false
+    },
+    {
+      "fold": "Japan",
+      "method": "Fixed",
+      "protocol": "epoch100",
+      "start_epoch": 100,
+      "selected_epoch": 100,
+      "source_val_loss": 5.050382146811545,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/Japan/runs/T02_soft_fixed_adv2/epochs/epoch_100.pt",
+      "center_refits_exposed": 0,
+      "target_updates_exposed": 0,
+      "time_matched_fixed": false,
+      "heldout_AP_used": false
+    }
+  ],
+  "complete_epoch_states": 100
+}

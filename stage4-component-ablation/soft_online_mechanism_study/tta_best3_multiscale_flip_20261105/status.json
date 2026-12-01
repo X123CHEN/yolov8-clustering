@@ -1,0 +1,24 @@
+{
+  "phase": "complete",
+  "gpu": 0,
+  "jobs": {
+    "T02_soft_fixed_adv2": {
+      "phase": "complete",
+      "child_pid": null,
+      "elapsed_s": 3843.592254441988
+    },
+    "T25_hard_online_ema_warm20": {
+      "phase": "complete",
+      "child_pid": null,
+      "elapsed_s": 3521.331039526034
+    },
+    "T19_soft_online_dynamic_target050": {
+      "phase": "complete",
+      "child_pid": null,
+      "elapsed_s": 3545.9692448830465
+    }
+  },
+  "worker_pid": 1587187,
+  "updated_at": "2026-11-05T19:46:49.101951+08:00",
+  "current_experiment": "T19_soft_online_dynamic_target050"
+}

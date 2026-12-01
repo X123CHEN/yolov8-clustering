@@ -1,0 +1,10 @@
+{
+  "worker_pids": {
+    "T13_soft_online_adv2_warm20_interval10_dynamic_tau": 319783,
+    "T14_soft_online_adv2_warm20_interval10_target025": 319784
+  },
+  "thread": "01a16422-7b17-7f12-adcd-bac772234c72",
+  "returncode": 0,
+  "stdout": "Queued message 01a18a28-d608-73f3-aa4a-03fcbaa33fce for thread 01a16422-7b17-7f12-adcd-bac772234c72.\n",
+  "stderr": ""
+}

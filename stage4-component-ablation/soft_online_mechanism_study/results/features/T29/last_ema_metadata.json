@@ -1,0 +1,26 @@
+{
+  "experiment": "T29",
+  "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round12_ema_smoothing_100ep_seed11_20261103/T29_soft_online_ema_target050_warm25/last_epoch_weights.pth",
+  "epoch": 100,
+  "weights": "detection_ema",
+  "source_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round12_ema_smoothing_100ep_seed11_20261103/source_snapshot",
+  "samples": 12742,
+  "image_index": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/results/features/T29/image_index.json",
+  "feature_shapes": [
+    [
+      12742,
+      256
+    ],
+    [
+      12742,
+      512
+    ]
+  ],
+  "preprocessing": "RGB; BICUBIC resize640; float32 /255; channel mean/std correction=1",
+  "scaler": "none; raw statistics",
+  "gpu": "6",
+  "seconds": 98.89005604397971,
+  "torch_version": "2.1.1+cu121",
+  "numpy_version": "1.26.4",
+  "historical_refresh_reconstruction": false
+}

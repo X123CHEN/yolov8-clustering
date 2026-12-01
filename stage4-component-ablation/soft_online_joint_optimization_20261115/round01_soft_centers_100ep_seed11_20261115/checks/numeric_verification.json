@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "hard_path_exact": true,
+  "real_source_rows": 12742,
+  "soft_fit": {
+    "temperature": 111.03002952565828,
+    "iterations": 9,
+    "converged": true,
+    "relative_movement": 9.596360021905797e-05,
+    "objective": [
+      237.04048188187713,
+      235.3996534840507,
+      235.17957594446204,
+      235.13658140749152,
+      235.12744999054033,
+      235.12545234877123,
+      235.1250081569881,
+      235.12490826556666,
+      235.12488561141598,
+      235.12488044092387
+    ],
+    "soft_mass": [
+      6149.441532983884,
+      6592.558467016103
+    ],
+    "mean_max_probability": 0.8470170529619,
+    "center_distance": 14.370514328815528
+  },
+  "configurations": {
+    "J01_student_r100_soft_centers": {
+      "only_algorithm_change": "online_center_fit: hard -> soft"
+    },
+    "J02_student_r050_soft_centers": {
+      "only_algorithm_change": "online_center_fit: hard -> soft"
+    },
+    "J03_ema_r100_soft_centers": {
+      "only_algorithm_change": "online_center_fit: hard -> soft"
+    },
+    "J04_ema_r050_soft_centers": {
+      "only_algorithm_change": "online_center_fit: hard -> soft"
+    }
+  }
+}

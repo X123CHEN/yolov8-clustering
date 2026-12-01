@@ -1,0 +1,177 @@
+"""Shared S4 protocol, independent components, and experiment schedules."""
+from copy import deepcopy
+
+
+DEFAULT_EXPERIMENT = '03_latent_kway_hard'
+
+COMMON = {
+    'epochs': 100,
+    'seed': 11,
+    'batch_size': 12,
+    'num_workers': 8,
+    'nominal_lr': 0.01,
+    'min_lr_ratio': 0.01,
+    'momentum': 0.937,
+    'weight_decay': 5e-4,
+    'critic_lr': 1e-5,
+    'critic_betas': [0.9, 0.999],
+    'gradient_clip': 2.0,
+    'detection_weight': 1.0,
+    'fab_weight': 0.3,
+    'soft_assignment': False,
+    'online_clustering': False,
+    'temperature_multiplier': 0.5,
+    'temperature_mode': 'fixed',
+    'gradient_probe_steps': [0],
+    'online_warmup_epochs': 10,
+    'online_refresh_interval': 5,
+}
+
+# FAB always uses the original domain labels; Soft/Online affect only the K-way targets.
+EXPERIMENTS = {
+    '00_detector_only': {
+        'title': '纯检测', 'gpu': 0, 'domain_partition': 'latent',
+        'adversary': 'none', 'fab': False, 'adversarial_weight': 0.0,
+    },
+    '01_country_multi_unique': {
+        'title': '国家域多专家', 'gpu': 1, 'domain_partition': 'country',
+        'adversary': 'multi_expert', 'fab': True, 'adversarial_weight': 0.7,
+    },
+    '02_latent_multi_unique': {
+        'title': '潜在域多专家', 'gpu': 2, 'domain_partition': 'latent',
+        'adversary': 'multi_expert', 'fab': True, 'adversarial_weight': 0.7,
+    },
+    '03_latent_kway_hard': {
+        'title': '潜在域Hard K-way', 'gpu': 3, 'domain_partition': 'latent',
+        'adversary': 'kway', 'fab': True,
+        'adversarial_weight': 0.014579329162945357,
+    },
+}
+
+for name, title, gpu, soft, online in (
+    ('A_hard_fixed', 'Hard Fixed', 4, False, False),
+    ('B_soft_fixed', 'Soft Fixed', 4, True, False),
+    ('C_hard_online', 'Hard Online', 5, False, True),
+    ('D_soft_online', 'Soft Online', 5, True, True),
+):
+    EXPERIMENTS[name] = dict(title=title, gpu=gpu, domain_partition='latent',
+        adversary='kway', fab=True, adversarial_weight=0.014579329162945357,
+        soft_assignment=soft, online_clustering=online)
+
+for name, base, title, gpu, change, hypothesis, overrides in (
+    ('T01_soft_fixed_tau025', 'B_soft_fixed', 'Soft Fixed 温度0.25', 4,
+     'temperature_multiplier: 0.5 -> 0.25',
+     '较低温度保留软边界并增强域目标区分度，检验软化程度是否影响检测收益。',
+     {'temperature_multiplier': 0.25}),
+    ('T02_soft_fixed_adv2', 'B_soft_fixed', 'Soft Fixed 对抗权重2倍', 5,
+     'adversarial_weight: 0.014579329162945357 -> 0.029158658325890714',
+     '保持软归属不变，检验增加域损失权重是否改善当前较弱的对抗影响；有效时补Hard同权重对照。',
+     {'adversarial_weight': 0.029158658325890714}),
+    ('T03_hard_online_interval10', 'C_hard_online', 'Hard Online 间隔10轮', 4,
+     'online_refresh_interval: 5 -> 10',
+     '保留第10轮首次刷新，降低目标切换频率，检验源域损失与在线更新频率的关系。',
+     {'online_refresh_interval': 10}),
+    ('T04_soft_online_dynamic_tau', 'D_soft_online', 'Soft Online 动态温度', 5,
+     'temperature_mode: fixed -> source_margin',
+     '每次刷新后固定距离差中位数与温度的比例为2，检验特征尺度变化引起的软目标变尖是否影响收益。',
+     {'temperature_mode': 'source_margin'}),
+    ('T05_hard_fixed_adv2', 'A_hard_fixed', 'Hard Fixed 对抗权重2倍对照', 4,
+     'adversarial_weight: 0.014579329162945357 -> 0.029158658325890714',
+     'T02七域40.958326%，较原Soft Fixed提高1.054073个百分点；补同权重Hard Fixed，分离共同权重调整与软标签的贡献。',
+     {'adversarial_weight': 0.029158658325890714}),
+    ('T06_soft_fixed_adv3', 'B_soft_fixed', 'Soft Fixed 对抗权重3倍', 5,
+     'adversarial_weight: 0.014579329162945357 -> 0.043737987488836075（相对T02再乘1.5）',
+     'T02同时改善源域与未见域，七域距41%差0.041674个百分点；保持温度0.5，检验相邻的3倍强度，不假设AP随权重单调。',
+     {'adversarial_weight': 3 * 0.014579329162945357}),
+    ('T07_soft_fixed_adv15', 'B_soft_fixed', 'Soft Fixed 对抗权重1.5倍', 4,
+     'adversarial_weight: 基准权重×1.5，temperature_multiplier保持0.5',
+     '同权重2倍时Soft比Hard高0.772813个百分点；3倍较2倍七域下降0.408503个百分点。向2倍以下检验1.5倍，寻找更合适的源域与未见域平衡。',
+     {'adversarial_weight': 1.5 * 0.014579329162945357}),
+    ('T08_soft_fixed_adv25', 'B_soft_fixed', 'Soft Fixed 对抗权重2.5倍', 5,
+     'adversarial_weight: 基准权重×2.5，temperature_multiplier保持0.5',
+     '2倍七域40.958326%，3倍40.549824%；3倍未见域略升但源域明显下降。检验二者之间的2.5倍，不继续向更强权重外推。',
+     {'adversarial_weight': 2.5 * 0.014579329162945357}),
+    ('T09_soft_fixed_adv2_tau0625', 'B_soft_fixed', 'Soft Fixed 权重2倍温度0.625', 4,
+     '相对T02仅temperature_multiplier: 0.5 -> 0.625；adversarial_weight保持2倍',
+     '1、1.5、2、2.5、3倍强度中2倍七域最高；较低温度0.25未改善。保留2倍权重，检验适度平缓的软目标是否改善源域与未见域平衡。',
+     {'adversarial_weight': 2 * 0.014579329162945357, 'temperature_multiplier': 0.625}),
+    ('T10_soft_online_adv2', 'D_soft_online', 'Soft Online 对抗权重2倍', 5,
+     '相对原D仅adversarial_weight: 基准1倍 -> 2倍；温度0.5、刷新间隔5轮保持原设置',
+     '2倍权重下Soft Fixed比同权重Hard Fixed高0.772813个百分点。检验这一强度与原在线更新的交互；与T02比较隔离Online增量。',
+     {'adversarial_weight': 2 * 0.014579329162945357}),
+    ('T11_soft_online_adv2_warm20', 'D_soft_online', 'Soft Online 权重2倍首次更新20轮', 2,
+     '相对T10仅首次重聚类: 完成10轮 -> 完成20轮；权重2倍、温度系数0.5、间隔5轮',
+     'T10首次更新后软标签变尖，七域较T02低1.263968个百分点；推迟首次更新至源验证损失下降趋缓的20轮，检验早期目标切换的影响。',
+     {'adversarial_weight': 2 * 0.014579329162945357, 'online_warmup_epochs': 20}),
+    ('T12_soft_online_adv2_warm20_interval10', 'D_soft_online', 'Soft Online 权重2倍首次更新20轮间隔10轮', 3,
+     '相对T11仅刷新间隔: 5 -> 10轮；首次更新20轮、权重2倍、温度系数0.5',
+     '与T11配对检验延后首次更新后减少目标切换频率的作用；既有T03是Hard且权重1倍，不能替代当前Soft权重2倍的对照。',
+     {'adversarial_weight': 2 * 0.014579329162945357,
+      'online_warmup_epochs': 20, 'online_refresh_interval': 10}),
+):
+    EXPERIMENTS[name] = dict(EXPERIMENTS[base], title=title, gpu=gpu,
+        reference_experiment=base, change_summary=change, hypothesis=hypothesis,
+        gradient_probe_steps=[0, 265, 531, 796], primary_metric='all7_voc_map50', **overrides)
+
+EXPERIMENT_GROUPS = {
+    'hard': ['00_detector_only', '01_country_multi_unique',
+             '02_latent_multi_unique', '03_latent_kway_hard'],
+    'soft_online': ['A_hard_fixed', 'B_soft_fixed', 'C_hard_online', 'D_soft_online'],
+    'soft_online_tuning': ['T01_soft_fixed_tau025', 'T02_soft_fixed_adv2',
+                           'T03_hard_online_interval10', 'T04_soft_online_dynamic_tau'],
+    'soft_online_tuning_strength': ['T05_hard_fixed_adv2', 'T06_soft_fixed_adv3'],
+    'soft_online_tuning_local': ['T07_soft_fixed_adv15', 'T08_soft_fixed_adv25'],
+    'soft_online_tuning_calibration': ['T09_soft_fixed_adv2_tau0625', 'T10_soft_online_adv2'],
+    'soft_online_tuning_online_schedule': ['T11_soft_online_adv2_warm20', 'T12_soft_online_adv2_warm20_interval10'],
+}
+
+# Each GPU executes its experiments sequentially, including evaluation.
+RUN_QUEUES = {
+    'hard': [[name] for name in EXPERIMENT_GROUPS['hard']],
+    'soft_online': [['B_soft_fixed', 'A_hard_fixed'], ['C_hard_online', 'D_soft_online']],
+    'soft_online_tuning': [['T01_soft_fixed_tau025', 'T03_hard_online_interval10'],
+                           ['T02_soft_fixed_adv2', 'T04_soft_online_dynamic_tau']],
+    'soft_online_tuning_strength': [['T05_hard_fixed_adv2'], ['T06_soft_fixed_adv3']],
+    'soft_online_tuning_local': [['T07_soft_fixed_adv15'], ['T08_soft_fixed_adv25']],
+    'soft_online_tuning_calibration': [['T09_soft_fixed_adv2_tau0625'], ['T10_soft_online_adv2']],
+    'soft_online_tuning_online_schedule': [['T11_soft_online_adv2_warm20'], ['T12_soft_online_adv2_warm20_interval10']],
+}
+
+EVALUATION = {
+    'primary_metric': 'target4_voc_map50',
+    'secondary_metric': 'all7_voc_map50',
+    'domains': ['Japan', 'India', 'United_States', 'Norway', 'new_Czech',
+                'new_China_Drone', 'new_China_MotorBike'],
+    'source_domains': ['Japan', 'India', 'United_States'],
+    'target_domains': ['Norway', 'new_Czech', 'new_China_Drone', 'new_China_MotorBike'],
+}
+
+
+def resolve(experiment=None):
+    name = experiment or DEFAULT_EXPERIMENT
+    config = deepcopy(COMMON)
+    config.update(deepcopy(EXPERIMENTS[name]))
+    config['experiment'] = name
+    if config['domain_partition'] not in ('country', 'latent'):
+        raise ValueError('domain_partition must be country or latent')
+    if config['adversary'] not in ('none', 'multi_expert', 'kway'):
+        raise ValueError('Unsupported adversary')
+    if config['adversary'] == 'none' and config['adversarial_weight'] != 0:
+        raise ValueError('Disabled adversary must have zero weight')
+    if not isinstance(config['fab'], bool):
+        raise ValueError('fab must be a boolean')
+    for key in ('soft_assignment', 'online_clustering'):
+        if not isinstance(config[key], bool):
+            raise ValueError(f'{key} must be a boolean')
+    if config['soft_assignment'] or config['online_clustering']:
+        if config['adversary'] != 'kway' or config['domain_partition'] != 'latent':
+            raise ValueError('Soft/Online require the latent-domain K-way adversary')
+    if config['temperature_multiplier'] <= 0:
+        raise ValueError('temperature_multiplier must be positive')
+    if config['temperature_mode'] not in ('fixed', 'source_margin'):
+        raise ValueError('Unsupported temperature mode')
+    if config['temperature_mode'] != 'fixed' and not (config['soft_assignment'] and config['online_clustering']):
+        raise ValueError('Dynamic temperature requires Soft Online')
+    if config['online_warmup_epochs'] < 1 or config['online_refresh_interval'] < 1:
+        raise ValueError('Online warmup and refresh interval must be positive')
+    return config

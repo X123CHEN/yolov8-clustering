@@ -1,0 +1,25 @@
+{
+  "reference_suite": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/controlled_100ep_seed11_20261018_171850",
+  "reference_run": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/controlled_100ep_seed11_20261018_171850/03_latent_kway_soft_fixed",
+  "suite": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_replay_100ep_seed11_20261019_233639",
+  "experiment": "03_latent_kway_soft_fixed",
+  "python": "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+  "gpu": 5,
+  "gpu_uuid": "GPU-fc3f624b-2372-0a08-ab7a-1a3e80dfc70d",
+  "screen": "s4_soft_replay_20261019_233639",
+  "environment": {
+    "python": "3.10.20",
+    "torch": "2.1.1+cu121",
+    "torchvision": "0.16.1+cu121",
+    "cuda": "12.1",
+    "cudnn": 8906
+  },
+  "source_files_compared": 72,
+  "source_files_byte_equal": true,
+  "epochs": 100,
+  "seed": 11,
+  "batch_size": 12,
+  "num_workers": 8,
+  "alpha_domain": 0.014579329162945357,
+  "resume": false
+}

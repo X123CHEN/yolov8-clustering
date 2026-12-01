@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "controller_pid": 306556,
+  "jobs": [
+    {
+      "experiment": "J01_student_r100_soft_centers",
+      "gpu": 4,
+      "gpu_uuid": "GPU-f637ace8-f70c-f0f7-f2bd-099a1b675a89",
+      "training_pid": 306806,
+      "observed_optimizer_step": 300,
+      "config_matches": true,
+      "finite_loss": true
+    },
+    {
+      "experiment": "J02_student_r050_soft_centers",
+      "gpu": 5,
+      "gpu_uuid": "GPU-fc3f624b-2372-0a08-ab7a-1a3e80dfc70d",
+      "training_pid": 306822,
+      "observed_optimizer_step": 300,
+      "config_matches": true,
+      "finite_loss": true
+    },
+    {
+      "experiment": "J03_ema_r100_soft_centers",
+      "gpu": 6,
+      "gpu_uuid": "GPU-be27f98f-bb91-b712-0823-5e26c700058b",
+      "training_pid": 306865,
+      "observed_optimizer_step": 300,
+      "config_matches": true,
+      "finite_loss": true
+    },
+    {
+      "experiment": "J04_ema_r050_soft_centers",
+      "gpu": 7,
+      "gpu_uuid": "GPU-1985fe5f-c6aa-6fd4-4e20-f725dd2a3b5c",
+      "training_pid": 306871,
+      "observed_optimizer_step": 300,
+      "config_matches": true,
+      "finite_loss": true
+    }
+  ]
+}

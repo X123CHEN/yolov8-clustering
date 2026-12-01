@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "source_only": true,
+  "source_states": [
+    26,
+    27
+  ],
+  "gradient_images_per_state": 96,
+  "batches_per_state": 8,
+  "reference_epoch": 25,
+  "optimizer_updates": 0,
+  "new_detection_training_jobs": 0,
+  "formal_model_selection_changed": false,
+  "unseen_AP_read": false,
+  "new_full_source_feature_extractions": 0,
+  "source_gradient_batch_forwards": 16
+}

@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "epochs": 100,
+  "selected_epoch": 26,
+  "selected_refreshes": [
+    25
+  ],
+  "images": 9433,
+  "ap_delta_percentage_points": {
+    "all7": 0.019664949513636953,
+    "source3": 0.6493828582975869,
+    "target4": -0.4526234820743269
+  },
+  "source_paired_probe_bootstrap": 200,
+  "new_gpu_jobs_for_analysis": 0,
+  "unseen_ap_used_for_training_decision": false,
+  "conditional_concat_benefit_supported": false,
+  "next_independent_mechanism": "C06 class-selected lightweight domain readout with shared trunk; direct C02 control"
+}

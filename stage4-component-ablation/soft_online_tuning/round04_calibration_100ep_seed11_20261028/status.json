@@ -1,0 +1,42 @@
+{
+  "complete": true,
+  "jobs": {
+    "T09_soft_fixed_adv2_tau0625": {
+      "gpu": 4,
+      "screen": "test_only_gpu4_20261028",
+      "phase": "complete",
+      "predecessor": null,
+      "worker_pid": 41607,
+      "updated_at": "2026-10-28T22:42:54.025588+08:00",
+      "epochs_completed": 100,
+      "child_pid": 41610,
+      "testing_policy": "authorized_deferred_test",
+      "automatic_testing_disabled": false,
+      "selected_epoch": 24,
+      "training_completed_at": "2026-10-28T13:26:39.099126+08:00",
+      "testing_started_at": "2026-10-28T21:57:20.470955+08:00",
+      "testing_gpu": 4,
+      "testing_completed_at": "2026-10-28T22:42:54.025364+08:00"
+    },
+    "T10_soft_online_adv2": {
+      "gpu": 5,
+      "screen": "test_only_gpu5_20261028",
+      "phase": "complete",
+      "predecessor": null,
+      "worker_pid": 41609,
+      "updated_at": "2026-10-28T22:42:54.072739+08:00",
+      "epochs_completed": 100,
+      "child_pid": 41611,
+      "testing_policy": "authorized_deferred_test",
+      "automatic_testing_disabled": false,
+      "selected_epoch": 25,
+      "training_completed_at": "2026-10-28T14:29:25.973216+08:00",
+      "testing_started_at": "2026-10-28T21:57:20.512678+08:00",
+      "testing_gpu": 5,
+      "testing_completed_at": "2026-10-28T22:42:54.072563+08:00"
+    }
+  },
+  "testing_policy": "authorized_deferred_test",
+  "completion_scope": "training_and_evaluation",
+  "requested_scope": "training_and_evaluation"
+}

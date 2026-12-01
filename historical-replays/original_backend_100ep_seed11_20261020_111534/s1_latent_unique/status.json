@@ -1,0 +1,14 @@
+{
+  "phase": "complete",
+  "gpu": 5,
+  "worker_pid": 3980849,
+  "updated_at": "2026-10-21T08:39:48.293833+08:00",
+  "epochs_completed": 100,
+  "first_metric_difference": {
+    "epoch": 1,
+    "field": "train_loss",
+    "reference": "104.69589299973018",
+    "replay": "104.69955231551752"
+  },
+  "comparison": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/historical-replays/original_backend_100ep_seed11_20261020_111534/s1_latent_unique/重跑对比报告.md"
+}

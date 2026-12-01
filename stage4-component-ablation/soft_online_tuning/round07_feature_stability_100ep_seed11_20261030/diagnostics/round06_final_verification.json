@@ -1,0 +1,45 @@
+{
+  "verified_at": "2026-10-30T16:31:35.719656+08:00",
+  "standard_protocol_matches": true,
+  "runs": {
+    "T13_soft_online_adv2_warm20_interval10_dynamic_tau": {
+      "epochs_completed": 100,
+      "images_tested": 9433,
+      "selected_epoch": 28,
+      "source_loss_selects_ema": true,
+      "updates_before_selected": [
+        20
+      ],
+      "all7_voc_map50": 0.4056302318279947,
+      "goal_reached": false
+    },
+    "T14_soft_online_adv2_warm20_interval10_target025": {
+      "epochs_completed": 100,
+      "images_tested": 9433,
+      "selected_epoch": 26,
+      "source_loss_selects_ema": true,
+      "updates_before_selected": [
+        20
+      ],
+      "all7_voc_map50": 0.4036050144209596,
+      "goal_reached": false
+    }
+  },
+  "paired_differences_pp": {
+    "T13-T12": {
+      "all7": 0.08802754906570565,
+      "target4": 0.12189585204514519,
+      "source3": 0.04286981175978255
+    },
+    "T14-T12": {
+      "all7": -0.11449419163780394,
+      "target4": 0.03214536697626058,
+      "source3": -0.3100136031232381
+    },
+    "T13-T02": {
+      "all7": -0.39530323319371674,
+      "target4": 0.033094471199279774,
+      "source3": -0.9665001723843991
+    }
+  }
+}

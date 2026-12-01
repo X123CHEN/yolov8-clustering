@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "epochs": [
+    25,
+    30,
+    100
+  ],
+  "images_per_checkpoint": 9433,
+  "complete_epoch_states": 100
+}

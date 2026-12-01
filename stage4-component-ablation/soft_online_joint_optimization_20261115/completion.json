@@ -1,0 +1,64 @@
+{
+  "status": "closed_no_supported_next_experiment",
+  "goal_reached": false,
+  "success_threshold": 0.415,
+  "stop_condition": "evidence_based_end_of_supported_search_under_current_protocol",
+  "best": {
+    "batch": "round01_soft_centers_100ep_seed11_20261115",
+    "experiment": "J02_student_r050_soft_centers",
+    "reference": "M01_student25_r050_fixedT",
+    "gpu": 5,
+    "all7_voc_map50": 0.4101899856009536,
+    "source3_voc_map50": 0.5917151161198313,
+    "target4_voc_map50": 0.27404613771179526,
+    "delta_reference_pp": 0.40257464689509304,
+    "selected_epoch": 30,
+    "selected_online_exposure": true,
+    "feature": "student",
+    "target_rate": 0.5,
+    "adversarial_weight": 0.029158658325890714,
+    "warmup": 25,
+    "center_temperature_ratio": 1.0,
+    "weights": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_joint_optimization_20261115/round01_soft_centers_100ep_seed11_20261115/J02_student_r050_soft_centers/best_epoch_weights.pth"
+  },
+  "gap_pp": 0.48100143990463806,
+  "batches": [
+    {
+      "batch": "round01_soft_centers_100ep_seed11_20261115",
+      "experiments": 4,
+      "best_ap50": 0.4101899856009536,
+      "improved_pairs": 3
+    },
+    {
+      "batch": "round02_target_rate_100ep_seed11_20261116",
+      "experiments": 4,
+      "best_ap50": 0.4093107663031502,
+      "improved_pairs": 0
+    },
+    {
+      "batch": "round03_adversarial_strength_100ep_seed11_20261117",
+      "experiments": 4,
+      "best_ap50": 0.40559098933831134,
+      "improved_pairs": 0
+    },
+    {
+      "batch": "round04_refresh_timing_100ep_seed11_20261117",
+      "experiments": 4,
+      "best_ap50": 0.40806266852350753,
+      "improved_pairs": 0
+    },
+    {
+      "batch": "round05_center_entropy_100ep_seed11_20261118",
+      "experiments": 4,
+      "best_ap50": 0.41011094521927977,
+      "improved_pairs": 0
+    }
+  ],
+  "formal_experiments": 20,
+  "epochs_per_experiment": 100,
+  "total_training_epochs": 2000,
+  "followup_experiments_without_paired_improvement": 16,
+  "new_batches_pending": false,
+  "decision": "收束决策.md",
+  "final_comparison": "final_comparison.csv"
+}

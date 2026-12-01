@@ -1,0 +1,147 @@
+{
+  "passed": true,
+  "epoch": 50,
+  "results": [
+    {
+      "experiment": "J13_student_r050_warm20",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_steps": 53100,
+      "best_epoch": 28,
+      "best_val_loss": 4.607830751481368,
+      "epoch50_val_loss": 4.731348337839596,
+      "adversarial_weight": 0.029158658325890714,
+      "target_update_rate": 0.5,
+      "selected_effective_refreshes": 1,
+      "fits": [
+        {
+          "epoch": 20,
+          "iterations": 8,
+          "objective_start": 245.7436648327453,
+          "objective_end": 245.17039517932824,
+          "center_distance": 18.999285132717215
+        },
+        {
+          "epoch": 30,
+          "iterations": 9,
+          "objective_start": 241.5912670249371,
+          "objective_end": 240.70131246068678,
+          "center_distance": 17.203064219437568
+        },
+        {
+          "epoch": 40,
+          "iterations": 12,
+          "objective_start": 323.85584862431176,
+          "objective_end": 322.96779892622305,
+          "center_distance": 18.310296134639813
+        }
+      ]
+    },
+    {
+      "experiment": "J14_student_r050_warm23",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_steps": 53100,
+      "best_epoch": 28,
+      "best_val_loss": 4.610221997577342,
+      "epoch50_val_loss": 4.72429490628554,
+      "adversarial_weight": 0.029158658325890714,
+      "target_update_rate": 0.5,
+      "selected_effective_refreshes": 1,
+      "fits": [
+        {
+          "epoch": 23,
+          "iterations": 9,
+          "objective_start": 245.79104122546357,
+          "objective_end": 245.06977704668824,
+          "center_distance": 18.089715917454175
+        },
+        {
+          "epoch": 33,
+          "iterations": 7,
+          "objective_start": 255.86820359355735,
+          "objective_end": 254.83429111131576,
+          "center_distance": 16.14863394379778
+        },
+        {
+          "epoch": 43,
+          "iterations": 11,
+          "objective_start": 241.82084004800302,
+          "objective_end": 240.61287176897767,
+          "center_distance": 18.15057440673529
+        }
+      ]
+    },
+    {
+      "experiment": "J15_ema_r050_warm20",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_steps": 53100,
+      "best_epoch": 25,
+      "best_val_loss": 4.605694798368904,
+      "epoch50_val_loss": 4.735693456539557,
+      "adversarial_weight": 0.029158658325890714,
+      "target_update_rate": 0.5,
+      "selected_effective_refreshes": 1,
+      "fits": [
+        {
+          "epoch": 20,
+          "iterations": 9,
+          "objective_start": 245.91392250411008,
+          "objective_end": 245.09470597525495,
+          "center_distance": 17.649557747219767
+        },
+        {
+          "epoch": 30,
+          "iterations": 9,
+          "objective_start": 237.84503001381654,
+          "objective_end": 236.82695214979282,
+          "center_distance": 16.708880724851362
+        },
+        {
+          "epoch": 40,
+          "iterations": 9,
+          "objective_start": 229.49074425857833,
+          "objective_end": 228.25002190401085,
+          "center_distance": 15.833971872445591
+        }
+      ]
+    },
+    {
+      "experiment": "J16_ema_r050_warm23",
+      "optimizer_steps": 53100,
+      "ema_updates": 53100,
+      "critic_steps": 53100,
+      "best_epoch": 30,
+      "best_val_loss": 4.609735384658354,
+      "epoch50_val_loss": 4.713755503371733,
+      "adversarial_weight": 0.029158658325890714,
+      "target_update_rate": 0.5,
+      "selected_effective_refreshes": 1,
+      "fits": [
+        {
+          "epoch": 23,
+          "iterations": 9,
+          "objective_start": 242.76303961279942,
+          "objective_end": 241.89254482275956,
+          "center_distance": 17.454981868387097
+        },
+        {
+          "epoch": 33,
+          "iterations": 9,
+          "objective_start": 236.25365267823457,
+          "objective_end": 235.20222183707915,
+          "center_distance": 16.529695585365793
+        },
+        {
+          "epoch": 43,
+          "iterations": 10,
+          "objective_start": 237.67620887334252,
+          "objective_end": 236.37728005208402,
+          "center_distance": 15.737295616093602
+        }
+      ]
+    }
+  ],
+  "target_cache_audit": "epoch050_audit.json"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "image_index": 3179,
+    "box_index": 3,
+    "box": [
+      198,
+      474,
+      198,
+      475,
+      2
+    ],
+    "reason": "nonpositive clipped width/height"
+  }
+]

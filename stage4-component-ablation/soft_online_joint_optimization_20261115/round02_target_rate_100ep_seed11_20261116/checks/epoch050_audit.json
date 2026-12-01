@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "epoch": 50,
+  "results": [
+    {
+      "experiment": "J05_student_r025_soft_centers",
+      "epochs": 50,
+      "refresh_epochs": [
+        25,
+        35,
+        45
+      ],
+      "max_target_formula_error": 0.0,
+      "best_epoch": 28,
+      "selected_effective_refreshes": 1,
+      "val_loss_at_checkpoint": 4.6113685788820735
+    },
+    {
+      "experiment": "J06_student_r075_soft_centers",
+      "epochs": 50,
+      "refresh_epochs": [
+        25,
+        35,
+        45
+      ],
+      "max_target_formula_error": 0.0,
+      "best_epoch": 30,
+      "selected_effective_refreshes": 1,
+      "val_loss_at_checkpoint": 4.610128255944756
+    },
+    {
+      "experiment": "J07_ema_r025_soft_centers",
+      "epochs": 50,
+      "refresh_epochs": [
+        25,
+        35,
+        45
+      ],
+      "max_target_formula_error": 0.0,
+      "best_epoch": 28,
+      "selected_effective_refreshes": 1,
+      "val_loss_at_checkpoint": 4.61181648232829
+    },
+    {
+      "experiment": "J08_ema_r075_soft_centers",
+      "epochs": 50,
+      "refresh_epochs": [
+        25,
+        35,
+        45
+      ],
+      "max_target_formula_error": 0.0,
+      "best_epoch": 28,
+      "selected_effective_refreshes": 1,
+      "val_loss_at_checkpoint": 4.610911592766268
+    }
+  ]
+}

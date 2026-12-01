@@ -1,0 +1,195 @@
+{
+  "passed": true,
+  "threshold_reached": false,
+  "allowed_stop_condition": "No evidence-supported next candidate under current protocol; see 收束决策.md",
+  "formal_experiments": 20,
+  "completed_training_epochs": 2000,
+  "completed_seven_domain_evaluations": 20,
+  "best_experiment": "J02_student_r050_soft_centers",
+  "best_ap50": 0.4101899856009536,
+  "gap_pp": 0.48100143990463806,
+  "active_processes": [],
+  "process_inspection_evidence": "process_exit_evidence.json",
+  "checks": [
+    {
+      "batch": "round01_soft_centers_100ep_seed11_20261115",
+      "experiment": "J01_student_r100_soft_centers",
+      "only_algorithm_change": "online_center_fit",
+      "gpu": 4,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round01_soft_centers_100ep_seed11_20261115",
+      "experiment": "J02_student_r050_soft_centers",
+      "only_algorithm_change": "online_center_fit",
+      "gpu": 5,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round01_soft_centers_100ep_seed11_20261115",
+      "experiment": "J03_ema_r100_soft_centers",
+      "only_algorithm_change": "online_center_fit",
+      "gpu": 6,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round01_soft_centers_100ep_seed11_20261115",
+      "experiment": "J04_ema_r050_soft_centers",
+      "only_algorithm_change": "online_center_fit",
+      "gpu": 7,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round02_target_rate_100ep_seed11_20261116",
+      "experiment": "J05_student_r025_soft_centers",
+      "only_algorithm_change": "online_target_update_rate",
+      "gpu": 4,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round02_target_rate_100ep_seed11_20261116",
+      "experiment": "J06_student_r075_soft_centers",
+      "only_algorithm_change": "online_target_update_rate",
+      "gpu": 5,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round02_target_rate_100ep_seed11_20261116",
+      "experiment": "J07_ema_r025_soft_centers",
+      "only_algorithm_change": "online_target_update_rate",
+      "gpu": 6,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round02_target_rate_100ep_seed11_20261116",
+      "experiment": "J08_ema_r075_soft_centers",
+      "only_algorithm_change": "online_target_update_rate",
+      "gpu": 7,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round03_adversarial_strength_100ep_seed11_20261117",
+      "experiment": "J09_student_r050_adv15",
+      "only_algorithm_change": "adversarial_weight",
+      "gpu": 4,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round03_adversarial_strength_100ep_seed11_20261117",
+      "experiment": "J10_student_r050_adv25",
+      "only_algorithm_change": "adversarial_weight",
+      "gpu": 5,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round03_adversarial_strength_100ep_seed11_20261117",
+      "experiment": "J11_ema_r050_adv15",
+      "only_algorithm_change": "adversarial_weight",
+      "gpu": 6,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round03_adversarial_strength_100ep_seed11_20261117",
+      "experiment": "J12_ema_r050_adv25",
+      "only_algorithm_change": "adversarial_weight",
+      "gpu": 7,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round04_refresh_timing_100ep_seed11_20261117",
+      "experiment": "J13_student_r050_warm20",
+      "only_algorithm_change": "online_warmup_epochs",
+      "gpu": 4,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round04_refresh_timing_100ep_seed11_20261117",
+      "experiment": "J14_student_r050_warm23",
+      "only_algorithm_change": "online_warmup_epochs",
+      "gpu": 5,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round04_refresh_timing_100ep_seed11_20261117",
+      "experiment": "J15_ema_r050_warm20",
+      "only_algorithm_change": "online_warmup_epochs",
+      "gpu": 6,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round04_refresh_timing_100ep_seed11_20261117",
+      "experiment": "J16_ema_r050_warm23",
+      "only_algorithm_change": "online_warmup_epochs",
+      "gpu": 7,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round05_center_entropy_100ep_seed11_20261118",
+      "experiment": "J17_student_centerT075",
+      "only_algorithm_change": "online_center_temperature_ratio",
+      "gpu": 4,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round05_center_entropy_100ep_seed11_20261118",
+      "experiment": "J18_student_centerT125",
+      "only_algorithm_change": "online_center_temperature_ratio",
+      "gpu": 5,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round05_center_entropy_100ep_seed11_20261118",
+      "experiment": "J19_ema_centerT075",
+      "only_algorithm_change": "online_center_temperature_ratio",
+      "gpu": 6,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    },
+    {
+      "batch": "round05_center_entropy_100ep_seed11_20261118",
+      "experiment": "J20_ema_centerT125",
+      "only_algorithm_change": "online_center_temperature_ratio",
+      "gpu": 7,
+      "epochs": 100,
+      "steps": 106200,
+      "images": 9433
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "experiment": "M01",
+      "protocol": "A",
+      "start_epoch": 1,
+      "selected_epoch": 27,
+      "source_val_loss": 4.611867860933045,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/M01_student25_r050_fixedT/epochs/epoch_027.pt",
+      "center_refits_exposed": 1,
+      "target_updates_exposed": 1,
+      "target_version": 25,
+      "new_test_metrics_used_for_selection": false
+    },
+    {
+      "experiment": "M01",
+      "protocol": "B",
+      "start_epoch": 55,
+      "selected_epoch": 55,
+      "source_val_loss": 4.784260719864812,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/M01_student25_r050_fixedT/epochs/epoch_055.pt",
+      "center_refits_exposed": 3,
+      "target_updates_exposed": 3,
+      "target_version": 45,
+      "new_test_metrics_used_for_selection": false
+    },
+    {
+      "experiment": "M01",
+      "protocol": "epoch100",
+      "start_epoch": 100,
+      "selected_epoch": 100,
+      "source_val_loss": 5.282126411720736,
+      "checkpoint": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/reproductions/M01/M01_student25_r050_fixedT/epochs/epoch_100.pt",
+      "center_refits_exposed": 8,
+      "target_updates_exposed": 8,
+      "target_version": 95,
+      "new_test_metrics_used_for_selection": false
+    }
+  ],
+  "complete_epoch_states": 100,
+  "source_only_selection": true,
+  "FAB_preserved": true
+}

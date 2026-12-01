@@ -1,0 +1,15 @@
+{
+  "launched_at": "2026-10-17T17:02:15.892447+08:00",
+  "jobs": {
+    "E_original_D": {
+      "gpu": 0,
+      "phase": "prepared",
+      "screen": "s3orig_E_gpu0_20261017_165229"
+    },
+    "F_original_D_center_teacher_EMA": {
+      "gpu": 1,
+      "phase": "prepared",
+      "screen": "s3orig_F_gpu1_20261017_165229"
+    }
+  }
+}

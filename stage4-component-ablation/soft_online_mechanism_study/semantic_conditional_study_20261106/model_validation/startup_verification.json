@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "weight": 0.22017749279966878,
+  "initial_student_exact": true,
+  "initial_targets_exact": true,
+  "nonzero_conditional_gradients": true,
+  "finite_updates": true,
+  "optimizer_steps": 3,
+  "formal_epochs": 100,
+  "formal_seed": 11
+}

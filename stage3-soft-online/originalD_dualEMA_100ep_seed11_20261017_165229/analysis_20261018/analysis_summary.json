@@ -1,0 +1,88 @@
+{
+  "differences_pp": {
+    "all_voc_map50": -0.1346832270471443,
+    "target_voc_map50": 0.3657938550417905,
+    "source_voc_map50": -0.8019860031657222,
+    "target_coco_map50": 0.2254834067721312,
+    "target_coco_map50_95": 0.24127358155641987
+  },
+  "domain_changes": [
+    {
+      "domain": "Japan",
+      "E_voc_percent": 59.87386594768852,
+      "F_voc_percent": 59.535774196070705,
+      "delta_voc_pp": -0.33809175161781946,
+      "delta_coco50_pp": -0.565139141054749,
+      "delta_coco5095_pp": -0.20955329425670355
+    },
+    {
+      "domain": "India",
+      "E_voc_percent": 46.845930029733864,
+      "F_voc_percent": 45.93588534408495,
+      "delta_voc_pp": -0.9100446856489086,
+      "delta_coco50_pp": -1.0048903243625062,
+      "delta_coco5095_pp": -1.1757513906998058
+    },
+    {
+      "domain": "United_States",
+      "E_voc_percent": 67.79916556471197,
+      "F_voc_percent": 66.64134399248157,
+      "delta_voc_pp": -1.1578215722304108,
+      "delta_coco50_pp": -0.7069131006132268,
+      "delta_coco5095_pp": -0.9054971184002614
+    },
+    {
+      "domain": "Norway",
+      "E_voc_percent": 12.365885726130525,
+      "F_voc_percent": 12.780959829665067,
+      "delta_voc_pp": 0.41507410353454205,
+      "delta_coco50_pp": 0.3094267625572189,
+      "delta_coco5095_pp": 0.18762468155838208
+    },
+    {
+      "domain": "new_Czech",
+      "E_voc_percent": 26.658434901814935,
+      "F_voc_percent": 25.88435658580283,
+      "delta_voc_pp": -0.7740783160121056,
+      "delta_coco50_pp": -0.7033188639519572,
+      "delta_coco5095_pp": -0.08097836938669861
+    },
+    {
+      "domain": "new_China_Drone",
+      "E_voc_percent": 31.501686715798648,
+      "F_voc_percent": 32.936169524935075,
+      "delta_voc_pp": 1.4344828091364281,
+      "delta_coco50_pp": 1.1564459550089334,
+      "delta_coco5095_pp": 0.5097491009931093
+    },
+    {
+      "domain": "new_China_MotorBike",
+      "E_voc_percent": 38.85498915315818,
+      "F_voc_percent": 39.24268597666647,
+      "delta_voc_pp": 0.3876968235082934,
+      "delta_coco50_pp": 0.13937977347431296,
+      "delta_coco5095_pp": 0.3486989130608825
+    }
+  ],
+  "first_different_epoch": {
+    "train_loss": 11,
+    "val_loss": 11,
+    "loss_yolo": 11,
+    "loss_triplet": 11,
+    "loss_generator": 11
+  },
+  "selected_checkpoints": {
+    "E_original_D": {
+      "epoch": 26,
+      "val_loss": 4.609402599646218,
+      "criterion": "minimum val_loss",
+      "validation_images": 1592
+    },
+    "F_original_D_center_teacher_EMA": {
+      "epoch": 26,
+      "val_loss": 4.612030258729829,
+      "criterion": "minimum val_loss",
+      "validation_images": 1592
+    }
+  }
+}

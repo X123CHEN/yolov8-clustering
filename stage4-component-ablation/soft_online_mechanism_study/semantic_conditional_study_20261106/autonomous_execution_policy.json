@@ -1,0 +1,907 @@
+{
+  "updated_at": "2026-11-10",
+  "allowed_gpus": [
+    0,
+    1,
+    4,
+    5
+  ],
+  "gpu_preference": [
+    5,
+    4,
+    0,
+    1
+  ],
+  "authorization": "用户明确授权C01结束后自主分析并接续后续实验，无需逐项指令；每次启动前检查空闲，不抢占。",
+  "current_experiment": "C08_online_background_style",
+  "current_controller_pid": 3312058,
+  "current_controller_gpu_scope": [
+    0,
+    1,
+    4,
+    5
+  ],
+  "current_frozen_training_unchanged": true,
+  "automatic_followup": true,
+  "per_experiment_confirmation_required": false,
+  "parallelism": "Preregister independent, plausible mechanism hypotheses and run matched training/diagnostics concurrently on idle authorized GPUs; outcome proof is not a prerequisite.",
+  "protocol": {
+    "epochs": 100,
+    "seed": 11,
+    "batch": 12,
+    "input_size": 640,
+    "selection": "minimum source validation detection loss, detection EMA",
+    "primary_metric": "standard single-view equal-domain VOC AP50",
+    "success_threshold": 0.41
+  },
+  "preserve_prior_experiments": true,
+  "unseen_ap_for_training_decisions": false,
+  "parameter_grid": false,
+  "policy_document": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/自动接续执行约定.md",
+  "goal_active": false,
+  "current_training_pid": 3319160,
+  "controller_handoff": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/model_validation/controller_handoff.json",
+  "goal_status": "paused",
+  "goal_thread_id": "01a1a5e5-e65f-7770-97c1-ea9bfc15230b",
+  "goal_activated_at": "2026-11-06T21:16:12.835281+08:00",
+  "pending_source_diagnostics": [],
+  "progress_notification_epochs": [
+    50,
+    100
+  ],
+  "routine_progress_messages": false,
+  "current_batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111",
+  "previous_completed_experiment": "C01_online_class_conditional",
+  "C01_final_report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/semantic_conditional_study_20261106/final_results.md",
+  "parallel_diagnostics": [
+    {
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round08_refresh_target_gradient_diagnosis_20261107",
+      "name": "refresh025_leaf",
+      "refresh_epoch": 25,
+      "pid": 2247038,
+      "gpu": 0,
+      "launch_record": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round08_refresh_target_gradient_diagnosis_20261107/launches/refresh025_leaf.json",
+      "independent_of_C02": true,
+      "status": "complete",
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round08_refresh_target_gradient_diagnosis_20261107/refresh_025/completion.json"
+    },
+    {
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round08_refresh_target_gradient_diagnosis_20261107",
+      "name": "refresh035_leaf",
+      "refresh_epoch": 35,
+      "pid": 2247087,
+      "gpu": 1,
+      "launch_record": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round08_refresh_target_gradient_diagnosis_20261107/launches/refresh035_leaf.json",
+      "independent_of_C02": true,
+      "status": "complete",
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round08_refresh_target_gradient_diagnosis_20261107/refresh_035/completion.json"
+    },
+    {
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round10_roi_feature_dependency_diagnosis_20261107",
+      "name": "ROI_dependency_refresh025_before",
+      "pid": 2252925,
+      "gpu": 0,
+      "launch_record": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round10_roi_feature_dependency_diagnosis_20261107/launches/refresh025_before_matched_batch.json",
+      "status": "complete",
+      "independent_of_C02_C03": true,
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round10_roi_feature_dependency_diagnosis_20261107/completion.json",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round10_roi_feature_dependency_diagnosis_20261107/诊断结果.md"
+    },
+    {
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round10_roi_feature_dependency_diagnosis_20261107",
+      "name": "ROI_dependency_selected_best",
+      "pid": 2252938,
+      "gpu": 1,
+      "launch_record": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round10_roi_feature_dependency_diagnosis_20261107/launches/selected_best_matched_batch.json",
+      "status": "complete",
+      "independent_of_C02_C03": true,
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round10_roi_feature_dependency_diagnosis_20261107/completion.json",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round10_roi_feature_dependency_diagnosis_20261107/诊断结果.md"
+    },
+    {
+      "name": "C02_selected_student_head_diagnosis",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round14_unconditional_head_diagnosis_20261108",
+      "status": "complete",
+      "gpu": 1,
+      "student_updates": 0,
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round14_unconditional_head_diagnosis_20261108/诊断结果.md",
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round14_unconditional_head_diagnosis_20261108/completion.json"
+    },
+    {
+      "name": "C05_onset_decomposition",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round16_roi_onset_decomposition_20261108",
+      "gpu": 4,
+      "pid": 2643442,
+      "status": "complete",
+      "reused_selected_best": true,
+      "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round16_roi_onset_decomposition_20261108/实验计划.md",
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round16_roi_onset_decomposition_20261108/completion.json",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round16_roi_onset_decomposition_20261108/诊断结果.md"
+    },
+    {
+      "name": "round18_matched035_roi_diagnosis_20261109",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round18_matched035_roi_diagnosis_20261109",
+      "status": "complete",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round18_matched035_roi_diagnosis_20261109/诊断结果.md",
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round18_matched035_roi_diagnosis_20261109/completion.json"
+    },
+    {
+      "name": "round19_foreground_background_domain_diagnosis_20261109",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round19_foreground_background_domain_diagnosis_20261109",
+      "status": "complete",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round19_foreground_background_domain_diagnosis_20261109/诊断结果.md",
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round19_foreground_background_domain_diagnosis_20261109/completion.json"
+    },
+    {
+      "name": "round21_background_gradient_scope_diagnosis_20261109",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round21_background_gradient_scope_diagnosis_20261109",
+      "status": "complete",
+      "source_only": true,
+      "unseen_used": false,
+      "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round21_background_gradient_scope_diagnosis_20261109/实验计划.md",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round21_background_gradient_scope_diagnosis_20261109/诊断结果.md",
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round21_background_gradient_scope_diagnosis_20261109/completion.json"
+    },
+    {
+      "name": "round22_background_image_head_diagnosis_20261109",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round22_background_image_head_diagnosis_20261109",
+      "status": "complete",
+      "source_only": true,
+      "unseen_used": false,
+      "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round22_background_image_head_diagnosis_20261109/实验计划.md",
+      "launches": [
+        {
+          "gpu": 0,
+          "pid": 2897117,
+          "command": [
+            "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+            "-u",
+            "adapt_image_head.py",
+            "--anchor",
+            "refresh025_after"
+          ],
+          "log": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round22_background_image_head_diagnosis_20261109/logs/refresh025_after.log",
+          "prelaunch": {
+            "gpu": [
+              "0",
+              "GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6",
+              "1",
+              "0"
+            ],
+            "applications": [],
+            "owners": []
+          }
+        },
+        {
+          "gpu": 1,
+          "pid": 2897183,
+          "command": [
+            "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+            "-u",
+            "adapt_image_head.py",
+            "--anchor",
+            "selected028"
+          ],
+          "log": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round22_background_image_head_diagnosis_20261109/logs/selected028.log",
+          "prelaunch": {
+            "gpu": [
+              "1",
+              "GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c",
+              "1",
+              "0"
+            ],
+            "applications": [],
+            "owners": []
+          }
+        }
+      ],
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round22_background_image_head_diagnosis_20261109/completion.json",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round22_background_image_head_diagnosis_20261109/诊断结果.md"
+    },
+    {
+      "name": "round24_image_head_BN_decomposition_20261110",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round24_image_head_BN_decomposition_20261110",
+      "status": "complete",
+      "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round24_image_head_BN_decomposition_20261110/实验计划.md",
+      "source_only": true,
+      "unseen_used": false,
+      "launches": [
+        {
+          "gpu": 1,
+          "pid": 3013305,
+          "command": [
+            "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+            "-u",
+            "decompose.py"
+          ],
+          "log": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round24_image_head_BN_decomposition_20261110/logs/paired_head_BN.log",
+          "prelaunch": {
+            "gpu": [
+              "1",
+              "GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c",
+              "1",
+              "0"
+            ],
+            "applications": [],
+            "owners": []
+          }
+        }
+      ],
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round24_image_head_BN_decomposition_20261110/诊断结果.md",
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round24_image_head_BN_decomposition_20261110/completion.json"
+    },
+    {
+      "name": "round25_augmentation_target_consistency_20261110",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round25_augmentation_target_consistency_20261110",
+      "status": "complete",
+      "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round25_augmentation_target_consistency_20261110/实验计划.md",
+      "source_only": true,
+      "unseen_used": false,
+      "launches": [
+        {
+          "gpu": 0,
+          "pid": 3013395,
+          "command": [
+            "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+            "-u",
+            "measure.py",
+            "--experiment",
+            "C08"
+          ],
+          "log": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round25_augmentation_target_consistency_20261110/logs/C08_augmentation.log",
+          "prelaunch": {
+            "gpu": [
+              "0",
+              "GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6",
+              "1",
+              "0"
+            ],
+            "applications": [],
+            "owners": []
+          }
+        },
+        {
+          "gpu": 4,
+          "pid": 3013443,
+          "command": [
+            "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+            "-u",
+            "measure.py",
+            "--experiment",
+            "C09"
+          ],
+          "log": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round25_augmentation_target_consistency_20261110/logs/C09_augmentation.log",
+          "prelaunch": {
+            "gpu": [
+              "4",
+              "GPU-f637ace8-f70c-f0f7-f2bd-099a1b675a89",
+              "1",
+              "0"
+            ],
+            "applications": [],
+            "owners": []
+          }
+        }
+      ],
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round25_augmentation_target_consistency_20261110/诊断结果.md",
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round25_augmentation_target_consistency_20261110/completion.json"
+    },
+    {
+      "name": "round26_augmented_target_gradient_diagnosis_20261110",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round26_augmented_target_gradient_diagnosis_20261110",
+      "status": "complete",
+      "source_only": true,
+      "optimizer_updates": 0,
+      "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round26_augmented_target_gradient_diagnosis_20261110/实验计划.md",
+      "completion_controller": {
+        "pid": 3014968,
+        "command": [
+          "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+          "-u",
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round26_augmented_target_gradient_diagnosis_20261110/finish_and_notify.py"
+        ],
+        "started": "2026-11-10T08:59:20.391018",
+        "GPU_jobs_started_by_this_controller": 0
+      },
+      "launches": [
+        {
+          "gpu": 0,
+          "pid": 3014386,
+          "command": [
+            "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+            "-u",
+            "paired_gradients.py",
+            "--experiment",
+            "C08"
+          ],
+          "log": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round26_augmented_target_gradient_diagnosis_20261110/logs/C08_paired_gradient.log",
+          "prelaunch": {
+            "gpu": [
+              "0",
+              "GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6",
+              "1",
+              "0"
+            ],
+            "applications": [],
+            "owners": []
+          }
+        },
+        {
+          "gpu": 1,
+          "pid": 3014481,
+          "command": [
+            "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+            "-u",
+            "paired_gradients.py",
+            "--experiment",
+            "C09"
+          ],
+          "log": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round26_augmented_target_gradient_diagnosis_20261110/logs/C09_paired_gradient.log",
+          "prelaunch": {
+            "gpu": [
+              "1",
+              "GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c",
+              "1",
+              "0"
+            ],
+            "applications": [],
+            "owners": []
+          }
+        }
+      ],
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round26_augmented_target_gradient_diagnosis_20261110/completion_analysis.json",
+      "decision_report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round26_augmented_target_gradient_diagnosis_20261110/接续结论.md"
+    },
+    {
+      "name": "round28_matched028_source_audit_20261110",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round28_matched028_source_audit_20261110",
+      "status": "complete",
+      "source_only": true,
+      "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round28_matched028_source_audit_20261110/实验计划.md",
+      "new_training_jobs": 0,
+      "unseen_AP_read": false,
+      "controller": {
+        "pid": 3174477,
+        "command": [
+          "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+          "-u",
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round28_matched028_source_audit_20261110/worker.py"
+        ],
+        "started": "2026-11-10T22:25:13.442384",
+        "duplicate_jobs": [],
+        "source_only": true,
+        "new_training_jobs": 0,
+        "GPU_start_check": "worker.idle_gpu immediately before feature process"
+      },
+      "feature_launch": {
+        "pid": 3174567,
+        "gpu": 1,
+        "command": [
+          "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round28_matched028_source_audit_20261110/extract_roi.py",
+          "--experiment",
+          "C10_matched028"
+        ]
+      },
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round28_matched028_source_audit_20261110/completion_analysis.json",
+      "joint_report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round28_matched028_source_audit_20261110/联合结论.md"
+    },
+    {
+      "name": "round29_assignment_semantic_trajectory_20261110",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round29_assignment_semantic_trajectory_20261110",
+      "status": "complete",
+      "source_only": true,
+      "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round29_assignment_semantic_trajectory_20261110/实验计划.md",
+      "new_training_jobs": 0,
+      "unseen_AP_read": false,
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round29_assignment_semantic_trajectory_20261110/诊断结果.md",
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round29_assignment_semantic_trajectory_20261110/completion.json",
+      "execution_record": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round29_assignment_semantic_trajectory_20261110/execution_record.json",
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round29_assignment_semantic_trajectory_20261110/completion_analysis.json",
+      "joint_report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round28_matched028_source_audit_20261110/联合结论.md"
+    },
+    {
+      "name": "round30_backbone_BN_style_drift_20261110",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round30_backbone_BN_style_drift_20261110",
+      "status": "complete",
+      "source_only": true,
+      "new_training_jobs": 0,
+      "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round30_backbone_BN_style_drift_20261110/实验计划.md",
+      "launches": [
+        {
+          "gpu": 1,
+          "pid": 3178169,
+          "command": [
+            "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+            "-u",
+            "extract_cross.py",
+            "--case",
+            "W26_BN27"
+          ],
+          "log": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round30_backbone_BN_style_drift_20261110/logs/W26_BN27.log",
+          "prelaunch": {
+            "gpu": [
+              "1",
+              "GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c",
+              "1",
+              "0"
+            ],
+            "applications": [],
+            "owners": []
+          }
+        },
+        {
+          "gpu": 4,
+          "pid": 3178223,
+          "command": [
+            "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+            "-u",
+            "extract_cross.py",
+            "--case",
+            "W27_BN26"
+          ],
+          "log": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round30_backbone_BN_style_drift_20261110/logs/W27_BN26.log",
+          "prelaunch": {
+            "gpu": [
+              "4",
+              "GPU-f637ace8-f70c-f0f7-f2bd-099a1b675a89",
+              "1",
+              "0"
+            ],
+            "applications": [],
+            "owners": []
+          }
+        }
+      ],
+      "completion_controller": {
+        "pid": 3179191,
+        "command": [
+          "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+          "-u",
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round30_backbone_BN_style_drift_20261110/finish_and_notify.py"
+        ],
+        "started": "2026-11-10T22:42:06.944195",
+        "new_GPU_jobs_by_this_controller": 0
+      },
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round30_backbone_BN_style_drift_20261110/completion_analysis.json",
+      "decision_report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round30_backbone_BN_style_drift_20261110/接续结论.md"
+    },
+    {
+      "name": "round31_fixed_membership_center_transport_20261110",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round31_fixed_membership_center_transport_20261110",
+      "status": "complete",
+      "source_only": true,
+      "new_detection_training_jobs": 0,
+      "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round31_fixed_membership_center_transport_20261110/实验计划.md",
+      "controller": {
+        "pid": 3182893,
+        "command": [
+          "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+          "-u",
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round31_fixed_membership_center_transport_20261110/worker.py"
+        ],
+        "started": "2026-11-10T23:06:57.127192",
+        "duplicate_jobs": [],
+        "source_only": true,
+        "new_detection_training_jobs": 0
+      },
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round31_fixed_membership_center_transport_20261110/completion_analysis.json",
+      "decision_report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round31_fixed_membership_center_transport_20261110/接续结论.md"
+    },
+    {
+      "name": "round32_parameter_ema_validation_feedback_20261110",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110",
+      "status": "complete",
+      "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/实验计划.md",
+      "source_only": true,
+      "new_detection_training_jobs": 0,
+      "unseen_AP_used": false,
+      "validation_gradient_used_for_training": false,
+      "controller": {
+        "pid": 3188303,
+        "command": [
+          "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+          "-u",
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/worker.py"
+        ],
+        "started": "2026-11-10T23:38:10.378260",
+        "duplicate_jobs": [],
+        "source_only": true,
+        "new_detection_training_jobs": 0
+      },
+      "launches": [
+        {
+          "pid": 3188309,
+          "gpu": 1,
+          "command": [
+            "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+            "-u",
+            "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/parameter_feedback.py",
+            "--case",
+            "C08"
+          ]
+        },
+        {
+          "pid": 3188314,
+          "gpu": 4,
+          "command": [
+            "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+            "-u",
+            "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/parameter_feedback.py",
+            "--case",
+            "C10"
+          ]
+        }
+      ],
+      "execution_record": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/execution_record.json",
+      "recovery_record": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/recovery_record.json",
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/completion.json",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/诊断结果.md",
+      "completion_analysis_status": "analyzed",
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/completion_analysis.json",
+      "decision_report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round32_parameter_ema_validation_feedback_20261110/接续结论.md"
+    },
+    {
+      "name": "round33_paired_target_parameter_feedback_20261110",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round33_paired_target_parameter_feedback_20261110",
+      "status": "complete",
+      "source_only": true,
+      "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round33_paired_target_parameter_feedback_20261110/实验计划.md",
+      "new_detection_training_jobs": 0,
+      "reused_validation_gradients": true,
+      "unseen_AP_used": false,
+      "controller": {
+        "pid": 3189799,
+        "command": [
+          "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+          "-u",
+          "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round33_paired_target_parameter_feedback_20261110/worker.py"
+        ],
+        "started": "2026-11-10T23:46:10.855570",
+        "duplicate_jobs": [],
+        "source_only": true,
+        "new_detection_training_jobs": 0
+      },
+      "launches": [
+        {
+          "pid": 3189803,
+          "gpu": 1,
+          "command": [
+            "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+            "-u",
+            "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round33_paired_target_parameter_feedback_20261110/parameter_feedback.py",
+            "--case",
+            "C08"
+          ]
+        },
+        {
+          "pid": 3189808,
+          "gpu": 4,
+          "command": [
+            "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+            "-u",
+            "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round33_paired_target_parameter_feedback_20261110/parameter_feedback.py",
+            "--case",
+            "C10"
+          ]
+        }
+      ],
+      "execution_record": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round33_paired_target_parameter_feedback_20261110/execution_record.json",
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round33_paired_target_parameter_feedback_20261110/completion_analysis.json",
+      "decision_report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round33_paired_target_parameter_feedback_20261110/接续结论.md",
+      "completion": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round33_paired_target_parameter_feedback_20261110/completion.json",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round33_paired_target_parameter_feedback_20261110/诊断结果.md"
+    }
+  ],
+  "exploratory_hypotheses_authorized": true,
+  "parallel_experiments": [
+    {
+      "name": "C02_online_unconditional_roi",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107",
+      "controller_pid": 2242622,
+      "gpu": 5,
+      "single_change": "class onehot -> constant zero",
+      "direct_control": "C01",
+      "status": "complete",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/完整结论.md",
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/completion_analysis.json"
+    },
+    {
+      "name": "C03_online_fixed_roi_target",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round09_fixed_roi_target_100ep_seed11_20261107",
+      "controller_pid": 2249389,
+      "gpu": 4,
+      "status": "complete",
+      "single_change": "ROI Online q -> fixed initial q; image q stays Online",
+      "direct_control": "C01",
+      "independent_of_C02": true,
+      "training_pid": 2249517,
+      "implementation_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round09_fixed_roi_target_100ep_seed11_20261107/implementation_verification.json",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round09_fixed_roi_target_100ep_seed11_20261107/完整结论.md",
+      "final_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round09_fixed_roi_target_100ep_seed11_20261107/final_verification.json"
+    },
+    {
+      "name": "C04_online_roi_head_prestep",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107",
+      "controller_pid": 2256139,
+      "training_pid": 2256145,
+      "gpu": 0,
+      "status": "complete",
+      "single_change": "one extra detached-feature ROI head step before main backward",
+      "direct_control": "C01",
+      "independent_of_C02_C03": true,
+      "source_evidence": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round10_roi_feature_dependency_diagnosis_20261107/诊断结果.md",
+      "post_training_head_audit": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/selected_head_audit",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/完整结论.md",
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round11_roi_head_tracking_100ep_seed11_20261107/completion_analysis.json"
+    },
+    {
+      "name": "C05_online_roi_grl_warm25",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108",
+      "controller_pid": 2449968,
+      "training_pid": 2449974,
+      "gpu": 4,
+      "status": "complete",
+      "single_change": "detach Student ROI inputs during first25 epochs while head trains throughout",
+      "direct_control": "C01",
+      "independent_of_C02_C04": true,
+      "source_evidence": [
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round10_roi_feature_dependency_diagnosis_20261107/诊断结果.md",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round09_fixed_roi_target_100ep_seed11_20261107/完整结论.md"
+      ],
+      "implementation_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/implementation_verification.json",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/完整结论.md",
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/completion_analysis.json"
+    },
+    {
+      "name": "C06_online_class_selected_readout",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108",
+      "direct_control": "C02",
+      "status": "complete",
+      "controller_pid": 2465668,
+      "training_pid": 2466455,
+      "gpu": 5,
+      "single_change": "shared output -> GT-class-selected lightweight readouts; shared trunk and zero input preserved",
+      "source_evidence": [
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round07_roi_condition_control_100ep_seed11_20261107/完整结论.md",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round14_unconditional_head_diagnosis_20261108/诊断结果.md"
+      ],
+      "launch_command": "/data4/czh/anaconda3/envs/yolo_dg/bin/python /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/launch.py",
+      "implementation_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/implementation_verification.json",
+      "launch_record": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/execution_record.json",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/完整结论.md",
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/completion_analysis.json"
+    },
+    {
+      "name": "C07_online_roi_local_grl_warm25",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108",
+      "direct_control": "C05",
+      "status": "complete",
+      "controller_pid": 2645301,
+      "single_change": "ROI DANN elapsed-active clock; image DANN global unchanged",
+      "source_evidence": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round16_roi_onset_decomposition_20261108/诊断结果.md",
+      "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/实验计划.md",
+      "training_pid": 2646240,
+      "gpu": 4,
+      "implementation_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/implementation_verification.json",
+      "execution_record": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/execution_record.json",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/完整结论.md",
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/completion_analysis.json"
+    },
+    {
+      "name": "C08_online_background_style",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109",
+      "direct_control": "M04",
+      "controller_pid": 2770604,
+      "status": "complete",
+      "single_change": "background statistics only at Online refresh; original targets/S0/T0/FAB preserved",
+      "source_evidence": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/source_decision.json",
+      "training_pid": 2771191,
+      "gpu": 0,
+      "implementation_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/implementation_verification.json",
+      "execution_record": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/execution_record.json",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/完整结论.md",
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/completion_analysis.json"
+    },
+    {
+      "name": "C09_online_background_image_head_prestep",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109",
+      "status": "complete",
+      "direct_control": "C08",
+      "controller_pid": 2898586,
+      "training_pid": 2898913,
+      "gpu": 0,
+      "started": "2026-11-09T19:54:00.929622",
+      "command": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/source_snapshot/train_components.py",
+        "--experiment",
+        "C09_online_background_image_head_prestep",
+        "--results_path",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109"
+      ],
+      "source_evidence": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round22_background_image_head_diagnosis_20261109/诊断结果.md",
+      "single_change": "one detached original image-head pre-step per batch from epoch26; extra BN running buffers restored",
+      "implementation_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/implementation_verification.json",
+      "source_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/source_snapshot",
+      "source_changes": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/source_changes.patch",
+      "source_only_decision": true,
+      "unseen_ap_used": false,
+      "epochs_completed": 100,
+      "standard_evaluation_complete": true,
+      "images_evaluated": 9433,
+      "postprocessing_pid": 3007017,
+      "postprocessing_launch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/postprocessing_launch.json",
+      "source_protocol": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/source_protocol.json",
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/完整结论.md",
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/completion_analysis.json"
+    },
+    {
+      "name": "C10_online_background_fresh_assignment",
+      "batch": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110",
+      "status": "complete",
+      "direct_control": "C08",
+      "controller_pid": 3019311,
+      "training_pid": 3020148,
+      "gpu": 0,
+      "started": "2026-11-10T09:28:22.438029",
+      "command": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/source_snapshot/train_components.py",
+        "--experiment",
+        "C10_online_background_fresh_assignment",
+        "--results_path",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110"
+      ],
+      "source_evidence": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round26_augmented_target_gradient_diagnosis_20261110/接续结论.md",
+      "single_change": "fixed-center soft assignments on completed source epochs between unchanged center-fit dates",
+      "implementation_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/implementation_verification.json",
+      "source_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/source_snapshot",
+      "source_changes": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/source_changes.patch",
+      "source_only_decision": true,
+      "unseen_AP_used": false,
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/完整结论.md",
+      "completion_analysis": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/completion_analysis.json",
+      "selected_epoch": 26,
+      "selected_weight_exposed_to_assignment_only_updates": false
+    }
+  ],
+  "epoch050_source_audit": {
+    "script": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/audit_epoch050.py",
+    "plan": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/实验计划.md",
+    "commands": {
+      "C02": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/audit_epoch050.py",
+        "--experiment",
+        "C02"
+      ],
+      "C03": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/audit_epoch050.py",
+        "--experiment",
+        "C03"
+      ],
+      "C04": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/audit_epoch050.py",
+        "--experiment",
+        "C04"
+      ],
+      "C05": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/audit_epoch050.py",
+        "--experiment",
+        "C05"
+      ],
+      "C06": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/audit_epoch050.py",
+        "--experiment",
+        "C06"
+      ],
+      "C07": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/audit_epoch050.py",
+        "--experiment",
+        "C07"
+      ],
+      "C08": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/audit_epoch050.py"
+      ],
+      "C09": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/audit_epoch050.py"
+      ],
+      "C10": [
+        "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+        "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/audit_epoch050.py"
+      ]
+    },
+    "trigger": "existing epoch050 notification, once per group",
+    "new_watcher": false,
+    "gpu_required": false,
+    "live_best_weights_read": false,
+    "unseen_ap_read": false
+  },
+  "periodic_model_wakeups": false,
+  "automatic_followup_mode": "train -> standard testing -> event-triggered analysis -> evidence-backed next experiment",
+  "model_event_wait_observer_stopped": true,
+  "training_paused": false,
+  "user_instruction": "研究目标不暂停，模型仅按节点醒来：每50轮核验，训练完成自动测试，测试完成自动分析并自主接续下一轮；等待期间不轮询、不反复核验思考。",
+  "epoch050_source_audit_results": {
+    "C02": {
+      "complete": true,
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C02/前50轮诊断.md",
+      "decision": "continue unchanged to100"
+    },
+    "C03": {
+      "complete": true,
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C03/前50轮诊断.md",
+      "decision": "continue unchanged to100"
+    },
+    "C04": {
+      "complete": true,
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round12_epoch050_protocol_audit_20261107/C04/前50轮诊断.md",
+      "decision": "continue unchanged to100"
+    },
+    "C05": {
+      "complete": true,
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05/节点结论.md",
+      "protocol_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round13_roi_adversarial_warmup_100ep_seed11_20261108/C05/protocol_verification.json",
+      "decision": "continue unchanged to100"
+    },
+    "C06": {
+      "complete": true,
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06/节点结论.md",
+      "protocol_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round15_class_selected_readout_100ep_seed11_20261108/C06/protocol_verification.json",
+      "decision": "continue unchanged to100"
+    },
+    "C07": {
+      "complete": true,
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07/节点结论.md",
+      "protocol_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round17_roi_local_grl_100ep_seed11_20261108/C07/protocol_verification.json",
+      "decision": "continue unchanged to100"
+    },
+    "C08": {
+      "complete": true,
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/C08/节点结论.md",
+      "protocol_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round20_background_online_100ep_seed11_20261109/C08/protocol_verification.json",
+      "decision": "continue unchanged to100"
+    },
+    "C09": {
+      "complete": true,
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/C09/节点结论.md",
+      "protocol_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round23_background_image_head_tracking_100ep_seed11_20261109/C09/protocol_verification.json",
+      "decision": "continue unchanged to100"
+    },
+    "C10": {
+      "complete": true,
+      "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10/节点结论.md",
+      "protocol_verification": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10/protocol_verification.json",
+      "prefix_minimum_epoch": 26,
+      "intervention_exposed": false,
+      "decision": "continue unchanged to100"
+    }
+  },
+  "research_execution_active": true,
+  "analysis_triggers": [
+    "every 50 completed epochs",
+    "training/evaluation completion",
+    "actual failure",
+    "explicit user request"
+  ],
+  "idle_continuation_action": "Without a new milestone, completion, failure, or user request, end the model turn without tool calls or waiting loops.",
+  "requested_goal_state": "active with event-driven cadence",
+  "client_goal_status_note": "Native Goal status is separately controlled by the client; it does not stop the existing background experiment controllers.",
+  "last_completed_experiment": "C10_online_background_fresh_assignment",
+  "current_followup_experiment": "online_exposure_validation",
+  "semantic_stage_summary": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/类别条件阶段汇总.csv",
+  "registered_tasks_complete": false,
+  "current_job_state": "12 locked full-state reproductions + exact historical mature recovery",
+  "last_completed_diagnostic": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round33_paired_target_parameter_feedback_20261110",
+  "latest_source_decision": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round33_paired_target_parameter_feedback_20261110/接续结论.md",
+  "target_parameter_feedback_branch": "closed",
+  "latest_execution_policy": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/execution_policy.json"
+}

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "activation_step_roi_grl_zero": true,
+  "image_grl_at_activation": 0.8482836399575131,
+  "next_step_positive": true,
+  "gamma10_unchanged": true,
+  "zero_warmup_equals_original_curve": true,
+  "only_student_gradient_scaled": true,
+  "head_gradient_and_loss_unchanged": true,
+  "target_detached": true
+}

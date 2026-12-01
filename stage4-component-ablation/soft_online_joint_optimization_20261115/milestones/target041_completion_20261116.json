@@ -1,0 +1,57 @@
+{
+  "status": "complete",
+  "reason": "standard_seven_domain_voc_ap50_threshold_reached",
+  "success_threshold": 0.41,
+  "final_audit": "round01_soft_centers_100ep_seed11_20261115/checks/final_audit.json",
+  "successful_experiments": [
+    {
+      "experiment": "J02_student_r050_soft_centers",
+      "reference": "M01_student25_r050_fixedT",
+      "selected_epoch": 30,
+      "selected_refreshes": [
+        25
+      ],
+      "selected_epochs_using_new_targets": 5,
+      "optimizer_steps": 106200,
+      "center_fit_iteration_range": [
+        8,
+        14
+      ],
+      "all7_voc_map50": 0.4101899856009536,
+      "all7_delta_reference_pp": 0.40257464689509304,
+      "all7_delta_t02_pp": 0.06067214410217514,
+      "source3_voc_map50": 0.5917151161198313,
+      "source3_delta_reference_pp": 1.4607449487745505,
+      "source3_delta_t02_pp": 0.346951284648489,
+      "target4_voc_map50": 0.27404613771179526,
+      "target4_delta_reference_pp": -0.39105307951451396,
+      "target4_delta_t02_pp": -0.15403721130758385,
+      "goal_reached": true
+    },
+    {
+      "experiment": "J04_ema_r050_soft_centers",
+      "reference": "M02_ema25_r050_fixedT",
+      "selected_epoch": 30,
+      "selected_refreshes": [
+        25
+      ],
+      "selected_epochs_using_new_targets": 5,
+      "optimizer_steps": 106200,
+      "center_fit_iteration_range": [
+        9,
+        10
+      ],
+      "all7_voc_map50": 0.41008116690480767,
+      "all7_delta_reference_pp": 0.26569378426990475,
+      "all7_delta_t02_pp": 0.04979027448758222,
+      "source3_voc_map50": 0.5884925166099663,
+      "source3_delta_reference_pp": 0.176150621125859,
+      "source3_delta_t02_pp": 0.024691333661985837,
+      "target4_voc_map50": 0.2762726546259389,
+      "target4_delta_reference_pp": 0.3328511566279557,
+      "target4_delta_t02_pp": 0.06861448010678228,
+      "goal_reached": true
+    }
+  ],
+  "new_batches_pending": false
+}

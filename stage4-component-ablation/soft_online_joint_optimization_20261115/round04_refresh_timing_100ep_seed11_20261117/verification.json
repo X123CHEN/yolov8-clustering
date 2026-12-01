@@ -1,0 +1,144 @@
+{
+  "passed": true,
+  "success_threshold": 0.415,
+  "source_files_byte_equal": 76,
+  "inherited_final_audit": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_joint_optimization_20261115/round03_adversarial_strength_100ep_seed11_20261117/checks/final_audit.json",
+  "configured_schedule_checks": [
+    {
+      "experiment": "J13_student_r050_warm20",
+      "only_algorithm_change": {
+        "online_warmup_epochs": [
+          25,
+          20
+        ]
+      },
+      "expected_refresh_epochs": [
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90
+      ],
+      "next_training_epochs": [
+        21,
+        31,
+        41,
+        51,
+        61,
+        71,
+        81,
+        91
+      ],
+      "first50_refresh_epochs": [
+        20,
+        30,
+        40
+      ]
+    },
+    {
+      "experiment": "J14_student_r050_warm23",
+      "only_algorithm_change": {
+        "online_warmup_epochs": [
+          25,
+          23
+        ]
+      },
+      "expected_refresh_epochs": [
+        23,
+        33,
+        43,
+        53,
+        63,
+        73,
+        83,
+        93
+      ],
+      "next_training_epochs": [
+        24,
+        34,
+        44,
+        54,
+        64,
+        74,
+        84,
+        94
+      ],
+      "first50_refresh_epochs": [
+        23,
+        33,
+        43
+      ]
+    },
+    {
+      "experiment": "J15_ema_r050_warm20",
+      "only_algorithm_change": {
+        "online_warmup_epochs": [
+          25,
+          20
+        ]
+      },
+      "expected_refresh_epochs": [
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90
+      ],
+      "next_training_epochs": [
+        21,
+        31,
+        41,
+        51,
+        61,
+        71,
+        81,
+        91
+      ],
+      "first50_refresh_epochs": [
+        20,
+        30,
+        40
+      ]
+    },
+    {
+      "experiment": "J16_ema_r050_warm23",
+      "only_algorithm_change": {
+        "online_warmup_epochs": [
+          25,
+          23
+        ]
+      },
+      "expected_refresh_epochs": [
+        23,
+        33,
+        43,
+        53,
+        63,
+        73,
+        83,
+        93
+      ],
+      "next_training_epochs": [
+        24,
+        34,
+        44,
+        54,
+        64,
+        74,
+        84,
+        94
+      ],
+      "first50_refresh_epochs": [
+        23,
+        33,
+        43
+      ]
+    }
+  ]
+}

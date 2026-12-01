@@ -1,0 +1,9 @@
+experiment,region,metric,delta,ci_low,ci_high,scope
+M04,foreground,country_nmi,-0.04542186953384014,-0.060305227303612256,-0.027656122415968223,image bootstrap conditional on fixed fitted clusters
+M04,foreground,category_pattern_nmi,-0.005026228536514923,-0.010081414112059752,-0.0008362224268629205,image bootstrap conditional on fixed fitted clusters
+M04,foreground,country_cmi_given_categories,-0.02963519973556039,-0.04219502954524852,-0.015477969695515025,image bootstrap conditional on fixed fitted clusters
+M04,foreground,category_cmi_given_country,0.011954398372978403,0.007841272276092414,0.017089211930405225,image bootstrap conditional on fixed fitted clusters
+M04,background,country_nmi,-0.017902155720193658,-0.02320725590091537,-0.012574531749357977,image bootstrap conditional on fixed fitted clusters
+M04,background,category_pattern_nmi,-0.002122688520721311,-0.003618624540034872,-0.0008989143952933148,image bootstrap conditional on fixed fitted clusters
+M04,background,country_cmi_given_categories,-0.015583372683528829,-0.01984224249746428,-0.01038164276425424,image bootstrap conditional on fixed fitted clusters
+M04,background,category_cmi_given_country,-0.0028442476540533335,-0.00416734620687137,-0.0017043860495326124,image bootstrap conditional on fixed fitted clusters

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "epochs": 100,
+  "selected_epoch": 28,
+  "selected_ema_verified": true,
+  "images": 9433,
+  "domains": 7,
+  "source_probes_complete": true,
+  "initial_targets_and_FAB_groups_preserved": true,
+  "S0_T0_preserved": true,
+  "direct_control": "M04",
+  "single_change": "Online refresh style description uses GT-box-complement statistics",
+  "success": false
+}

@@ -1,0 +1,11 @@
+{
+  "worker_pids": {
+    "T35_soft_fixed_adv2_tau0375": 1000512,
+    "T36_soft_online_target050_tau0375": 1000518,
+    "T37_soft_online_target050_tau0625": 1000519
+  },
+  "thread": "01a16422-7b17-7f12-adcd-bac772234c72",
+  "returncode": 0,
+  "stdout": "Queued message 01a1a5c0-eddb-7701-b2e4-a07802571cad for thread 01a16422-7b17-7f12-adcd-bac772234c72.\n",
+  "stderr": ""
+}

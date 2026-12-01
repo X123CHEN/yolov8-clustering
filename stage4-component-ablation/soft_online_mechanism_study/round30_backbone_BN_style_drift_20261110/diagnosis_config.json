@@ -1,0 +1,32 @@
+{
+  "source_snapshot": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/source_snapshot",
+  "source_run": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment",
+  "image_index": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/image_index.json",
+  "semantic_labels": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round29_assignment_semantic_trajectory_20261110/source_semantic_labels.json",
+  "actual_source_features": {
+    "26": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/domain_cache/assignment_updates/epoch_026_source_features.npy",
+    "27": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/domain_cache/assignment_updates/epoch_027_source_features.npy"
+  },
+  "actual_targets": {
+    "26": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/domain_cache/assignment_updates/epoch_026.npz",
+    "27": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/domain_cache/assignment_updates/epoch_027.npz"
+  },
+  "checkpoints": {
+    "26": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/refresh_snapshots/epoch_026_before.pt",
+    "27": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round27_fixed_center_assignment_refresh_100ep_seed11_20261110/C10_online_background_fresh_assignment/refresh_snapshots/epoch_027_before.pt"
+  },
+  "cross_cases": {
+    "W26_BN27": {
+      "weights_epoch": 26,
+      "buffers_epoch": 27
+    },
+    "W27_BN26": {
+      "weights_epoch": 27,
+      "buffers_epoch": 26
+    }
+  },
+  "seed": 11,
+  "source_only": true,
+  "optimizer_updates": 0,
+  "bootstrap": 200
+}

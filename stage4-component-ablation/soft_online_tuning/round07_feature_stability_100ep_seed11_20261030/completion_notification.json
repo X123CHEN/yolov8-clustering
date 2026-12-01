@@ -1,0 +1,10 @@
+{
+  "worker_pids": {
+    "T15_soft_online_dynamic_warm25": 38079,
+    "T16_soft_online_dynamic_ema": 38080
+  },
+  "thread": "01a16422-7b17-7f12-adcd-bac772234c72",
+  "returncode": 0,
+  "stdout": "Queued message 01a191aa-6721-7992-aa63-4851370e5c22 for thread 01a16422-7b17-7f12-adcd-bac772234c72.\n",
+  "stderr": ""
+}

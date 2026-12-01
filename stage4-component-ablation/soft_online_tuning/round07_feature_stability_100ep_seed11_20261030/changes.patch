@@ -1,0 +1,259 @@
+--- round06/component_config.py
++++ round07/component_config.py
+@@ -26,6 +26,7 @@
+     'online_warmup_epochs': 10,
+     'online_refresh_interval': 5,
+     'online_target_update_rate': 1.0,
++    'online_feature_model': 'student',
+ }
+ 
+ # FAB always uses the original domain labels; Soft/Online affect only the K-way targets.
+@@ -127,6 +128,19 @@
+     EXPERIMENTS[name] = dict(EXPERIMENTS['T12_soft_online_adv2_warm20_interval10'], title=title, gpu=gpu,
+         change_summary=change, hypothesis=hypothesis, **overrides)
+ 
++for name, title, gpu, change, hypothesis, overrides in (
++    ('T15_soft_online_dynamic_warm25', 'Soft Online 动态温度首次更新25轮', 2,
++     '相对T13仅首次重聚类: 完成20轮 -> 完成25轮；动态温度、间隔10轮、完整软目标替换',
++     'T13选权28轮、T02选权29轮且源域仍有差距；推迟5轮，检验在选权窗口前减少固定初始分域的扰动，同时保留实际在线更新。',
++     {'online_warmup_epochs': 25}),
++    ('T16_soft_online_dynamic_ema', 'Soft Online 动态温度使用检测EMA特征', 3,
++     '相对T13仅online_feature_model: student -> ema；使用现有检测EMA提取全源聚类特征',
++     '软目标平滑未改善七域；改在特征提取模型层使用已有权重EMA，检验表示随训练变化的平滑，而非延迟混合聚类软目标。',
++     {'online_feature_model': 'ema'}),
++):
++    EXPERIMENTS[name] = dict(EXPERIMENTS['T13_soft_online_adv2_warm20_interval10_dynamic_tau'],
++        title=title, gpu=gpu, change_summary=change, hypothesis=hypothesis, **overrides)
++
+ EXPERIMENT_GROUPS = {
+     'hard': ['00_detector_only', '01_country_multi_unique',
+              '02_latent_multi_unique', '03_latent_kway_hard'],
+@@ -139,6 +153,7 @@
+     'soft_online_tuning_online_schedule': ['T11_soft_online_adv2_warm20', 'T12_soft_online_adv2_warm20_interval10'],
+     'soft_online_tuning_online_targets': ['T13_soft_online_adv2_warm20_interval10_dynamic_tau',
+                                          'T14_soft_online_adv2_warm20_interval10_target025'],
++    'soft_online_tuning_feature_stability': ['T15_soft_online_dynamic_warm25', 'T16_soft_online_dynamic_ema'],
+ }
+ 
+ # Each GPU executes its experiments sequentially, including evaluation.
+@@ -152,6 +167,7 @@
+     'soft_online_tuning_calibration': [['T09_soft_fixed_adv2_tau0625'], ['T10_soft_online_adv2']],
+     'soft_online_tuning_online_schedule': [['T11_soft_online_adv2_warm20'], ['T12_soft_online_adv2_warm20_interval10']],
+     'soft_online_tuning_online_targets': [[name] for name in EXPERIMENT_GROUPS['soft_online_tuning_online_targets']],
++    'soft_online_tuning_feature_stability': [[name] for name in EXPERIMENT_GROUPS['soft_online_tuning_feature_stability']],
+ }
+ 
+ EVALUATION = {
+@@ -195,4 +211,8 @@
+         raise ValueError('Online target update rate must be in (0, 1]')
+     if config['online_target_update_rate'] != 1 and not (config['soft_assignment'] and config['online_clustering']):
+         raise ValueError('Target smoothing requires Soft Online')
++    if config['online_feature_model'] not in ('student', 'ema'):
++        raise ValueError('Online feature model must be student or ema')
++    if config['online_feature_model'] != 'student' and not config['online_clustering']:
++        raise ValueError('EMA clustering features require Online')
+     return config
+--- round06/new_experiments/component_ablation/workflow.py
++++ round07/new_experiments/component_ablation/workflow.py
+@@ -293,7 +293,9 @@
+         prepare(suite, args.experiment_group)
+     elif args.action == 'verify':
+         group = read_json(suite / 'run_manifest.json')['experiment_group']
+-        if group == 'soft_online_tuning_online_targets':
++        if group == 'soft_online_tuning_feature_stability':
++            from new_experiments.component_ablation.verify_online_features import verify
++        elif group == 'soft_online_tuning_online_targets':
+             from new_experiments.component_ablation.verify_online_targets import verify
+         elif group in ('soft_online_tuning_strength', 'soft_online_tuning_local', 'soft_online_tuning_calibration',
+                      'soft_online_tuning_online_schedule'):
+--- round06/new_experiments/component_ablation/tuning.py
++++ round07/new_experiments/component_ablation/tuning.py
+@@ -52,6 +52,9 @@
+     if manifest['experiment_group'] == 'soft_online_tuning_online_targets':
+         method_description = ('本批以T12为直接对照，固定对抗权重、初始温度系数0.5及20/10更新日程；'
+                               'T13只启用当前源训练距离自适应温度，T14只启用更新率0.25的软目标平滑。')
++    if manifest['experiment_group'] == 'soft_online_tuning_feature_stability':
++        method_description = ('本批以T13为直接对照，固定2倍对抗权重、动态温度与完整软目标替换；'
++                              'T15仅推迟首次重聚类至25轮，T16仅使用已有检测EMA提取聚类特征。')
+     (suite / 'README.md').write_text(f"""# Soft/Online 调参：{suite.name}
+ 
+ 目标为七域等权VOC AP50至少41%，以原始数值all7_voc_map50>=0.41判断。
+@@ -143,7 +146,7 @@
+     overview = ['# Soft/Online 调参总览', '',
+         '目标：至少一个保留组件核心思想的方案七域等权VOC AP50≥41%；T01–T10使用GPU4/5，T11起使用GPU2/3。', '',
+         'T01–T10中，T02 Soft Fixed（对抗权重0.029158658325890714、温度系数0.5）的七域VOC最高为40.9583%，同参数启用原Online的T10降至39.6944%。',
+-        'T11/T12调整在线日程后为40.4416%/40.4750%，仍未超过T02；下一阶段沿用T12的20/10日程，T13只测试距离自适应温度，T14只测试软目标平滑（更新率0.25），控制更新后的归属变尖与目标跳变。', '',
++        'T11–T14中Online最高为T13的40.5630%，仍低于T02；下一阶段沿用T13的动态温度，T15只将首次更新推迟到25轮，T16只改用现有检测EMA提取聚类特征，分别检验更新时机和表示平滑。', '',
+         '| 批次/实验 | 状态 | 完成轮数 | 七域VOC/% | 修改 |', '|---|---|---:|---:|---|']
+     for row in all_rows:
+         value = float(row['all7_voc_map50'])*100 if row['all7_voc_map50'] else None
+--- round06/new_experiments/component_ablation/training.py
++++ round07/new_experiments/component_ablation/training.py
+@@ -195,9 +195,11 @@
+                   temperature_multiplier=components['temperature_multiplier'],
+                   temperature_mode=components['temperature_mode'],
+                   online_target_update_rate=components['online_target_update_rate'],
++                  online_feature_model=components['online_feature_model'],
+                   warmup_epochs=components['online_warmup_epochs'],
+                   refresh_interval=components['online_refresh_interval'],
+-                  online_student='current_non_ema_student' if online else None,
++                  online_student=('detection_ema_student' if components['online_feature_model'] == 'ema'
++                                  else 'current_non_ema_student') if online else None,
+                   scaler='fixed_stage0' if indexed else None,
+                   source_features='fixed_stage0_until_refresh' if indexed else None,
+                   style_preprocessing='RGB; BICUBIC direct resize640; float32 /255; std correction=1' if indexed else None,
+@@ -222,7 +224,7 @@
+                     'domain_partition', 'adversary', 'triplet_enabled', 'triplet_weight',
+                     'detection_weight', 'total_batch_size', 'num_workers', 'soft_assignment',
+                     'online_clustering', 'temperature', 'temperature_mode', 'temperature_multiplier',
+-                    'warmup_epochs', 'refresh_interval', 'online_target_update_rate', 'smoke_steps'):
++                    'warmup_epochs', 'refresh_interval', 'online_target_update_rate', 'online_feature_model', 'smoke_steps'):
+             if previous[key] != config[key]:
+                 raise ValueError(f'Resume config mismatch: {key}')
+         model.load_state_dict(state['model'])
+@@ -258,7 +260,8 @@
+         if online and (refresh_due(epoch, components['online_warmup_epochs'],
+                 components['online_refresh_interval'], cache.last_refresh_epoch)
+                 or (args.smoke_refresh and epoch == 0 and not args.resume)):
+-            refresh_time = cache.refresh(model, epoch, args.batch_size, args.num_workers)['refresh_time_s']
++            feature_model = ema.ema if components['online_feature_model'] == 'ema' else model
++            refresh_time = cache.refresh(feature_model, epoch, args.batch_size, args.num_workers)['refresh_time_s']
+         started = time.time()
+         generator.manual_seed(args.seed + epoch)
+         dataset.base.epoch_now = epoch
+--- /dev/null
++++ round07/new_experiments/component_ablation/verify_online_features.py
+@@ -0,0 +1,133 @@
++"""Check the feature-source switch and real EMA clustering after optimization."""
++import filecmp
++import os
++from pathlib import Path
++import subprocess
++import sys
++
++import numpy as np
++import torch
++
++from component_config import resolve
++from new_experiments.component_ablation.workflow import atomic_json, read_json
++
++
++def verify(suite):
++    previous = suite.parent / 'round06_online_targets_100ep_seed11_20261030'
++    reference, snapshot, checks = previous / 'source_snapshot', suite / 'source_snapshot', suite / 'checks'
++    atomic_json(suite / 'verification.json', dict(passed=False))
++    assert read_json(previous / 'diagnostics/final_verification.json')['standard_protocol_matches']
++    changed = {'component_config.py', 'new_experiments/component_ablation/workflow.py',
++               'new_experiments/component_ablation/tuning.py',
++               'new_experiments/component_ablation/training.py'}
++    unchanged = []
++    for old in reference.rglob('*.py'):
++        relative = str(old.relative_to(reference))
++        if relative not in changed:
++            assert filecmp.cmp(old, snapshot / relative, shallow=False), relative
++            unchanged.append(relative)
++    training = (snapshot / 'new_experiments/component_ablation/training.py').read_text()
++    training = training.replace("                  online_feature_model=components['online_feature_model'],\n", '')
++    training = training.replace(
++        "online_student=('detection_ema_student' if components['online_feature_model'] == 'ema'\n"
++        "                                  else 'current_non_ema_student') if online else None,",
++        "online_student='current_non_ema_student' if online else None,")
++    training = training.replace("'online_target_update_rate', 'online_feature_model', 'smoke_steps'",
++                                "'online_target_update_rate', 'smoke_steps'")
++    training = training.replace(
++        "            feature_model = ema.ema if components['online_feature_model'] == 'ema' else model\n"
++        "            refresh_time = cache.refresh(feature_model, epoch, args.batch_size, args.num_workers)['refresh_time_s']",
++        "            refresh_time = cache.refresh(model, epoch, args.batch_size, args.num_workers)['refresh_time_s']")
++    assert training == (reference / 'new_experiments/component_ablation/training.py').read_text()
++    baseline = resolve('T13_soft_online_adv2_warm20_interval10_dynamic_tau')
++    metadata = {'experiment', 'title', 'gpu', 'change_summary', 'hypothesis'}
++    names = ['T15_soft_online_dynamic_warm25', 'T16_soft_online_dynamic_ema']
++    for name, parameter, value, gpu in [(names[0], 'online_warmup_epochs', 25, 2),
++                                       (names[1], 'online_feature_model', 'ema', 3)]:
++        config = resolve(name)
++        assert config == read_json(suite / 'configs' / f'{name}.json')
++        assert {key for key in config if config[key] != baseline[key]} - metadata == {parameter}
++        assert config[parameter] == value and config['gpu'] == gpu
++    from new_experiments.component_ablation.latent_domain import refresh_due
++    schedules = {}
++    for name in names:
++        config = resolve(name)
++        schedules[name] = [e for e in range(100) if refresh_due(e, config['online_warmup_epochs'], 10, 0)]
++        assert schedules[name] == list(range(config['online_warmup_epochs'], 100, 10))
++    from new_experiments.component_ablation.evaluation import verify_standard_confidence
++    verify_standard_confidence()
++
++    wrapper = checks / 'ema_after_training.py'
++    wrapper.write_text('''import json
++from pathlib import Path
++import sys
++import torch
++
++snapshot = Path(__file__).resolve().parents[1] / 'source_snapshot'
++sys.path.insert(0, str(snapshot))
++from new_experiments.component_ablation.bootstrap import setup
++setup(snapshot)
++from new_experiments.component_ablation import training
++from new_experiments.component_ablation.latent_domain import DomainTargetCache
++
++original = DomainTargetCache.refresh
++def inspect_refresh(cache, model, completed_epochs, batch_size, workers):
++    assert completed_epochs == 1
++    folder = cache.folder.parent
++    state = torch.load(folder / 'training_state.pt', map_location='cpu')
++    assert state['global_step'] == 2 and state['ema_updates'] == 2
++    actual = model.state_dict()
++    assert set(actual) == set(state['ema'])
++    assert all(torch.equal(value.detach().cpu(), state['ema'][key]) for key, value in actual.items())
++    differences = sum(not torch.equal(value, state['model'][key]) for key, value in state['ema'].items()
++                      if value.is_floating_point())
++    assert differences > 0
++    assert all(not parameter.requires_grad for parameter in model.parameters())
++    (folder / 'ema_feature_source_check.json').write_text(json.dumps(dict(
++        completed_epochs=completed_epochs, supplied_model_matches_saved_ema=True,
++        matched_tensors=len(actual), floating_tensors_different_from_student=differences,
++        global_step=state['global_step'], ema_updates=state['ema_updates'])) + '\\n')
++    return original(cache, model, completed_epochs, batch_size, workers)
++DomainTargetCache.refresh = inspect_refresh
++# Verification only: exercise the feature switch after an optimizer/EMA update.
++training.refresh_due = lambda completed, warmup, interval, last: completed == 1
++training.main()
++''')
++    environment = dict(os.environ, CUDA_VISIBLE_DEVICES='3', CUDA_DEVICE_ORDER='PCI_BUS_ID',
++        OMP_NUM_THREADS='2', MKL_NUM_THREADS='2', OPENBLAS_NUM_THREADS='2', MPLBACKEND='Agg',
++        CUBLAS_WORKSPACE_CONFIG=':4096:8', PYTHONDONTWRITEBYTECODE='1')
++    output = checks / 'ema_training'
++    command = [sys.executable, '-u', str(wrapper), '--experiment', names[1], '--results_path', str(output),
++        '--epochs', '100', '--seed', '11', '--batch_size', '12', '--num_workers', '8',
++        '--smoke_steps', '2', '--smoke_epochs', '2']
++    with (checks / 'ema_training.log').open('xb') as log:
++        subprocess.run(command, cwd=snapshot, env=environment, stdout=log, stderr=subprocess.STDOUT, check=True)
++    folder = output / names[1]
++    witness = read_json(folder / 'ema_feature_source_check.json')
++    assert witness['supplied_model_matches_saved_ema']
++    state = torch.load(folder / 'training_state.pt', map_location='cpu')
++    assert state['config']['online_feature_model'] == 'ema' and state['config']['online_student'] == 'detection_ema_student'
++    assert state['epoch'] == 2 and state['global_step'] == 4 and state['ema_updates'] == 4
++    soft = state['latent_domain']['soft'].copy()
++    assert state['latent_domain']['last_refresh_epoch'] == 1
++    with np.load(folder / 'domain_cache/epoch_001.npz', allow_pickle=False) as archive:
++        assert archive['soft'].shape == (12742, 2) and np.array_equal(archive['soft'], soft)
++        margin = np.abs(archive['distances'][:, 0] - archive['distances'][:, 1])
++        assert float(archive['temperature']) == .5 * np.median(margin)
++    del state
++    command[command.index('--smoke_epochs') + 1] = '3'
++    with (checks / 'ema_training_resume.log').open('xb') as log:
++        subprocess.run([*command, '--resume'], cwd=snapshot, env=environment,
++                       stdout=log, stderr=subprocess.STDOUT, check=True)
++    state = torch.load(folder / 'training_state.pt', map_location='cpu')
++    assert state['epoch'] == 3 and state['global_step'] == 6 and state['ema_updates'] == 6
++    assert np.array_equal(state['latent_domain']['soft'], soft)
++    atomic_json(suite / 'verification.json', dict(passed=True,
++        scope='feature_source_switch_after_training_full_source_refresh_and_checkpoint_resume',
++        unchanged_python_sources=unchanged, trainer_changes_only_feature_source_selection_and_metadata=True,
++        feature_source_default_preserves_student=True, actual_model_matches_saved_ema=witness,
++        reused_existing_ema=True, full_source_gpu_smoke_refresh=True, source_images=12742,
++        gpu_smoke_device=3, smoke_training_epochs=3, smoke_optimizer_steps=6,
++        ema_updates_restored_on_resume=True, targets_kept_on_resume=True,
++        refresh_epochs_after_completed_training=schedules, standard_decoder_unchanged=True))
++    print('ONLINE_FEATURE_VERIFICATION_PASSED', flush=True)

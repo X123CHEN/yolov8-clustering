@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "jobs": {
+    "J05_student_r025_soft_centers": {
+      "gpu": 4,
+      "phase": "complete",
+      "worker_pid": 606966,
+      "updated_at": "2026-11-17T06:00:10.190952+08:00",
+      "epochs_completed": 100,
+      "child_pid": 786573,
+      "selected_epoch": 28
+    },
+    "J06_student_r075_soft_centers": {
+      "gpu": 5,
+      "phase": "complete",
+      "worker_pid": 607002,
+      "updated_at": "2026-11-17T06:09:28.929438+08:00",
+      "epochs_completed": 100,
+      "child_pid": 787560,
+      "selected_epoch": 30
+    },
+    "J07_ema_r025_soft_centers": {
+      "gpu": 6,
+      "phase": "complete",
+      "worker_pid": 607048,
+      "updated_at": "2026-11-17T06:17:38.818288+08:00",
+      "epochs_completed": 100,
+      "child_pid": 788239,
+      "selected_epoch": 28
+    },
+    "J08_ema_r075_soft_centers": {
+      "gpu": 7,
+      "phase": "complete",
+      "worker_pid": 607056,
+      "updated_at": "2026-11-17T06:00:11.650068+08:00",
+      "epochs_completed": 100,
+      "child_pid": 786199,
+      "selected_epoch": 28
+    }
+  }
+}

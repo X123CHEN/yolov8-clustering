@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "config_only_feature_source_change": true,
+  "secondary_M02_only_target_rate_change": true,
+  "training_clustering_evaluation_code_unchanged": true,
+  "initial_target_equal": true,
+  "temperature": 111.03002952565828,
+  "source": "detection_ema_student",
+  "target_rate": 1.0
+}

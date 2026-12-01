@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "pre_refresh_three_steps_bitwise_equal_M04": true,
+  "initial_student_and_targets_equal_M04": true,
+  "full_source_background_refresh": true,
+  "background_mask_counts_match_independent_diagnosis": true,
+  "S0_T0_unchanged": true,
+  "RNG_and_models_unchanged_by_refresh": true,
+  "distance_and_membership_verified": true,
+  "FAB_implementation_unchanged": true,
+  "ROI_adversary_enabled": false,
+  "torch": "2.1.1+cu121",
+  "numpy": "1.26.4",
+  "python": "3.10.20"
+}

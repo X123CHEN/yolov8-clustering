@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "source_only": true,
+  "images_per_case": 12742,
+  "saved_actual_cases_reused": 2,
+  "new_cross_case_extractions": 2,
+  "optimizer_updates": 0,
+  "formal_weights_or_targets_changed": false,
+  "unseen_AP_read": false,
+  "bootstrap": 200,
+  "seed": 11
+}

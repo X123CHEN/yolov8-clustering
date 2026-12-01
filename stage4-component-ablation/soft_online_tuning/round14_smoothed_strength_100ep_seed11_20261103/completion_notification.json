@@ -1,0 +1,10 @@
+{
+  "worker_pids": {
+    "T33_soft_online_student_target050_adv15": 885167,
+    "T34_soft_online_ema_target050_adv15": 885169
+  },
+  "thread": "01a16422-7b17-7f12-adcd-bac772234c72",
+  "returncode": 0,
+  "stdout": "Queued message 01a1a46d-5712-7500-b14a-77d054046f40 for thread 01a16422-7b17-7f12-adcd-bac772234c72.\n",
+  "stderr": ""
+}

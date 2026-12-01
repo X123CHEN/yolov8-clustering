@@ -1,0 +1,49 @@
+{
+  "complete": true,
+  "jobs": {
+    "T23_hard_online_student_warm20": {
+      "gpu": 0,
+      "screen": "unified_gpu0_20261101",
+      "phase": "complete",
+      "predecessor": null,
+      "worker_pid": 403746,
+      "updated_at": "2026-11-02T10:50:36.345233+08:00",
+      "epochs_completed": 100,
+      "child_pid": 565831,
+      "selected_epoch": 26
+    },
+    "T24_hard_online_student_warm25": {
+      "gpu": 1,
+      "screen": "unified_gpu1_20261101",
+      "phase": "complete",
+      "predecessor": null,
+      "worker_pid": 403747,
+      "updated_at": "2026-11-02T10:47:25.918356+08:00",
+      "epochs_completed": 100,
+      "child_pid": 564847,
+      "selected_epoch": 29
+    },
+    "T25_hard_online_ema_warm20": {
+      "gpu": 2,
+      "screen": "unified_gpu2_20261101",
+      "phase": "complete",
+      "predecessor": null,
+      "worker_pid": 403751,
+      "updated_at": "2026-11-02T10:47:26.275760+08:00",
+      "epochs_completed": 100,
+      "child_pid": 564346,
+      "selected_epoch": 29
+    },
+    "T26_hard_online_ema_warm25": {
+      "gpu": 3,
+      "screen": "unified_gpu3_20261101",
+      "phase": "complete",
+      "predecessor": null,
+      "worker_pid": 403757,
+      "updated_at": "2026-11-02T10:47:26.327014+08:00",
+      "epochs_completed": 100,
+      "child_pid": 564872,
+      "selected_epoch": 29
+    }
+  }
+}

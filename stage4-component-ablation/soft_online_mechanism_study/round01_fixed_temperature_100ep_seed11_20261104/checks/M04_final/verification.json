@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "experiment": "M04_student25_r100_fixedT",
+  "reference": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round07_feature_stability_100ep_seed11_20261030/T15_soft_online_dynamic_warm25",
+  "epochs": 100,
+  "selected_epoch": 31,
+  "selected_refreshes": [
+    25
+  ],
+  "metrics": {
+    "all7": 0.40872453240059003,
+    "source3": 0.5893535996321093,
+    "target4": 0.27325273197695055
+  },
+  "delta_pp": {
+    "all7": 0.15382050167020433,
+    "source3": 0.9025269877369957,
+    "target4": -0.40770936287988224
+  },
+  "standard_evaluation": true,
+  "cache_epochs": [
+    0,
+    25,
+    35,
+    45,
+    55,
+    65,
+    75,
+    85,
+    95
+  ],
+  "goal_reached": false
+}

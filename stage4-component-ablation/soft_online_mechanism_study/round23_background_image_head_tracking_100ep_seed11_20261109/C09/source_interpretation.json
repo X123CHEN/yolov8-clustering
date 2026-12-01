@@ -1,0 +1,17 @@
+{
+  "prefix_epochs": 50,
+  "minimum_source_val": {
+    "C08": {
+      "epoch": 28,
+      "loss": 4.611194036713797
+    },
+    "C09": {
+      "epoch": 28,
+      "loss": 4.612245337447929
+    }
+  },
+  "observations": "Extra head updates change gradients and subsequent targets; no consistent directional advantage in existing probes",
+  "hypothesis": "Whether improved head adaptation yields detection benefit remains for complete training and evaluation",
+  "decision": "continue original100 without changes",
+  "unseen_AP_read": false
+}

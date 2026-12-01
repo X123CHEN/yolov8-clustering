@@ -1,0 +1,5 @@
+left,right,meaning,target4_voc_map50_pp,all7_voc_map50_pp,target4_coco_map50_95_pp
+01_country_multi_unique,00_detector_only,国家域多专家对抗与FAB相对纯检测,2.5365809741680345,1.4690557007980443,0.9586731473595136
+02_latent_multi_unique,01_country_multi_unique,国家域至潜在域：域划分、专家数量及FAB分组联合变化,-0.7392147139204719,-0.9737302130467529,-0.23307571100526364
+03_latent_kway_hard,02_latent_multi_unique,潜在域整个对抗模块由多专家替换为Hard K-way,1.0977511410046603,0.7529234817818142,0.3585266623073499
+03_latent_kway_hard,00_detector_only,潜在域Hard K-way与FAB相对纯检测,2.895117401252223,1.2482489695331056,1.0841240986615999

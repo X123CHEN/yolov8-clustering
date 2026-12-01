@@ -1,0 +1,4 @@
+fold,method,protocol,start_epoch,selected_epoch,source_val_loss,checkpoint,center_refits_exposed,target_updates_exposed,time_matched_fixed,heldout_AP_used
+United_States,Fixed,A,1,29,5.013108545927692,/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/epochs/epoch_029.pt,0,0,False,False
+United_States,Fixed,B,55,55,5.230306041326454,/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/epochs/epoch_055.pt,0,0,True,False
+United_States,Fixed,epoch100,100,100,5.728702608629954,/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/online_exposure_validation_20261111/task3_lodo_20261113/folds/United_States/runs/T02_soft_fixed_adv2/epochs/epoch_100.pt,0,0,False,False

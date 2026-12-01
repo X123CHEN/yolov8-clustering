@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "experiment": "C01",
+  "prefix_epochs": 50,
+  "source_only": true,
+  "protocol_verified": true,
+  "unseen_ap_read": false,
+  "training_modified": false,
+  "gpu_used": false
+}

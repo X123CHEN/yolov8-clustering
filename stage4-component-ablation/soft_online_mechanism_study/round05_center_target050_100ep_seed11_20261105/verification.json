@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "initial_cache_equal": true,
+  "only_center_rate_change": true,
+  "source_code_unchanged_from_M05": true,
+  "replay_source": "M01 current StyleFeatures epoch95, previous cache85",
+  "center_rate": 0.5,
+  "target_rate": 0.5,
+  "temperature": 111.03002952565828,
+  "center_formula_correct": true,
+  "target_formula_correct": true
+}

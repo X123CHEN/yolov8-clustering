@@ -1,0 +1,11 @@
+{
+  "controller_pid": 4041572,
+  "controller_running": true,
+  "active_jobs": [
+    "India/Fixed epoch100 locked evaluation",
+    "United_States/Fixed training",
+    "United_States/Online training"
+  ],
+  "queue_changed": false,
+  "new_GPU_jobs_by_audit": 0
+}

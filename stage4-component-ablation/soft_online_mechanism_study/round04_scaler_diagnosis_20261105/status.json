@@ -1,0 +1,12 @@
+{
+  "phase": "complete",
+  "gpu": 0,
+  "experiments": [
+    "M01",
+    "M04"
+  ],
+  "worker_pid": 1417761,
+  "updated_at": "2026-11-05T11:27:25.755334+08:00",
+  "experiment": "M04",
+  "child_pid": null
+}

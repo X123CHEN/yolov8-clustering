@@ -1,0 +1,262 @@
+diff -ru '--exclude=__pycache__' '--exclude=*.pyc' /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/source_snapshot/component_config.py /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/source_snapshot/component_config.py
+--- /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/source_snapshot/component_config.py	2026-10-24 16:48:10.608851556 +0800
++++ /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/source_snapshot/component_config.py	2026-10-25 18:59:44.431568516 +0800
+@@ -75,6 +75,14 @@
+      'temperature_mode: fixed -> source_margin',
+      '每次刷新后固定距离差中位数与温度的比例为2，检验特征尺度变化引起的软目标变尖是否影响收益。',
+      {'temperature_mode': 'source_margin'}),
++    ('T05_hard_fixed_adv2', 'A_hard_fixed', 'Hard Fixed 对抗权重2倍对照', 4,
++     'adversarial_weight: 0.014579329162945357 -> 0.029158658325890714',
++     'T02七域40.958326%，较原Soft Fixed提高1.054073个百分点；补同权重Hard Fixed，分离共同权重调整与软标签的贡献。',
++     {'adversarial_weight': 0.029158658325890714}),
++    ('T06_soft_fixed_adv3', 'B_soft_fixed', 'Soft Fixed 对抗权重3倍', 5,
++     'adversarial_weight: 0.014579329162945357 -> 0.043737987488836075（相对T02再乘1.5）',
++     'T02同时改善源域与未见域，七域距41%差0.041674个百分点；保持温度0.5，检验相邻的3倍强度，不假设AP随权重单调。',
++     {'adversarial_weight': 3 * 0.014579329162945357}),
+ ):
+     EXPERIMENTS[name] = dict(EXPERIMENTS[base], title=title, gpu=gpu,
+         reference_experiment=base, change_summary=change, hypothesis=hypothesis,
+@@ -86,6 +94,7 @@
+     'soft_online': ['A_hard_fixed', 'B_soft_fixed', 'C_hard_online', 'D_soft_online'],
+     'soft_online_tuning': ['T01_soft_fixed_tau025', 'T02_soft_fixed_adv2',
+                            'T03_hard_online_interval10', 'T04_soft_online_dynamic_tau'],
++    'soft_online_tuning_strength': ['T05_hard_fixed_adv2', 'T06_soft_fixed_adv3'],
+ }
+ 
+ # Each GPU executes its experiments sequentially, including evaluation.
+@@ -94,6 +103,7 @@
+     'soft_online': [['B_soft_fixed', 'A_hard_fixed'], ['C_hard_online', 'D_soft_online']],
+     'soft_online_tuning': [['T01_soft_fixed_tau025', 'T03_hard_online_interval10'],
+                            ['T02_soft_fixed_adv2', 'T04_soft_online_dynamic_tau']],
++    'soft_online_tuning_strength': [['T05_hard_fixed_adv2'], ['T06_soft_fixed_adv3']],
+ }
+ 
+ EVALUATION = {
+diff -ru '--exclude=__pycache__' '--exclude=*.pyc' /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/source_snapshot/new_experiments/component_ablation/README.md /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/source_snapshot/new_experiments/component_ablation/README.md
+--- /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/source_snapshot/new_experiments/component_ablation/README.md	2026-10-22 20:19:03.528173444 +0800
++++ /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/source_snapshot/new_experiments/component_ablation/README.md	2026-10-24 16:56:00.344436219 +0800
+@@ -81,3 +81,30 @@
+ 
+ 报告B−A、C−A、D−B、D−C、D−A及交互项D−C−B+A。单seed不能支持跨seed稳定收益；
+ 解释最佳权重时仅使用选中轮次之前的刷新记录，耗时需包含Online额外源训练特征提取与聚类成本。
++
++## Soft / Online 调参
++
++`soft_online_tuning`组使用同一训练入口与循环，原A/B/C/D预设保持固定温度与10/5刷新规则。
++独立实验根目录为`stage4-component-ablation/soft_online_tuning/`，每批prepare到新的子目录。
++
++| 预设 | 对照 | 改动 | GPU |
++|---|---|---|---:|
++| T01_soft_fixed_tau025 | B | temperature_multiplier=0.25 | 4 |
++| T02_soft_fixed_adv2 | B | adversarial_weight=0.029158658325890714 | 5 |
++| T03_hard_online_interval10 | C | online_refresh_interval=10 | 4 |
++| T04_soft_online_dynamic_tau | D | temperature_mode=source_margin | 5 |
++
++`temperature_mode=fixed`保持初始温度；`source_margin`只适用于Soft Online，
++在每次硬K-means拟合并对齐编号后按当前全源训练距离设置
++`temperature_multiplier * median(abs(distance[:,0]-distance[:,1]))`，刷新间不改变温度。
++中心估计、特征提取器、scaler、FAB分组和判别器更新方式均不因此改变。
++
++调参组增加每轮第1/266/532/797个batch上的梯度范数及对抗/检测梯度余弦记录。
++正式目标为七域VOC AP50>=41%，仍按最低源验证检测loss选检测EMA，并共同报告未见四域和源三域。
++使用prepare/verify/launch命令，prepare指定`--experiment-group soft_online_tuning`。
++验证包括默认Hard/Soft对历史快照的4步精确状态对照、候选温度和权重、动态全源刷新及断点恢复。
++4步对照只验证短程数值连续性，不代表新候选已完成100轮终值重复性验证。
++
++各组experiment_record.json记录对照、假设、配置和启动命令；批次保存源码、软件环境和改动diff。
++调参对比报告.md与comparison.csv随worker更新，汇总到独立根目录的实验总览.md和experiments.csv。
++对抗权重等共同参数有效时补匹配Hard对照；不把配方改进直接解释成Soft组件收益。
+diff -ru '--exclude=__pycache__' '--exclude=*.pyc' /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/source_snapshot/new_experiments/component_ablation/tuning.py /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/source_snapshot/new_experiments/component_ablation/tuning.py
+--- /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/source_snapshot/new_experiments/component_ablation/tuning.py	2026-10-24 16:55:27.591418975 +0800
++++ /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/source_snapshot/new_experiments/component_ablation/tuning.py	2026-10-25 18:57:52.781512405 +0800
+@@ -3,6 +3,7 @@
+ import shutil
+ import subprocess
+ import sys
++from pathlib import Path
+ 
+ from component_config import EVALUATION
+ from new_experiments.component_ablation.workflow import (
+@@ -39,16 +40,22 @@
+             "完整配置与对照协议见experiment_record.json；实际执行配置见run_config.json。\n"
+             "本组沿用批次source_snapshot/train_components.py与launch_logs中的对应脚本。\n"
+             "四处梯度观测位置为每轮第1、266、532、797个batch；这不改变训练样本或损失。\n")
+-    (suite / 'README.md').write_text("""# Soft/Online 第一批调参
++    queue_description = '\n'.join(
++        f"GPU{q['gpu']}：" + ' → '.join(read_json(suite / 'configs' / f'{n}.json')['title'] for n in q['experiments'])
++        for q in manifest['queues'])
++    method_description = ('T04每次硬K-means刷新后设置T=0.5*median(|d0-d1|)，刷新间固定；不引入软中心、Teacher或中心EMA。'
++        if manifest['experiment_group'] == 'soft_online_tuning' else
++        '本批只调整对抗权重。T05为T02的匹配Hard对照；T06保持软温度系数0.5，将T02权重再乘1.5。训练算法与第一批源码相同。')
++    (suite / 'README.md').write_text(f"""# Soft/Online 调参：{suite.name}
+ 
+ 目标为七域等权VOC AP50至少41%，以原始数值all7_voc_map50>=0.41判断。
+ 固定seed11、100轮、batch12、workers8、Unique、初始化、FAB分组、SGD/Adam、确定性后端与标准七域测试。
+ 以最低源验证检测loss选检测EMA。训练与聚类仅使用源训练数据，验证与测试不拟合聚类。
+ 
+-GPU4依次运行T01温度0.25、T03刷新间隔10轮；GPU5依次运行T02对抗权重2倍、T04在线动态温度。
++{queue_description}
+ 每个任务完成训练及七域测试后，队列才运行下一组。失败停止该卡队列，检查进程与状态后处理。
+ 统一入口为source_snapshot/train_components.py；源码与配置在prepare时冻结，后续根目录改动不影响本批。
+-T04每次硬K-means刷新后设置T=0.5*median(|d0-d1|)，刷新间固定；不引入软中心、Teacher或中心EMA。
++{method_description}
+ 
+ 各实验experiment_record.json记录假设、相对对照的改动、完整配置、启动脚本与历史评估协议。
+ run_config.json记录实际训练参数；training_state.pt保存模型、EMA、优化器、随机状态与域缓存。
+@@ -58,7 +65,7 @@
+ 
+ comparison.csv与调参对比报告.md每30秒随worker刷新，汇总到上级experiments.csv及实验总览.md。
+ 历史Hard Fixed不重复训练。T02有效时补同对抗权重Hard Fixed；数值达标不等于证明Soft独立收益。
+-验证检查覆盖默认行为与历史快照的短程数值一致、两个Soft候选、动态温度及恢复、刷新间隔与标准解码器。
++各批verification.json记录对应检查范围；仅标量调参时验证配置差异、训练源码与已验证快照的一致性。
+ 本批是seed11探索性调参，七域测试被重复用于搜索反馈，不能据此宣称独立测试或跨seed稳定收益。
+ 
+ 依据：历史Soft Fixed的第11至25轮首batch对抗/检测梯度比中位数约0.0859%，Hard Fixed约0.560%。
+@@ -92,7 +99,8 @@
+         for split in ('all7', 'target4', 'source3'):
+             key = f'{split}_voc_map50'
+             row[f'{split}_baseline_delta_pp'] = (row[key] - float(baselines[config['reference_experiment']][key]))*100 if complete else None
+-        row['goal_reached'] = complete and row['all7_voc_map50'] >= .41
++        eligible = config['soft_assignment'] or config['online_clustering']
++        row['goal_reached'] = complete and eligible and row['all7_voc_map50'] >= .41
+         timing = read_json(folder / 'timing.json')
+         row.update(training_s=timing.get('training_s'), testing_s=timing.get('testing_s'))
+         rows.append(row)
+@@ -110,13 +118,16 @@
+     for row in rows:
+         lines.append(f"| {row['experiment']} | {row['change']} | {row['phase']} | {row['epochs_completed']} | {row['selected_epoch'] or '—'} | {display(row['all7_voc_map50'])} | {display(row['all7_baseline_delta_pp'], True)} | {display(row['target4_voc_map50'])} | {display(row['source3_voc_map50'])} |")
+     lines += ['', '对照为baseline目录中的同一统一入口历史结果；共同参数调整需匹配Hard对照后解释组件收益。',
+-              '本批为单seed探索性优化。目标达标与跨seed稳定性分开判断。', '']
++              'Hard Fixed仅作为对照，不计入Soft/Online达标方案。本批为单seed探索性优化。目标达标与跨seed稳定性分开判断。', '']
+     (suite / '调参对比报告.md').write_text('\n'.join(lines))
+     all_rows = []
+     for path in sorted(suite.parent.glob('*/comparison.csv')):
+         all_rows.extend(read_csv(path))
+     write_csv(suite.parent / 'experiments.csv', all_rows)
+-    completed = [r for r in all_rows if r.get('all7_voc_map50')]
++    def eligible_result(row):
++        config = read_json(Path(row['suite']) / 'configs' / f"{row['experiment']}.json")
++        return config.get('soft_assignment') or config.get('online_clustering')
++    completed = [r for r in all_rows if r.get('all7_voc_map50') and eligible_result(r)]
+     best = max(completed, key=lambda r: float(r['all7_voc_map50'])) if completed else None
+     atomic_json(suite.parent / 'tracking.json', dict(updated_at=stamp(), goal=.41, best=best,
+         batches=[str(p.parent) for p in sorted(suite.parent.glob('*/run_manifest.json'))],
+diff -ru '--exclude=__pycache__' '--exclude=*.pyc' /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/source_snapshot/new_experiments/component_ablation/verify_tuning.py /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/source_snapshot/new_experiments/component_ablation/verify_tuning.py
+--- /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/source_snapshot/new_experiments/component_ablation/verify_tuning.py	2026-10-24 16:50:46.228979365 +0800
++++ /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/source_snapshot/new_experiments/component_ablation/verify_tuning.py	2026-10-25 18:57:53.365567450 +0800
+@@ -18,6 +18,45 @@
+           'numpy_rng', 'python_rng', 'global_step')
+ 
+ 
++def verify_strength(suite):
++    """Verify scalar-only candidates against the exercised first-round trainer."""
++    reference_suite = suite.parent / 'round01_100ep_seed11_20261024'
++    assert read_json(reference_suite / 'verification.json')['passed']
++    assert read_json(reference_suite / 'T02_soft_fixed_adv2/testing/completion.json')['images'] == 9433
++    reference, snapshot = reference_suite / 'source_snapshot', suite / 'source_snapshot'
++    changed_metadata = {'component_config.py',
++        'new_experiments/component_ablation/workflow.py',
++        'new_experiments/component_ablation/tuning.py',
++        'new_experiments/component_ablation/verify_tuning.py'}
++    unchanged = []
++    for old in sorted(reference.rglob('*.py')):
++        rel = str(old.relative_to(reference))
++        if rel not in changed_metadata:
++            assert filecmp.cmp(old, snapshot / rel, shallow=False), rel
++            unchanged.append(rel)
++    allowed = {'experiment', 'title', 'gpu', 'reference_experiment', 'change_summary',
++               'hypothesis', 'gradient_probe_steps', 'primary_metric', 'adversarial_weight'}
++    for name, base, factor in [('T05_hard_fixed_adv2', 'A_hard_fixed', 2),
++                               ('T06_soft_fixed_adv3', 'B_soft_fixed', 3)]:
++        config, baseline = resolve(name), resolve(base)
++        assert config == read_json(suite / 'configs' / f'{name}.json')
++        assert all(config[key] == value for key, value in baseline.items() if key not in allowed)
++        assert config['adversarial_weight'] == baseline['adversarial_weight'] * factor
++        assert config['gpu'] in (4, 5) and config['gradient_probe_steps'] == [0, 265, 531, 796]
++        assert (config['epochs'], config['seed'], config['batch_size']) == (100, 11, 12)
++    assert not resolve('T05_hard_fixed_adv2')['soft_assignment']
++    assert resolve('T06_soft_fixed_adv3')['soft_assignment']
++    from new_experiments.component_ablation.evaluation import verify_standard_confidence
++    verify_standard_confidence()
++    result = dict(passed=True, scope='scalar_configuration_and_exercised_training_source',
++        reference_verification=str(reference_suite / 'verification.json'),
++        unchanged_python_sources=unchanged, parameter_factors={'T05_hard_fixed_adv2': 2, 'T06_soft_fixed_adv3': 3},
++        training_algorithm_unchanged=True, standard_decoder_unchanged=True,
++        gpu_training_smoke_repeated=False)
++    atomic_json(suite / 'verification.json', result)
++    print('SCALAR_VERIFICATION_PASSED', flush=True)
++
++
+ def verify(suite):
+     snapshot, checks = suite / 'source_snapshot', suite / 'checks'
+     reference = TUNING_REFERENCE / 'source_snapshot'
+diff -ru '--exclude=__pycache__' '--exclude=*.pyc' /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/source_snapshot/new_experiments/component_ablation/workflow.py /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/source_snapshot/new_experiments/component_ablation/workflow.py
+--- /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round01_100ep_seed11_20261024/source_snapshot/new_experiments/component_ablation/workflow.py	2026-10-24 16:49:35.893306833 +0800
++++ /data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/source_snapshot/new_experiments/component_ablation/workflow.py	2026-10-25 18:56:49.023330148 +0800
+@@ -32,7 +32,7 @@
+ 
+ 
+ def atomic_json(path, value):
+-    temp = path.with_suffix(path.suffix + '.tmp')
++    temp = path.with_suffix(path.suffix + f'.{os.getpid()}.tmp')
+     temp.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + '\n')
+     temp.replace(path)
+ 
+@@ -45,15 +45,16 @@
+ 
+ 
+ def write_csv(path, rows):
+-    with path.with_suffix('.tmp').open('w', newline='') as stream:
++    temp = path.with_suffix(f'.{os.getpid()}.tmp')
++    with temp.open('w', newline='') as stream:
+         writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+         writer.writeheader()
+         writer.writerows(rows)
+-    path.with_suffix('.tmp').replace(path)
++    temp.replace(path)
+ 
+ 
+ def summarize(suite):
+-    if read_json(suite / 'run_manifest.json').get('experiment_group') == 'soft_online_tuning':
++    if read_json(suite / 'run_manifest.json').get('experiment_group', '').startswith('soft_online_tuning'):
+         from new_experiments.component_ablation.tuning import report
+         return report(suite)
+     state = read_json(suite / 'status.json')
+@@ -132,7 +133,7 @@
+     for name in ('configs', 'launch_logs', 'checks'):
+         (suite / name).mkdir()
+     snapshot = suite / 'source_snapshot'
+-    frozen = (TUNING_REFERENCE if experiment_group == 'soft_online_tuning' else REFERENCE) / 'source_snapshot'
++    frozen = (TUNING_REFERENCE if experiment_group.startswith('soft_online_tuning') else REFERENCE) / 'source_snapshot'
+     snapshot.mkdir()
+     for name in ('nets', 'utils', 'new_experiments'):
+         shutil.copytree(frozen / name, snapshot / name,
+@@ -217,7 +218,7 @@
+ status.json每30秒更新；每组training.log/testing.log、domain_cache/refresh_metrics.jsonl、epoch_audit.jsonl记录过程。
+ verification.json记录Hard/Soft历史一致性、刷新/恢复、开关及标准评估检查。本批为单seed消融。
+ """)
+-    if experiment_group == 'soft_online_tuning':
++    if experiment_group.startswith('soft_online_tuning'):
+         from new_experiments.component_ablation.tuning import document
+         document(suite)
+     summarize(suite)
+@@ -239,7 +240,7 @@
+             state = read_json(suite / 'status.json')
+             state['jobs'][name].update(phase=phase, worker_pid=os.getpid(), updated_at=stamp(),
+                 epochs_completed=len(read_csv(folder / 'metrics/metrics_epoch.csv')), **extra)
+-            state['complete'] = all(job['phase'] == 'complete' for job in state['jobs'].values())
++            state['complete'] = all(job['phase'] in ('complete', 'not_run_goal_reached') for job in state['jobs'].values())
+             atomic_json(suite / 'status.json', state)
+             summarize(suite)
+     def run(phase, command):
+@@ -292,7 +293,9 @@
+         prepare(suite, args.experiment_group)
+     elif args.action == 'verify':
+         group = read_json(suite / 'run_manifest.json')['experiment_group']
+-        if group == 'soft_online_tuning':
++        if group == 'soft_online_tuning_strength':
++            from new_experiments.component_ablation.verify_tuning import verify_strength as verify
++        elif group == 'soft_online_tuning':
+             from new_experiments.component_ablation.verify_tuning import verify
+         elif group == 'soft_online':
+             from new_experiments.component_ablation.verify_soft_online import verify

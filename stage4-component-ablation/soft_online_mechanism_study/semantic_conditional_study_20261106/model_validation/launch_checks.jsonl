@@ -1,0 +1,4 @@
+{"time": "2026-11-06T19:02:47.209582", "gpu": 5, "gpu_query": ["5", "GPU-fc3f624b-2372-0a08-ab7a-1a3e80dfc70d", "1", "0"], "applications": [], "owners": []}
+{"time": "2026-11-07T08:00:32.719647", "gpu": 5, "gpu_query": ["5", "GPU-fc3f624b-2372-0a08-ab7a-1a3e80dfc70d", "1", "0"], "applications": [], "owners": [], "policy": [0, 1, 4, 5]}
+{"time": "2026-11-07T09:00:38.983860", "gpu": 5, "gpu_query": ["5", "GPU-fc3f624b-2372-0a08-ab7a-1a3e80dfc70d", "1", "0"], "applications": [], "owners": [], "policy": [0, 1, 4, 5]}
+{"time": "2026-11-07T09:10:41.514425", "gpu": 5, "gpu_query": ["5", "GPU-fc3f624b-2372-0a08-ab7a-1a3e80dfc70d", "1", "0"], "applications": [], "owners": [], "policy": [0, 1, 4, 5]}

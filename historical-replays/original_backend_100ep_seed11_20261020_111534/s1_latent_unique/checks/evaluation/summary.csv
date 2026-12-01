@@ -1,0 +1,8 @@
+experiment,domain,images,voc_map50,coco_map50,coco_map50_95,precision_macro,recall_macro,f1_macro
+latent_unique,Japan,1,0.5,0.5049504950495048,0.4039603960396039,1.0,0.5,0.6666666666666666
+latent_unique,India,1,0.3333333333333333,0.3333333333333334,0.09999999999999999,0.0,0.0,0.0
+latent_unique,United_States,1,1.0,1.0,0.8445544554455445,1.0,0.3333333333333333,0.5
+latent_unique,Norway,1,0.0,0.0,0.0,0.0,0.0,0.0
+latent_unique,new_Czech,1,1.0,0.9999999999999999,0.15,0.0,0.0,0.0
+latent_unique,new_China_Drone,1,1.0,0.9999999999999999,0.09999999999999999,0.0,0.0,0.0
+latent_unique,new_China_MotorBike,1,0.75,0.75,0.20024752475247523,0.0,0.0,0.0

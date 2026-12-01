@@ -1,0 +1,11 @@
+{
+  "converged": true,
+  "iterations": 4,
+  "lower_bound": -340.728854031493,
+  "priors": [
+    0.4450827524906392,
+    0.5549172475093608
+  ],
+  "covariance_min": 0.11195646811109325,
+  "covariance_max": 16.33787879479898
+}

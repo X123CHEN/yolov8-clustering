@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "success_threshold": 0.415,
+  "neutral_refresh_exact": true,
+  "unchanged_source_files": 72,
+  "source_input": "Existing full-source epoch95 descriptors; extractor replaced for CPU pipeline verification only; no detector optimization.",
+  "results": [
+    {
+      "experiment": "J17_student_centerT075",
+      "ratio": 0.75,
+      "supervision_temperature": 111.03002952565828,
+      "fit_temperature": 83.27252214424371,
+      "fit_iterations": 14,
+      "center_distance": 15.980036324660231,
+      "objective_start": 299.5944970238622,
+      "objective_end": 298.495786053177,
+      "initial_targets_exact": true,
+      "mixing_error": 0.0
+    },
+    {
+      "experiment": "J18_student_centerT125",
+      "ratio": 1.25,
+      "supervision_temperature": 111.03002952565828,
+      "fit_temperature": 138.78753690707285,
+      "fit_iterations": 14,
+      "center_distance": 12.709110479880286,
+      "objective_start": 283.87509906895076,
+      "objective_end": 278.7807024914817,
+      "initial_targets_exact": true,
+      "mixing_error": 0.0
+    },
+    {
+      "experiment": "J19_ema_centerT075",
+      "ratio": 0.75,
+      "supervision_temperature": 111.03002952565828,
+      "fit_temperature": 83.27252214424371,
+      "fit_iterations": 11,
+      "center_distance": 15.792690046604152,
+      "objective_start": 255.69473381580138,
+      "objective_end": 254.97140848866366,
+      "initial_targets_exact": true,
+      "mixing_error": 0.0
+    },
+    {
+      "experiment": "J20_ema_centerT125",
+      "ratio": 1.25,
+      "supervision_temperature": 111.03002952565828,
+      "fit_temperature": 138.78753690707285,
+      "fit_iterations": 11,
+      "center_distance": 12.308709304380292,
+      "objective_start": 239.4163524622525,
+      "objective_end": 235.05872352411396,
+      "initial_targets_exact": true,
+      "mixing_error": 0.0
+    }
+  ]
+}

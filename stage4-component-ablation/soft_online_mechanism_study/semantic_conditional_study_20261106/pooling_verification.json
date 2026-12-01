@@ -1,0 +1,9 @@
+{
+  "reference": "preserved M04 pooled_objects",
+  "cases": [
+    "interior fractional boundaries",
+    "full image edge",
+    "zero width"
+  ],
+  "exact_equal": true
+}

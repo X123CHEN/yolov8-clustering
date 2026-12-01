@@ -1,0 +1,7 @@
+{
+  "previous_pid": 4040448,
+  "controller_pid": 4041572,
+  "all_three_pairs_passed": true,
+  "full_refresh_passed": true,
+  "no_completed_GPU_checks_repeated": true
+}

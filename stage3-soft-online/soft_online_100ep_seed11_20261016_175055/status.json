@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "jobs": {
+    "A_hard_fixed": {
+      "phase": "complete",
+      "gpu": 0,
+      "worker_pid": 3234920,
+      "screen": "3234919.s3_A_gpu0_20261016_175055",
+      "updated_at": "2026-10-17T11:51:22.771441+08:00",
+      "started_at": "2026-10-17T11:26:13.990634+08:00",
+      "selected_epoch": 27
+    },
+    "B_soft_fixed": {
+      "phase": "complete",
+      "gpu": 1,
+      "worker_pid": 3235930,
+      "screen": "3235928.s3_B_gpu1_20261016_175055",
+      "updated_at": "2026-10-17T07:09:02.490792+08:00",
+      "started_at": "2026-10-17T06:47:35.572434+08:00",
+      "selected_epoch": 27
+    },
+    "C_hard_online": {
+      "phase": "complete",
+      "gpu": 2,
+      "worker_pid": 3235933,
+      "screen": "3235931.s3_C_gpu2_20261016_175055",
+      "updated_at": "2026-10-17T07:54:59.314421+08:00",
+      "started_at": "2026-10-17T07:35:37.935115+08:00",
+      "selected_epoch": 29
+    },
+    "D_soft_online": {
+      "phase": "complete",
+      "gpu": 3,
+      "worker_pid": 3235936,
+      "screen": "3235935.s3_D_gpu3_20261016_175055",
+      "updated_at": "2026-10-17T06:41:33.681500+08:00",
+      "started_at": "2026-10-17T06:16:06.493714+08:00",
+      "selected_epoch": 28
+    }
+  }
+}

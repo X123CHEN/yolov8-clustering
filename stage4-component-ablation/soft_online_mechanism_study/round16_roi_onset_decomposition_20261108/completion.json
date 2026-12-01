@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "source_only": true,
+  "student_updates": 0,
+  "head_updates": 0,
+  "source_images": 12742,
+  "source_rois": 27475,
+  "test_images": 2549,
+  "bootstrap_repeats": 200,
+  "unseen_used": false,
+  "selected_cache_reused": true,
+  "effects": [
+    {
+      "effect": "target_change_F25_H25",
+      "delta_ce": -0.0296930238552408,
+      "delta_ci_low": -0.03181781293849692,
+      "delta_ci_high": -0.027374051465778967
+    },
+    {
+      "effect": "feature_change_fixed_H25_q25",
+      "delta_ce": 0.6400524621197463,
+      "delta_ci_low": 0.6169796997433523,
+      "delta_ci_high": 0.6604171718810583
+    },
+    {
+      "effect": "head_change_fixed_F29_q25",
+      "delta_ce": -0.4232110961249924,
+      "delta_ci_low": -0.43755883350665403,
+      "delta_ci_high": -0.4071963631876343
+    },
+    {
+      "effect": "head_change_fixed_F25_q25",
+      "delta_ce": 0.041614276032170626,
+      "delta_ci_low": 0.03798916184618692,
+      "delta_ci_high": 0.04512319977188429
+    },
+    {
+      "effect": "feature_change_fixed_H29_q25",
+      "delta_ce": 0.17522708996258327,
+      "delta_ci_low": 0.168726176773033,
+      "delta_ci_high": 0.18046626816882116
+    },
+    {
+      "effect": "total_actual_path",
+      "delta_ce": 0.18714834213951306,
+      "delta_ci_low": 0.17889347170060182,
+      "delta_ci_high": 0.193644295442704
+    }
+  ],
+  "report": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_mechanism_study/round16_roi_onset_decomposition_20261108/诊断结果.md"
+}

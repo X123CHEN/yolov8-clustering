@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "warmup_exact_student_detector_ema_discriminator_optimizer_rng": true,
+  "warmup_steps": 3,
+  "teacher_ema_formula_and_buffers": true,
+  "historical_detection_training_fields_equal": true,
+  "modes": {
+    "E_original_D": {
+      "passed": true,
+      "full_source_images": 12742,
+      "finite_losses": true,
+      "current_targets_match_final_centers": true,
+      "center_ema_decay": 0.0,
+      "teacher_updates": 0
+    },
+    "F_original_D_center_teacher_EMA": {
+      "passed": true,
+      "full_source_images": 12742,
+      "finite_losses": true,
+      "current_targets_match_final_centers": true,
+      "center_ema_decay": 0.5,
+      "teacher_updates": 3
+    }
+  },
+  "identity_alignment": true,
+  "standard_confidence_protocol": true,
+  "checkpoint_contains_teacher_and_dynamic_cluster_state": true,
+  "actual_frozen_decoder_and_9433_test_image_lists_match_stage1_stage2": true
+}

@@ -1,0 +1,31 @@
+{
+  "reference_first_batch": {
+    "epoch": 1,
+    "step": 1,
+    "detection": 1880.4002685546875,
+    "adversarial": 0.6787640452384949,
+    "triplet": 2.2701950073242188,
+    "critic": 0.6787640452384949,
+    "valid_triplet_anchors": 140,
+    "gradient_norm": 10481.0322265625,
+    "grl_coeff": 0.0,
+    "alpha_domain": 0.014579329162945357,
+    "domain_valid_samples": 12,
+    "domain_supervision_ratio": 1.0
+  },
+  "replay_first_batch": {
+    "epoch": 1,
+    "step": 1,
+    "detection": 1880.4002685546875,
+    "adversarial": 0.6787640452384949,
+    "triplet": 2.2701950073242188,
+    "critic": 0.6787640452384949,
+    "valid_triplet_anchors": 140,
+    "gradient_norm": 10481.0322265625,
+    "grl_coeff": 0.0,
+    "alpha_domain": 0.014579329162945357,
+    "domain_valid_samples": 12,
+    "domain_supervision_ratio": 1.0
+  },
+  "differences": {}
+}

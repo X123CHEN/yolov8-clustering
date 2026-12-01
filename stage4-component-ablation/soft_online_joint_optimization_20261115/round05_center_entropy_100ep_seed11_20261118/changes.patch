@@ -1,0 +1,232 @@
+--- round04/component_config.py
++++ round05/component_config.py
+@@ -1049,3 +1049,144 @@
+                          'primary_metric': 'all7_voc_map50',
+                          'experiment': 'J16_ema_r050_warm23',
+                          'online_center_fit': 'soft'}})
++
++EXPERIMENTS.update({'J17_student_centerT075': {'epochs': 100,
++                            'seed': 11,
++                            'batch_size': 12,
++                            'num_workers': 8,
++                            'nominal_lr': 0.01,
++                            'min_lr_ratio': 0.01,
++                            'momentum': 0.937,
++                            'weight_decay': 0.0005,
++                            'critic_lr': 1e-05,
++                            'critic_betas': [0.9, 0.999],
++                            'gradient_clip': 2.0,
++                            'detection_weight': 1.0,
++                            'fab_weight': 0.3,
++                            'soft_assignment': True,
++                            'online_clustering': True,
++                            'temperature_multiplier': 0.5,
++                            'temperature_mode': 'fixed',
++                            'gradient_probe_steps': [0, 265, 531, 796],
++                            'online_warmup_epochs': 25,
++                            'online_refresh_interval': 10,
++                            'online_target_update_rate': 0.5,
++                            'online_feature_model': 'student',
++                            'title': 'Soft中心 student 拟合温度0.75T0',
++                            'gpu': 4,
++                            'domain_partition': 'latent',
++                            'adversary': 'kway',
++                            'fab': True,
++                            'adversarial_weight': 0.029158658325890714,
++                            'reference_experiment': 'J02_student_r050_soft_centers',
++                            'change_summary': '仅中心拟合温度倍率1 -> 0.75；初始目标和监督T0固定',
++                            'hypothesis': '分离中心几何估计与域监督的熵强度，检验固定监督温度下改变中心拟合软化程度能否改善联合检测',
++                            'primary_metric': 'all7_voc_map50',
++                            'experiment': 'J17_student_centerT075',
++                            'online_center_fit': 'soft',
++                            'online_center_temperature_ratio': 0.75},
++ 'J18_student_centerT125': {'epochs': 100,
++                            'seed': 11,
++                            'batch_size': 12,
++                            'num_workers': 8,
++                            'nominal_lr': 0.01,
++                            'min_lr_ratio': 0.01,
++                            'momentum': 0.937,
++                            'weight_decay': 0.0005,
++                            'critic_lr': 1e-05,
++                            'critic_betas': [0.9, 0.999],
++                            'gradient_clip': 2.0,
++                            'detection_weight': 1.0,
++                            'fab_weight': 0.3,
++                            'soft_assignment': True,
++                            'online_clustering': True,
++                            'temperature_multiplier': 0.5,
++                            'temperature_mode': 'fixed',
++                            'gradient_probe_steps': [0, 265, 531, 796],
++                            'online_warmup_epochs': 25,
++                            'online_refresh_interval': 10,
++                            'online_target_update_rate': 0.5,
++                            'online_feature_model': 'student',
++                            'title': 'Soft中心 student 拟合温度1.25T0',
++                            'gpu': 5,
++                            'domain_partition': 'latent',
++                            'adversary': 'kway',
++                            'fab': True,
++                            'adversarial_weight': 0.029158658325890714,
++                            'reference_experiment': 'J02_student_r050_soft_centers',
++                            'change_summary': '仅中心拟合温度倍率1 -> 1.25；初始目标和监督T0固定',
++                            'hypothesis': '分离中心几何估计与域监督的熵强度，检验固定监督温度下改变中心拟合软化程度能否改善联合检测',
++                            'primary_metric': 'all7_voc_map50',
++                            'experiment': 'J18_student_centerT125',
++                            'online_center_fit': 'soft',
++                            'online_center_temperature_ratio': 1.25},
++ 'J19_ema_centerT075': {'epochs': 100,
++                        'seed': 11,
++                        'batch_size': 12,
++                        'num_workers': 8,
++                        'nominal_lr': 0.01,
++                        'min_lr_ratio': 0.01,
++                        'momentum': 0.937,
++                        'weight_decay': 0.0005,
++                        'critic_lr': 1e-05,
++                        'critic_betas': [0.9, 0.999],
++                        'gradient_clip': 2.0,
++                        'detection_weight': 1.0,
++                        'fab_weight': 0.3,
++                        'soft_assignment': True,
++                        'online_clustering': True,
++                        'temperature_multiplier': 0.5,
++                        'temperature_mode': 'fixed',
++                        'gradient_probe_steps': [0, 265, 531, 796],
++                        'online_warmup_epochs': 25,
++                        'online_refresh_interval': 10,
++                        'online_target_update_rate': 0.5,
++                        'online_feature_model': 'ema',
++                        'title': 'Soft中心 ema 拟合温度0.75T0',
++                        'gpu': 6,
++                        'domain_partition': 'latent',
++                        'adversary': 'kway',
++                        'fab': True,
++                        'adversarial_weight': 0.029158658325890714,
++                        'reference_experiment': 'J04_ema_r050_soft_centers',
++                        'change_summary': '仅中心拟合温度倍率1 -> 0.75；初始目标和监督T0固定',
++                        'hypothesis': '分离中心几何估计与域监督的熵强度，检验固定监督温度下改变中心拟合软化程度能否改善联合检测',
++                        'primary_metric': 'all7_voc_map50',
++                        'experiment': 'J19_ema_centerT075',
++                        'online_center_fit': 'soft',
++                        'online_center_temperature_ratio': 0.75},
++ 'J20_ema_centerT125': {'epochs': 100,
++                        'seed': 11,
++                        'batch_size': 12,
++                        'num_workers': 8,
++                        'nominal_lr': 0.01,
++                        'min_lr_ratio': 0.01,
++                        'momentum': 0.937,
++                        'weight_decay': 0.0005,
++                        'critic_lr': 1e-05,
++                        'critic_betas': [0.9, 0.999],
++                        'gradient_clip': 2.0,
++                        'detection_weight': 1.0,
++                        'fab_weight': 0.3,
++                        'soft_assignment': True,
++                        'online_clustering': True,
++                        'temperature_multiplier': 0.5,
++                        'temperature_mode': 'fixed',
++                        'gradient_probe_steps': [0, 265, 531, 796],
++                        'online_warmup_epochs': 25,
++                        'online_refresh_interval': 10,
++                        'online_target_update_rate': 0.5,
++                        'online_feature_model': 'ema',
++                        'title': 'Soft中心 ema 拟合温度1.25T0',
++                        'gpu': 7,
++                        'domain_partition': 'latent',
++                        'adversary': 'kway',
++                        'fab': True,
++                        'adversarial_weight': 0.029158658325890714,
++                        'reference_experiment': 'J04_ema_r050_soft_centers',
++                        'change_summary': '仅中心拟合温度倍率1 -> 1.25；初始目标和监督T0固定',
++                        'hypothesis': '分离中心几何估计与域监督的熵强度，检验固定监督温度下改变中心拟合软化程度能否改善联合检测',
++                        'primary_metric': 'all7_voc_map50',
++                        'experiment': 'J20_ema_centerT125',
++                        'online_center_fit': 'soft',
++                        'online_center_temperature_ratio': 1.25}})
+--- round04/new_experiments/component_ablation/latent_domain.py
++++ round05/new_experiments/component_ablation/latent_domain.py
+@@ -127,7 +127,7 @@
+ 
+ class DomainTargetCache:
+     def __init__(self, project, paths, owners, folder, mode, update, temperature_multiplier=0.5, initialize=True,
+-                 temperature_mode='fixed', target_update_rate=1.0, center_fit='hard'):
++                 temperature_mode='fixed', target_update_rate=1.0, center_fit='hard', center_temperature_ratio=1.0):
+         self.project, self.paths = Path(project), list(paths)
+         self.folder = Path(folder)
+         self.folder.mkdir(parents=True, exist_ok=True)
+@@ -135,6 +135,7 @@
+         self.temperature_multiplier, self.temperature_mode = temperature_multiplier, temperature_mode
+         self.target_update_rate = target_update_rate
+         self.center_fit = center_fit
++        self.center_temperature_ratio = center_temperature_ratio
+         if center_fit not in ('hard', 'soft') or (center_fit == 'soft' and temperature_mode != 'fixed'):
+             raise ValueError('Soft center fitting uses fixed temperature')
+         features, self.mean, self.scale, self.centers, self.temperature = load_initial(project, paths, owners, temperature_multiplier)
+@@ -155,6 +156,7 @@
+     def state_dict(self):
+         return dict(centers=self.centers, temperature=self.temperature, hard=self.hard, soft=self.soft,
+                     target_update_rate=self.target_update_rate,
++                    center_temperature_ratio=self.center_temperature_ratio,
+                     last_refresh_epoch=self.last_refresh_epoch,
+                     total_refresh_time_s=self.total_refresh_time_s)
+ 
+@@ -165,7 +167,9 @@
+     def save_cache(self, epoch, distance):
+         np.savez_compressed(self.folder / f'epoch_{epoch:03d}.npz', centers=self.centers,
+                             hard=self.hard, soft=self.soft, distances=distance, temperature=self.temperature,
+-                            target_update_rate=self.target_update_rate)
++                            target_update_rate=self.target_update_rate,
++                            center_temperature_ratio=self.center_temperature_ratio,
++                            center_fit_temperature=self.temperature*self.center_temperature_ratio)
+ 
+     def refresh(self, student, completed_epochs, batch_size, workers):
+         started = time.perf_counter()
+@@ -178,7 +182,7 @@
+         command = [str(python), str(Path(__file__).with_name('kmeans_fit.py')),
+                    '--features', str(feature_path), '--output', str(result_path)]
+         if self.center_fit == 'soft':
+-            command += ['--soft-temperature', str(self.temperature), '--fit-report',
++            command += ['--soft-temperature', str(self.temperature*self.center_temperature_ratio), '--fit-report',
+                         str(self.folder / f'soft_fit_{completed_epochs:03d}.json')]
+         subprocess.run(command, check=True)
+         with np.load(result_path, allow_pickle=False) as fit:
+@@ -218,6 +222,8 @@
+                            kmeans_inertia=float(fit['inertia']), kmeans_iterations=int(fit['iterations']),
+                            source_images=len(self.paths))
+             metrics['online_center_fit'] = self.center_fit
++            metrics['center_temperature_ratio'] = self.center_temperature_ratio
++            metrics['center_fit_temperature'] = self.temperature*self.center_temperature_ratio
+             if self.center_fit == 'soft':
+                 metrics.update(soft_fit_iterations=int(fit['soft_iterations']),
+                                soft_fit_converged=bool(fit['soft_converged']),
+--- round04/new_experiments/component_ablation/training.py
++++ round05/new_experiments/component_ablation/training.py
+@@ -182,7 +182,8 @@
+         mode, 'online' if online else 'fixed', components['temperature_multiplier'],
+         initialize=not args.resume, temperature_mode=components['temperature_mode'],
+         target_update_rate=components['online_target_update_rate'],
+-        center_fit=components.get('online_center_fit', 'hard')) if indexed else None
++        center_fit=components.get('online_center_fit', 'hard'),
++        center_temperature_ratio=components.get('online_center_temperature_ratio', 1.0)) if indexed else None
+     config.update(mode=mode, assignment_mode=mode if kway else ('hard' if adv else None),
+                   center_update=('online' if online else 'fixed') if adv else None, triplet_enabled=use_fab,
+                   triplet_grouping=components['domain_partition'] if use_fab else None,
+@@ -198,6 +199,7 @@
+                   online_target_update_rate=components['online_target_update_rate'],
+                   online_feature_model=components['online_feature_model'],
+                   online_center_fit=components.get('online_center_fit', 'hard'),
++                  online_center_temperature_ratio=components.get('online_center_temperature_ratio', 1.0),
+                   warmup_epochs=components['online_warmup_epochs'],
+                   refresh_interval=components['online_refresh_interval'],
+                   online_student=('detection_ema_student' if components['online_feature_model'] == 'ema'
+@@ -226,7 +228,7 @@
+                     'domain_partition', 'adversary', 'triplet_enabled', 'triplet_weight',
+                     'detection_weight', 'total_batch_size', 'num_workers', 'soft_assignment',
+                     'online_clustering', 'temperature', 'temperature_mode', 'temperature_multiplier',
+-                    'warmup_epochs', 'refresh_interval', 'online_target_update_rate', 'online_feature_model', 'online_center_fit', 'smoke_steps'):
++                    'warmup_epochs', 'refresh_interval', 'online_target_update_rate', 'online_feature_model', 'online_center_fit', 'online_center_temperature_ratio', 'smoke_steps'):
+             if previous[key] != config[key]:
+                 raise ValueError(f'Resume config mismatch: {key}')
+         model.load_state_dict(state['model'])

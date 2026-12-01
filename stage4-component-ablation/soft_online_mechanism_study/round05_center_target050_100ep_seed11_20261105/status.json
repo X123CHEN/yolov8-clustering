@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "jobs": {
+    "M07_student25_r050_fixedT_center050": {
+      "gpu": 6,
+      "phase": "complete",
+      "predecessor": null,
+      "worker_pid": 1421347,
+      "updated_at": "2026-11-06T02:32:54.187381+08:00",
+      "epochs_completed": 100,
+      "child_pid": 1866092,
+      "selected_epoch": 28
+    }
+  }
+}

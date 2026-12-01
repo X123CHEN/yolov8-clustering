@@ -1,0 +1,88 @@
+{
+  "project": "/data4/czh/yolov8-cluster/yolov8-hard-clustering",
+  "suite": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage3-soft-online/soft_online_100ep_seed11_20261016_175055",
+  "historical_stage2": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage2-k-way/kway_comparison_100ep_seed11_20261015",
+  "historical_stage1_standard": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage1-latent-domain/test_comparison_standard_conf_20261006_201514",
+  "seed": 11,
+  "epochs": 100,
+  "test_images": 9433,
+  "training_images": 12742,
+  "validation_images": 1592,
+  "python": "/data4/czh/anaconda3/envs/yolo_dg/bin/python",
+  "clustering_python": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage0-latent_domain_analysis/.venv/bin/python",
+  "initialization": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/model_data/yolov8_s.pth",
+  "checkpoint_selection": "minimum image-weighted source-validation detection loss; EMA weights",
+  "evaluation": {
+    "confidence_mode": "max_class_sigmoid",
+    "confidence": 0.001,
+    "nms_iou": 0.5,
+    "score_threshold": 0.5,
+    "input_shape": [
+      640,
+      640
+    ],
+    "letterbox": false,
+    "tta": false,
+    "primary": "equal-weight seven-domain VOC AP50"
+  },
+  "created_at": "2026-10-16T17:50:56.172827+08:00",
+  "jobs": {
+    "A_hard_fixed": {
+      "experiment": "A_hard_fixed",
+      "gpu": 0,
+      "seed": 11,
+      "epochs": 100,
+      "batch_size": 12,
+      "num_workers": 8,
+      "alpha_domain": 0.014579329162945357,
+      "assignment_mode": "hard",
+      "center_update": "fixed",
+      "warmup_epochs": 10,
+      "refresh_interval": 5
+    },
+    "B_soft_fixed": {
+      "experiment": "B_soft_fixed",
+      "gpu": 1,
+      "seed": 11,
+      "epochs": 100,
+      "batch_size": 12,
+      "num_workers": 8,
+      "alpha_domain": 0.014579329162945357,
+      "assignment_mode": "soft",
+      "center_update": "fixed",
+      "warmup_epochs": 10,
+      "refresh_interval": 5
+    },
+    "C_hard_online": {
+      "experiment": "C_hard_online",
+      "gpu": 2,
+      "seed": 11,
+      "epochs": 100,
+      "batch_size": 12,
+      "num_workers": 8,
+      "alpha_domain": 0.014579329162945357,
+      "assignment_mode": "hard",
+      "center_update": "online",
+      "warmup_epochs": 10,
+      "refresh_interval": 5
+    },
+    "D_soft_online": {
+      "experiment": "D_soft_online",
+      "gpu": 3,
+      "seed": 11,
+      "epochs": 100,
+      "batch_size": 12,
+      "num_workers": 8,
+      "alpha_domain": 0.014579329162945357,
+      "assignment_mode": "soft",
+      "center_update": "online",
+      "warmup_epochs": 10,
+      "refresh_interval": 5
+    }
+  },
+  "reproducibility_audit": {
+    "status": "audit_complete_with_unresolved_full_run_attribution",
+    "report": "audits/reproducibility_20261017/复现审查报告.md",
+    "notice": "A 未复现 Stage-2 对应基线终值（40.3618% → 39.7822%，−0.5796 pp）。表中差分为单次运行观测，组件贡献及耗时优势尚未经过受控配对重复验证。"
+  }
+}

@@ -1,0 +1,5 @@
+{"time": "2026-11-10T09:23:13.779733", "gpu": 0, "query": ["0", "GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6", "1", "0"], "applications": [], "owners": [], "allowed": [0, 1, 4, 5]}
+{"time": "2026-11-10T09:23:52.849860", "gpu": 0, "query": ["0", "GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6", "1", "0"], "applications": [], "owners": [], "allowed": [0, 1, 4, 5]}
+{"time": "2026-11-10T09:28:22.437807", "gpu": 0, "query": ["0", "GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6", "1", "0"], "applications": [], "owners": [], "allowed": [0, 1, 4, 5]}
+{"time": "2026-11-10T21:45:06.671588", "gpu": 1, "query": ["1", "GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c", "1", "0"], "applications": [], "owners": [], "allowed": [0, 1, 4, 5]}
+{"time": "2026-11-10T22:02:47.655781", "gpu": 1, "query": ["1", "GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c", "3", "0"], "applications": [], "owners": [], "allowed": [0, 1, 4, 5]}

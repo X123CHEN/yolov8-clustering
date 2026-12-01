@@ -1,0 +1,214 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-02T04:43:55.521893+08:00",
+  "scope": "first50 actual training, integer targets, refresh schedule, configured feature source and adversarial strength",
+  "full_100_epoch_training_preserved": true,
+  "completion_notification_screen_alive": true,
+  "model_polling": false,
+  "experiments": {
+    "T23_hard_online_student_warm20": {
+      "epochs_completed_at_check": 51,
+      "verified_epochs": 50,
+      "gpu": 0,
+      "gpu_uuid": "GPU-d6f1bd7e-d9f1-e0f0-cde8-d09980795fc6",
+      "worker_pid": 403746,
+      "training_pid": 403754,
+      "soft_assignment": false,
+      "domain_loss": "hard_ce_mean",
+      "feature_model": "student",
+      "feature_source_evidence": "actual run_config plus frozen feature_model selection and cache.refresh call; unchanged verified training source",
+      "adversarial_weight": 0.029158658325890714,
+      "refreshes_affecting_first50": [
+        {
+          "completed_epochs": 20,
+          "first_effective_training_epoch": 21,
+          "hard_change_rate": 0.07706796421283943,
+          "cluster_sizes": [
+            5829,
+            6913
+          ]
+        },
+        {
+          "completed_epochs": 30,
+          "first_effective_training_epoch": 31,
+          "hard_change_rate": 0.14087270444200284,
+          "cluster_sizes": [
+            5526,
+            7216
+          ]
+        },
+        {
+          "completed_epochs": 40,
+          "first_effective_training_epoch": 41,
+          "hard_change_rate": 0.13655627060116152,
+          "cluster_sizes": [
+            5754,
+            6988
+          ]
+        }
+      ],
+      "refresh_after_epoch50_logged": true,
+      "pre_refresh_reference": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/T05_hard_fixed_adv2",
+      "pre_refresh_max_absolute_loss_differences": {
+        "train_loss": 0.0,
+        "val_loss": 0.0,
+        "loss_yolo": 0.0,
+        "loss_triplet": 0.0,
+        "loss_critic": 0.0
+      }
+    },
+    "T24_hard_online_student_warm25": {
+      "epochs_completed_at_check": 50,
+      "verified_epochs": 50,
+      "gpu": 1,
+      "gpu_uuid": "GPU-1a72042f-da7d-a9ea-8c68-afcb2c7e502c",
+      "worker_pid": 403747,
+      "training_pid": 403756,
+      "soft_assignment": false,
+      "domain_loss": "hard_ce_mean",
+      "feature_model": "student",
+      "feature_source_evidence": "actual run_config plus frozen feature_model selection and cache.refresh call; unchanged verified training source",
+      "adversarial_weight": 0.029158658325890714,
+      "refreshes_affecting_first50": [
+        {
+          "completed_epochs": 25,
+          "first_effective_training_epoch": 26,
+          "hard_change_rate": 0.07840213467273584,
+          "cluster_sizes": [
+            5936,
+            6806
+          ]
+        },
+        {
+          "completed_epochs": 35,
+          "first_effective_training_epoch": 36,
+          "hard_change_rate": 0.033275780882122116,
+          "cluster_sizes": [
+            5694,
+            7048
+          ]
+        },
+        {
+          "completed_epochs": 45,
+          "first_effective_training_epoch": 46,
+          "hard_change_rate": 0.023073300894679013,
+          "cluster_sizes": [
+            5540,
+            7202
+          ]
+        }
+      ],
+      "refresh_after_epoch50_logged": false,
+      "pre_refresh_reference": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/T05_hard_fixed_adv2",
+      "pre_refresh_max_absolute_loss_differences": {
+        "train_loss": 0.0,
+        "val_loss": 0.0,
+        "loss_yolo": 0.0,
+        "loss_triplet": 0.0,
+        "loss_critic": 0.0
+      }
+    },
+    "T25_hard_online_ema_warm20": {
+      "epochs_completed_at_check": 51,
+      "verified_epochs": 50,
+      "gpu": 2,
+      "gpu_uuid": "GPU-10b5553d-40da-8475-6c6d-a89c1119cd0c",
+      "worker_pid": 403751,
+      "training_pid": 403760,
+      "soft_assignment": false,
+      "domain_loss": "hard_ce_mean",
+      "feature_model": "ema",
+      "feature_source_evidence": "actual run_config plus frozen feature_model selection and cache.refresh call; unchanged verified training source",
+      "adversarial_weight": 0.029158658325890714,
+      "refreshes_affecting_first50": [
+        {
+          "completed_epochs": 20,
+          "first_effective_training_epoch": 21,
+          "hard_change_rate": 0.07063255375922148,
+          "cluster_sizes": [
+            5841,
+            6901
+          ]
+        },
+        {
+          "completed_epochs": 30,
+          "first_effective_training_epoch": 31,
+          "hard_change_rate": 0.012870820907235913,
+          "cluster_sizes": [
+            5735,
+            7007
+          ]
+        },
+        {
+          "completed_epochs": 40,
+          "first_effective_training_epoch": 41,
+          "hard_change_rate": 0.014283471982420342,
+          "cluster_sizes": [
+            5577,
+            7165
+          ]
+        }
+      ],
+      "refresh_after_epoch50_logged": true,
+      "pre_refresh_reference": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/T05_hard_fixed_adv2",
+      "pre_refresh_max_absolute_loss_differences": {
+        "train_loss": 0.0,
+        "val_loss": 0.0,
+        "loss_yolo": 0.0,
+        "loss_triplet": 0.0,
+        "loss_critic": 0.0
+      }
+    },
+    "T26_hard_online_ema_warm25": {
+      "epochs_completed_at_check": 51,
+      "verified_epochs": 50,
+      "gpu": 3,
+      "gpu_uuid": "GPU-a287e17e-812e-3ea5-f2f8-d659a042f5f6",
+      "worker_pid": 403757,
+      "training_pid": 403761,
+      "soft_assignment": false,
+      "domain_loss": "hard_ce_mean",
+      "feature_model": "ema",
+      "feature_source_evidence": "actual run_config plus frozen feature_model selection and cache.refresh call; unchanged verified training source",
+      "adversarial_weight": 0.029158658325890714,
+      "refreshes_affecting_first50": [
+        {
+          "completed_epochs": 25,
+          "first_effective_training_epoch": 26,
+          "hard_change_rate": 0.07180976298854183,
+          "cluster_sizes": [
+            5792,
+            6950
+          ]
+        },
+        {
+          "completed_epochs": 35,
+          "first_effective_training_epoch": 36,
+          "hard_change_rate": 0.011065766755611365,
+          "cluster_sizes": [
+            5831,
+            6911
+          ]
+        },
+        {
+          "completed_epochs": 45,
+          "first_effective_training_epoch": 46,
+          "hard_change_rate": 0.00549364307016167,
+          "cluster_sizes": [
+            5811,
+            6931
+          ]
+        }
+      ],
+      "refresh_after_epoch50_logged": false,
+      "pre_refresh_reference": "/data4/czh/yolov8-cluster/yolov8-hard-clustering/stage4-component-ablation/soft_online_tuning/round02_strength_100ep_seed11_20261025/T05_hard_fixed_adv2",
+      "pre_refresh_max_absolute_loss_differences": {
+        "train_loss": 0.0,
+        "val_loss": 0.0,
+        "loss_yolo": 0.0,
+        "loss_triplet": 0.0,
+        "loss_critic": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "best_ema": {
+    "mean_abs_channel_mean": 0.8160469125372639,
+    "channel_std_median": 1.0906610147165061,
+    "channel_std_p95": 1.6182378265074513,
+    "mean_squared_norm": 645.6909926067535
+  },
+  "last_ema": {
+    "mean_abs_channel_mean": 0.8534012900751005,
+    "channel_std_median": 1.0243460313298658,
+    "channel_std_p95": 1.6569535136223017,
+    "mean_squared_norm": 662.3471146000013
+  }
+}

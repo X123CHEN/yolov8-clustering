@@ -1,0 +1,16 @@
+{
+  "experiment": "00_detector_only",
+  "gpu": 0,
+  "title": "纯检测",
+  "seed": 11,
+  "epochs": 100,
+  "batch_size": 12,
+  "num_workers": 8,
+  "adversarial": false,
+  "triplet": false,
+  "alpha_domain": 0.014579329162945357,
+  "center_update": "fixed",
+  "deterministic_algorithms": true,
+  "cudnn_benchmark": false,
+  "cublas_workspace_config": ":4096:8"
+}
